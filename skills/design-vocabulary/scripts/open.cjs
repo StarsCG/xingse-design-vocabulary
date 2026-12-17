@@ -48,23 +48,35 @@ function launch(url,platform=process.platform,run=spawnSync){
  let result
  if(platform==='win32'){
   const exe=resolve(process.env.SystemRoot,'System32/WindowsPowerShell/v1.0/powershell.exe')
-  // ShellExecute can treat a file URL with #22 as a physical file name.
-  // Use a native path for home. Pass a deep link as a single argument to the
-  // registered browser, never evaluate the registry command as shell code.
+  // ShellExecute can treat a file URL with #22 as a physical file name, and
+  // Start-Process children can be terminated when a host closes its Job Object.
+  // Resolve the registered browser executable and launch via Win32_Process.Create
+  // so the browser survives command exit while preserving #hash deep links.
   const script=String.raw`
 $ErrorActionPreference='Stop'
+$key='HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\FileExts\.html\UserChoice'
+$prog=Get-ItemPropertyValue -LiteralPath $key -Name ProgId -ErrorAction SilentlyContinue
+if (!$prog) { $prog=(Get-Item 'Registry::HKEY_CLASSES_ROOT\.html').GetValue('') }
+$browser=$null
+if ($prog -match '^[\w.-]+$') {
+ $command=(Get-Item -LiteralPath ('Registry::HKEY_CLASSES_ROOT\'+$prog+'\shell\open\command') -ErrorAction SilentlyContinue).GetValue('')
+ if ($command -match '^\s*"([A-Z]:\\[^"]+\\(?:msedge|chrome|firefox|brave|vivaldi|opera|launcher|browser|chromium)\.exe)"') {
+  $browser=$Matches[1]
+ }
+}
+if ($browser -and $env:XINGSE_VIEWER -notmatch '"') {
+ try {
+  $r=Invoke-CimMethod -ClassName Win32_Process -MethodName Create -Arguments @{ CommandLine=('"'+$browser+'" "'+$env:XINGSE_VIEWER+'"') }
+  if ($r.ReturnValue -eq 0) { exit 0 }
+ } catch {}
+ Start-Process -FilePath $browser -ArgumentList $env:XINGSE_VIEWER
+ exit 0
+}
 if (!$env:XINGSE_TERM) {
  Start-Process -FilePath $env:XINGSE_PAGE
  exit 0
 }
-$key='HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\FileExts\.html\UserChoice'
-$prog=Get-ItemPropertyValue -LiteralPath $key -Name ProgId -ErrorAction SilentlyContinue
-if (!$prog) { $prog=(Get-Item 'Registry::HKEY_CLASSES_ROOT\.html').GetValue('') }
-if ($prog -notmatch '^[\w.-]+$') { exit 3 }
-$command=(Get-Item -LiteralPath ('Registry::HKEY_CLASSES_ROOT\'+$prog+'\shell\open\command')).GetValue('')
-if ($command -notmatch '^\s*"([A-Z]:\\[^"]+\\(?:msedge|chrome|firefox|brave|vivaldi|opera|launcher|browser|chromium)\.exe)"') { exit 3 }
-$browser=$Matches[1]
-Start-Process -FilePath $browser -ArgumentList $env:XINGSE_VIEWER
+exit 3
 `
   result=run(exe,['-NoProfile','-NonInteractive','-Command',script],
    {...opts,env:{...process.env,XINGSE_VIEWER:url,XINGSE_PAGE:viewer,XINGSE_TERM:new URL(url).hash}})
