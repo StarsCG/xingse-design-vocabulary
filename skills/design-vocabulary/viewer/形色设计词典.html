@@ -1494,7 +1494,7 @@ function render(){
  (cmp?'<div class="between tools">'+btn('playAll',icon('play')+'同步重播')+btn('group','对比其他组')+'</div>':'')+
  '<div class="work '+(cmp?'two':'')+'">'+viewList().map((z,i)=>'<section data-id="'+z.id+'">'+(cmp?'<div class="pick">'+(i?'<select id="versus" aria-label="更换对比项">'+options(db.filter(o=>o.id!==id),cmp)+'</select>':'<b>'+num(z.id)+'　'+z.cn+'</b>')+btn('add'+z.id,mix.includes(z.id)?'移出组合':'加入组合')+'</div>':'')+'<div class="demo"></div><div class="inspector"><div class="between"><h2>'+icon('sliders')+'效果参数</h2>'+btn('reset'+z.id,icon('reset')+'重置')+'</div>'+controls(z)+'<div class="require"><b>需求描述</b><p class="req"></p></div><div class="actions">'+btn('copy'+z.id,icon('copy')+'复制需求','primary')+(cssTerms.has(z.id)?btn('css'+z.id,'复制 CSS'):'')+(!cmp?btn('add'+z.id,icon('plus')+(mix.includes(z.id)?'移出组合':'加入组合')):'')+'</div></div></section>').join('')+'</div>'+
  '<div class="below">'+detail(x)+(cmp?detail(get(cmp)):pair(x))+'</div>'+
- '<details><summary>专业定义、别名与来源</summary>'+viewList().map(o=>'<p><b>'+o.cn+'</b>　'+o.definition+'。</p><p>也可以搜「'+o.aliases.join('」「')+'」</p><p>v'+o.version+'　'+o.sources.map(s=>'<a href="'+s+'" target="_blank" rel="noreferrer">'+new URL(s).host+'</a>').join('　')+'</p>').join('')+'</details>'
+ '<details><summary>专业定义与别名</summary>'+viewList().map(o=>'<p><b>'+o.cn+'</b>　'+o.definition+'。</p><p>也可以搜「'+o.aliases.join('」「')+'」</p>').join('')+'</details>'
  for(const z of viewList()){
   const section=$('section[data-id="'+z.id+'"]'),arr=val(z)
   const view=mount(section.querySelector('.demo'),z,arr);views.push(view)
