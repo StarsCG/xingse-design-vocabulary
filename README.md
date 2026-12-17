@@ -71,6 +71,6 @@
 
 ## 致谢与许可
 
-- 词条灵感源自 [@RhymeTheDev](https://x.com/RhymeTheDev) 的 *85 Design Terms for Vibe Coding*，以及小黑盒社区中文整理贴（[原帖](https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32)）与 [teapawt.net/afabriciius](https://www.teapawt.net/afabriciius) 的启发。
+- 词条灵感源自 [@RhymeTheDev](https://x.com/RhymeTheDev) 的 *85 Design Terms for Vibe Coding*，以及小黑盒社区中文整理贴（[原帖](https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32)）的启发。
 - 本项目基于此独立重构并扩展至 92 个词条，所有离线交互演示、矢量图形、参数调节器、CSS/Markdown 导出与本地检索编译脚本均为原创实现。
 - 本项目以 [MIT License](LICENSE) 开源。

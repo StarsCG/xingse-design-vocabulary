@@ -31,4 +31,4 @@ node scripts/query.cjs design "保留弹性，但是不要越过终点"
 
 ## 致谢与许可
 
-词条灵感源自 [@RhymeTheDev](https://x.com/RhymeTheDev) 的 *85 Design Terms for Vibe Coding* 以及小黑盒社区中文整理贴（[原帖](https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32)）与 [teapawt.net/afabriciius](https://www.teapawt.net/afabriciius) 的启发；本项目独立重构并扩展至 92 个词条，所有离线交互演示、参数工具与检索脚本均为原创实现。本项目以 MIT 协议开源。
+词条灵感源自 [@RhymeTheDev](https://x.com/RhymeTheDev) 的 *85 Design Terms for Vibe Coding* 以及小黑盒社区中文整理贴（[原帖](https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32)）的启发；本项目独立重构并扩展至 92 个词条，所有离线交互演示、参数工具与检索脚本均为原创实现。本项目以 MIT 协议开源。
