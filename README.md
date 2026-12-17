@@ -30,7 +30,7 @@
 
 | 想怎么用 | 下载哪个文件 | 第一步 |
 | --- | --- | --- |
-| 自己浏览或分享给朋友 | [形色设计词典.html](https://github.com/StarsCG/xingse-design-vocabulary/releases/download/v1.0.0/%E5%BD%A2%E8%89%B2%E8%AE%BE%E8%AE%A1%E8%AF%8D%E5%85%B8.html) | 保存到本地，用浏览器打开 |
+| 自己浏览或分享给朋友 | [形色设计词典.html (xingse-design-vocabulary-1.0.html)](https://github.com/StarsCG/xingse-design-vocabulary/releases/download/v1.0.0/xingse-design-vocabulary-1.0.html) | 保存到本地，用浏览器打开 |
 | 让智能体也能查词、打开演示 | [完整 Skill 包 (xingse-design-vocabulary-1.0.zip)](https://github.com/StarsCG/xingse-design-vocabulary/releases/download/v1.0.0/xingse-design-vocabulary-1.0.zip) | 完整解压，查看 `design-vocabulary` 文件夹里的 `README.md` |
 
 完整包已经包含同一份网页，选一个下载即可。下载校验值见 [SHA256SUMS.txt](https://github.com/StarsCG/xingse-design-vocabulary/releases/download/v1.0.0/SHA256SUMS.txt)。网页无需安装、注册或启动服务器。
