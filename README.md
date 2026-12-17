@@ -1,11 +1,11 @@
-# 形色设计词典 1.0
+# 形色设计词典 1.0.1
 
 **把“弹窗出来得太硬了”变成能预览、能调整、能交给 AI 实现的设计要求。**
 
 说不出效果的名字时，可以先说说哪里不对。形色把 92 个设计术语做成了一本可以操作的离线词典。你可以看到效果、比较差别，再把选好的参数和验收标准交给 AI。
 
 - **在线预览**：[https://starscg.github.io/xingse-design-vocabulary/](https://starscg.github.io/xingse-design-vocabulary/)
-- **Releases 下载**：[v1.0.0 发布页](https://github.com/StarsCG/xingse-design-vocabulary/releases/tag/v1.0.0)（含单页离线 HTML、完整 Agent Skill 包与 SHA-256 校验和）
+- **Releases 下载**：[v1.0.1 发布页](https://github.com/StarsCG/xingse-design-vocabulary/releases/tag/v1.0.1)（含单页离线 HTML、完整 Agent Skill 包与 SHA-256 校验和）
 
 ## 先试一个弹窗
 
@@ -30,10 +30,10 @@
 
 | 想怎么用 | 下载哪个文件 | 第一步 |
 | --- | --- | --- |
-| 自己浏览或分享给朋友 | [形色设计词典.html (xingse-design-vocabulary-1.0.html)](https://github.com/StarsCG/xingse-design-vocabulary/releases/download/v1.0.0/xingse-design-vocabulary-1.0.html) | 保存到本地，用浏览器打开 |
-| 让智能体也能查词、打开演示 | [完整 Skill 包 (xingse-design-vocabulary-1.0.zip)](https://github.com/StarsCG/xingse-design-vocabulary/releases/download/v1.0.0/xingse-design-vocabulary-1.0.zip) | 完整解压，查看 `design-vocabulary` 文件夹里的 `README.md` |
+| 自己浏览或分享给朋友 | [形色设计词典.html (xingse-design-vocabulary-1.0.1.html)](https://github.com/StarsCG/xingse-design-vocabulary/releases/download/v1.0.1/xingse-design-vocabulary-1.0.1.html) | 保存到本地，用浏览器打开 |
+| 让智能体也能查词、打开演示 | [完整 Skill 包 (xingse-design-vocabulary-1.0.1.zip)](https://github.com/StarsCG/xingse-design-vocabulary/releases/download/v1.0.1/xingse-design-vocabulary-1.0.1.zip) | 完整解压，查看 `design-vocabulary` 文件夹里的 `README.md` |
 
-完整包已经包含同一份网页，选一个下载即可。下载校验值见 [SHA256SUMS.txt](https://github.com/StarsCG/xingse-design-vocabulary/releases/download/v1.0.0/SHA256SUMS.txt)。网页无需安装、注册或启动服务器。
+完整包已经包含同一份网页，选一个下载即可。下载校验值见 [SHA256SUMS.txt](https://github.com/StarsCG/xingse-design-vocabulary/releases/download/v1.0.1/SHA256SUMS.txt)。网页无需安装、注册或启动服务器。
 
 ## 怎样让智能体打开词典
 

@@ -48,8 +48,26 @@ function launch(url,platform=process.platform,run=spawnSync){
  let result
  if(platform==='win32'){
   const exe=resolve(process.env.SystemRoot,'System32/WindowsPowerShell/v1.0/powershell.exe')
-  result=run(exe,['-NoProfile','-NonInteractive','-Command','Start-Process -FilePath $env:XINGSE_VIEWER -ErrorAction Stop'],
-   {...opts,env:{...process.env,XINGSE_VIEWER:url}})
+  // ShellExecute can treat a file URL with #22 as a physical file name.
+  // Use a native path for home. Pass a deep link as a single argument to the
+  // registered browser, never evaluate the registry command as shell code.
+  const script=String.raw`
+$ErrorActionPreference='Stop'
+if (!$env:XINGSE_TERM) {
+ Start-Process -FilePath $env:XINGSE_PAGE
+ exit 0
+}
+$key='HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\FileExts\.html\UserChoice'
+$prog=Get-ItemPropertyValue -LiteralPath $key -Name ProgId -ErrorAction SilentlyContinue
+if (!$prog) { $prog=(Get-Item 'Registry::HKEY_CLASSES_ROOT\.html').GetValue('') }
+if ($prog -notmatch '^[\w.-]+$') { exit 3 }
+$command=(Get-Item -LiteralPath ('Registry::HKEY_CLASSES_ROOT\'+$prog+'\shell\open\command')).GetValue('')
+if ($command -notmatch '^\s*"([A-Z]:\\[^"]+\\(?:msedge|chrome|firefox|brave|vivaldi|opera|launcher|browser|chromium)\.exe)"') { exit 3 }
+$browser=$Matches[1]
+Start-Process -FilePath $browser -ArgumentList $env:XINGSE_VIEWER
+`
+  result=run(exe,['-NoProfile','-NonInteractive','-Command',script],
+   {...opts,env:{...process.env,XINGSE_VIEWER:url,XINGSE_PAGE:viewer,XINGSE_TERM:new URL(url).hash}})
  }else if(platform==='darwin'||platform==='linux'){
   result=run(platform==='darwin'?'open':'xdg-open',[url],opts)
  }else throw Error('当前系统请手动打开上面的地址。')
