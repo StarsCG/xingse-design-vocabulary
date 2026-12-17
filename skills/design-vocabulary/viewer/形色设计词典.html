@@ -1,0 +1,1688 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>形色 ｜ 设计词典 1.0</title>
+<style>*{box-sizing:border-box}body{margin:0;color:var(--ink);font:14px/1.65 "Segoe UI","Microsoft YaHei",sans-serif;background:var(--page)}button,input,select,textarea{font:inherit;color:inherit}button,select{cursor:pointer;background:var(--surface);border:1px solid var(--line);border-radius:8px;min-height:38px;padding:7px 13px;display:inline-flex;align-items:center;justify-content:center;gap:7px;font-weight:500}button:hover,button.active,.chip:hover{background:var(--wash);color:var(--violet);border-color:var(--edge)}button:disabled{cursor:default}button.active svg{fill:currentColor}svg{flex:none}input{accent-color:var(--violet);min-width:0}input[type=range]{width:100%;margin:0;height:24px;cursor:pointer}button:focus-visible,:focus-visible{outline:3px solid var(--focus);outline-offset:2px}[hidden]{display:none!important}a{color:var(--violet)}p,h1,h2,h3{margin:0}h2{font-size:16px;display:flex;align-items:center;gap:9px}h3{font-size:14px;margin:18px 0 8px}header,.brand,.search,.between,.title,.crumb,.actions,.filter,.under,.dialogHead,.pick{display:flex;align-items:center;gap:10px}.between,.title,.crumb,.filter,.dialogHead,.pick{justify-content:space-between}.brand{font-size:16px;letter-spacing:1px;font-weight:750;width:254px}.brand span{font-weight:500;font-size:14px;color:var(--muted);letter-spacing:2px;border-left:1px solid var(--line);padding-left:12px}header{height:74px;padding:0 3vw 0 23px;border-bottom:1px solid var(--line);background:var(--surface)}.search{margin-right:auto;width:min(46vw,630px);background:var(--subtle);padding:9px 13px;border-radius:12px;color:var(--muted)}.search span{display:flex}.search input{width:100%;border:0;outline:0;background:none;color:var(--ink)}.search:focus-within{box-shadow:0 0 0 2px var(--violet)}kbd{padding:0 7px;border-radius:6px;border:1px solid var(--line);background:var(--surface);font:12px/21px monospace}.frame{display:grid;grid-template-columns:272px 1fr;height:calc(100dvh - 74px)}nav{background:var(--surface);border-right:1px solid var(--line);min-height:0;display:flex;flex-direction:column}.filter{padding:19px 20px 13px;color:var(--muted);font-size:14px}.filter select{font-weight:650;color:var(--ink);border:0;padding:0;font-size:14px}#list{padding:2px 12px 22px;overflow:auto;scrollbar-width:thin;scrollbar-color:var(--edge) transparent}#list button,.relation{width:100%;padding:10px 11px;border:none;justify-content:start;text-align:left;gap:12px;font-weight:600;margin-bottom:3px}#list [aria-current]{background:var(--wash);color:var(--violet)}small{display:block;font-size:12px;font-weight:400;color:var(--muted);line-height:1.45}em{margin-left:auto;color:var(--muted);font:12px Consolas,monospace}.thumb{width:40px;height:40px;display:grid;place-items:center;flex:none;border-radius:12px;overflow:hidden;color:white;font:700 21px Georgia;background:linear-gradient(145deg,hsl(var(--h) 85% 70%),hsl(calc(var(--h) + 45) 56% 40%))}.t1{background:conic-gradient(from 90deg at 60% 60%,#ffb15a 25%,#fd8267 0 50%,#7969ee 0 75%,#c4bafa 0)}.t2,.t15,.t20,.t8,.t10{background:var(--art) center/cover}.t2:after,.t20:after,.t15:after{content:"";width:25px;height:18px;border:1px solid #ffffffa1;backdrop-filter:blur(3px);background:#ffffff33;border-radius:6px}.t20:after{height:25px;border-radius:50%;box-shadow:inset -2px -3px 5px white}.t3{background:#e5e9f2}.t3:after,.t4:after,.t5:after{content:"";width:21px;height:21px;border-radius:8px;box-shadow:4px 4px 6px #a8b2c6,-4px -4px 6px white}.t4{background:#ffdad5}.t4:after{background:#fc927f;box-shadow:inset 3px 4px 5px #ffede6,inset -3px -4px 6px #cc4b73,2px 3px 4px #c28388}.t5{background:#ffe482}.t5:after{border:2px solid black;background:#96e2c8;box-shadow:3px 3px black;border-radius:6px}.t6{background:radial-gradient(at 80% 15%,#ffda94,transparent 60%),linear-gradient(50deg,#776bea,#ff8dca)}.t7{background:linear-gradient(145deg,#253066,#28e4cc,#8047bf,#18184a)}.t8{filter:grayscale(1)}.t9{background:radial-gradient(#14142b 1px,#f9a4c3 2px) 0/5px 5px}.t10{filter:hue-rotate(70deg)}main{min-width:0;overflow:auto;padding:23px clamp(22px,3vw,60px) 55px;outline:none!important}main>*{max-width:1410px;margin-inline:auto}.crumb{color:var(--muted);font-size:14px}.crumb button,.inspector .between button,.under button,.tools button{background:transparent;border:0;color:var(--muted);font-size:14px;padding:5px;min-height:32px}.crumb button:hover,.inspector .between button:hover,.under button:hover{color:var(--violet)}.title{margin-top:8px}.title>div,.crumb>div{display:flex;gap:9px}h1{font-size:28px;line-height:1.32}h1 small{display:inline-block;font-size:16px;margin-left:6px;letter-spacing:.2px}.intro{color:var(--muted);font-size:14px;margin-top:7px;margin-bottom:22px}.work section,.below,.two{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(302px,1fr);gap:20px}.two{grid-template-columns:repeat(2,minmax(0,1fr))}.two section{display:flex;flex-direction:column;gap:12px}.two .demo{flex:none;height:375px}.two~.below{grid-template-columns:repeat(2,minmax(0,1fr))}.demo,.inspector,article,details{background:var(--surface);border:1px solid var(--line);border-radius:16px;min-width:0}.demo{display:flex;flex-direction:column;overflow:hidden}.under{padding:8px 16px;min-height:53px;color:var(--muted);font-size:14px}.under button{flex:none}.under span{display:flex;align-items:center;gap:9px}.under span:before{content:"";background:#7c71e8;width:6px;height:6px;border-radius:50%;flex:none}.inspector,article,details{padding:19px 22px}.inspector{display:flex;flex-direction:column;gap:14px}.inspector h2 svg{color:var(--violet)}.slider{display:block}.slider span{display:flex;justify-content:space-between;align-items:center}.slider output{padding:2px 9px;font:600 12px/21px Consolas,monospace;background:var(--wash);color:var(--violet);border-radius:6px}.require{border-top:1px solid var(--line);padding-top:15px;flex:1}.req,.muted,.note{margin-top:6px;color:var(--muted);font-size:14px;line-height:1.8}.actions button{flex:1;padding-inline:7px;white-space:nowrap}.primary,.primary:hover{color:white;background:var(--fill);border-color:var(--fill)}.primary:hover{background:var(--strong)}.below{margin-top:20px}.relation{padding-inline:0;margin:4px 0 0}.relation svg{margin-left:auto;color:var(--muted)}.relation .thumb{width:36px;height:36px}.note{background:var(--subtle);padding:10px;border-radius:8px}dl{display:grid;grid-template-columns:48px 1fr;margin:14px 0 0;gap:11px}dt{color:var(--muted)}dd{margin:0}details{margin-top:18px}summary{cursor:pointer;font-weight:600}details p{margin-top:10px}.pick select{max-width:65%}.tools{margin:14px auto}dialog{background:var(--surface);border:0;border-radius:16px;width:min(92vw,570px);max-height:85dvh;color:inherit;padding:24px;box-shadow:0 20px 100px #13103138}dialog::backdrop{background:#12163866}.dialogHead{margin-bottom:12px}.chips{display:flex;gap:6px;flex-wrap:wrap}dialog button{margin:3px}dialog select{display:inline-flex;max-width:70%}.recipe,dialog [role=alert]{white-space:pre-line;padding:14px;background:var(--subtle);border-radius:12px;margin:10px 0}dialog [role=alert]{color:var(--alert)}textarea{width:100%;height:170px}#toast{position:fixed;opacity:0;bottom:30px;left:50%;transform:translateX(-50%);background:#212336;color:white;padding:10px 22px;border-radius:16px;pointer-events:none}#toast.visible{opacity:1}#menu{display:none}
+@media(max-width:1100px){.frame{grid-template-columns:222px 1fr}.brand{width:200px}main{padding:16px}.work section,.below{gap:12px}.inspector,article{padding:16px}#list{padding-inline:6px}#list button{gap:7px;padding-inline:7px}.title{flex-wrap:wrap}.two .pick{flex-wrap:wrap}.two .pick select{max-width:100%}}
+@media(max-width:960px){.work:not(.two) section,.below{grid-template-columns:1fr}.demo{min-height:365px}.two,.two~.below{grid-template-columns:1fr}.two .demo{height:340px}.two .inspector{display:grid}.search{width:auto;flex:1}.brand{width:auto}.brand span{display:none}}
+@media(max-width:800px){.frame{display:block;height:auto}nav{position:fixed;inset:114px 0 0;z-index:10;display:none}.navOpen nav{display:flex}header{height:114px;flex-wrap:wrap;position:sticky;top:0;z-index:11;gap:6px;padding:9px 14px}#menu{display:flex;order:-1}.brand{margin-right:auto;font-size:16px}.brand svg{display:none}.search{order:3;flex-basis:100%;padding:7px 10px}header button{padding:5px 9px}main{padding:10px 14px 40px}.title{gap:8px}.title button{font-size:14px;padding:5px 10px}h1{font-size:28px}h1 small{font-size:14px}.intro{font-size:14px;margin-bottom:14px}.under{padding:6px 12px}.below{margin-top:12px}kbd{display:none}.pick select{max-width:65%!important}.two .demo{min-height:330px}.actions{flex-wrap:wrap}.inspector{gap:12px}.search input{font-size:14px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+/* Reading and exclusion feedback */
+.flag:not(:empty){display:inline-block;vertical-align:middle;color:#78400b;background:#fff2d9;border-radius:6px;font-size:12px;font-weight:550;font-style:normal;padding:3px 7px;margin-left:7px;letter-spacing:0}
+.inspectOnly .inspector .between:has(h2)+.slider:before{content:"参数仅作预览";display:block;color:var(--muted);font-size:12px}
+.under button,.tools button{background:var(--wash);border:1px solid var(--edge);color:var(--violet);padding:4px 9px;border-radius:8px}
+.under button:hover,.tools button:hover{background:var(--over)}.under span{font-size:12px}.under span+button{margin-left:auto}
+.under [data-time]{flex:1;min-width:0}.under{flex-wrap:wrap;gap:6px}.under span{flex:1;min-width:95px}
+#toast{width:max-content;max-width:88vw;transition:opacity .14s ease-out}
+body button:not(.stage *){transition:background-color .14s ease-out,color .14s ease-out,border-color .14s ease-out,box-shadow .14s ease-out}
+body button:not(.stage *):active{box-shadow:inset 0 0 0 2px #5340d744}
+#dialogBody .mixRow{display:grid;grid-template-columns:minmax(0,1fr) 128px auto;align-items:center;gap:0 10px;margin:6px 0}
+.mixRow .chip{justify-self:start;max-width:100%}.mixRow [data-scope]{width:100%;max-width:none;font-size:14px;padding-inline:9px}
+.rule{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;background:#fff7e8;color:#603704;border-radius:8px;padding:2px 8px;overflow-wrap:anywhere}
+.rule:empty{display:none}.rule button{flex:none;min-height:30px;font-size:12px;padding:3px 6px}
+@media(max-width:540px){#dialogBody .mixRow{grid-template-columns:minmax(0,1fr) 94px auto;gap:0 3px}.mixRow button{padding:5px;margin:2px}.mixRow .chip svg{display:none}.mixRow [data-scope]{padding-inline:3px}.title h1{overflow-wrap:anywhere}.under button{padding:4px 6px;font-size:12px}.title>div{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){#toast,body button:not(.stage *){transition:none}}
+.stage{position:relative;isolation:isolate;overflow:hidden;min-height:300px;flex:1;display:grid;place-items:center;background:radial-gradient(#d4d6ea .8px,transparent 1px) 0/16px 16px,#eeeff9;container-type:inline-size}.scenic{background:var(--art) center/cover}.weather{position:relative;width:min(75%,315px);padding:23px 26px;color:white;border-radius:25px;font-size:14px;text-shadow:0 1px 6px #1d113987;background:#2519443d;font-weight:500}.weather>*{position:relative}.weather b{font-size:18px}.weather .temp{font:400 64px/1.45 "Segoe UI",sans-serif;display:flex;align-items:center;gap:10px}.s2 .weather{backdrop-filter:blur(calc(var(--a)*1px));background:linear-gradient(126deg,rgb(255 255 255 /calc(var(--b)*1%)),rgb(59 33 87/.24));border:1px solid #ffffff9c;box-shadow:0 15px 55px #20154142,inset 0 1px #ffffff3d}.s15 .weather{backdrop-filter:blur(calc(var(--a)*1px));background:#25194440;border-radius:4px}.s20 .weather{overflow:hidden;box-shadow:0 12px 20px #42144847}.weather .lens,.s20 .weather:after{position:absolute;inset:0;width:100%;height:100%;border-radius:inherit}.s20 .weather:after{content:"";box-shadow:inset 0 2px 1px white,inset 0 -2px 2px white,inset 0 0 15px 3px white;opacity:calc(var(--b)*.01)}.s20 .between,.s20 .temp{text-shadow:0 1px 6px #150c28,0 0 2px #201441}.sample,.slidecard{display:grid;gap:16px;width:min(84%,290px);background:white;padding:24px;border-radius:18px;box-shadow:0 14px 32px #3633651a}.sample input:not([type=checkbox]){border-radius:7px;border:1px solid #ccd0de;padding:9px;width:100%}.sample output{font-size:13px;color:#45409b}.sample button{color:var(--violet);background:var(--wash)}.meter{position:absolute;bottom:16px;left:16px;padding:4px 11px;background:#181934db;border-radius:6px;color:white;font:13px/21px Consolas,monospace;z-index:3}.slidecard{position:absolute;right:0;width:70%;border-radius:18px 0 0 18px;height:195px}.axis{position:absolute;left:30%;height:85%;border-left:1px dashed var(--violet)}.switch{display:flex;align-items:center;justify-content:space-between;gap:8px}.switch i{background:#5748df;width:34px;height:20px;border-radius:15px;padding:3px}.switch i:after{content:'';display:block;background:white;border-radius:50%;height:14px;width:14px;margin-left:auto}.scroller{position:absolute;inset:0;overflow:auto;overscroll-behavior:contain}.scroller:focus-visible{outline-offset:-4px}.track{height:330%}.sticky{height:30.303%;position:sticky;top:0;display:grid;place-items:center;overflow:hidden}.glyph{font:140px/1 "Segoe UI";color:#6450ef}.sun{display:none}.s50 .sun{display:block;width:88px;height:88px;border-radius:50%;background:#fff8b5;box-shadow:0 0 50px #fff7a4}.s50 .sticky:after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(#bb6d9b,#343377);clip-path:polygon(0 30%,30% 10%,60% 40%,85% 0,100% 20%,100% 100%,0 100%)}.s50 .glyph{display:none}.s44 .sticky:before{content:"向下滚动 ↓";position:absolute;top:16px;color:#575473}.s44 .glyph{font-size:105px}.s44 .under:has([data-time]){display:flex}
+@container (max-width:360px){.weather{padding:18px;width:82%;font-size:12px}.weather .temp{font-size:48px}.sample{padding:15px}}.weather{background:#23174460;text-shadow:0 1px 4px #130922,0 0 2px #221632}.s20 .lens{filter:brightness(.77)}.s2 .weather{background:linear-gradient(135deg,rgb(255 255 255/calc(var(--b)*1%)),#49367075),#1a0d3c33}
+.gallery{width:86%;display:grid;gap:calc(var(--a)*1px);grid-template-columns:repeat(3,1fr)}
+.tile,.postcard,.chapter,.split strong,.photo,.asym>div:first-child{background:linear-gradient(#1710330a,#180e3a90),var(--art) center/cover;color:white}
+.tile,.chapter{filter:hue-rotate(calc(var(--i)*54deg));padding:13px;display:flex;flex-direction:column;justify-content:end;border-radius:14px;font-weight:600}
+.s1 .tile{height:112px}.s1:not(.bare) .gallery{grid-template-columns:3fr 2fr 2fr}.s1:not(.bare) .tile:first-child{grid-row:span 2;height:auto;font-size:23px}.s1:not(.bare) .tile:last-child{grid-column:span 2}
+.bare .gallery{grid-template-columns:1fr 1fr;gap:4px}.s63:not(.bare) .gallery{columns:3;column-gap:calc(var(--a)*1px);display:block}.s63 .tile{break-inside:avoid;margin-bottom:9px;height:95px}.s63:not(.bare) .tile:nth-child(3n+1){height:145px}.s68 .gallery{width:calc(var(--a)*1%);grid-template-columns:repeat(auto-fit,minmax(min(100%,84px),1fr));gap:6px;outline:1px dashed #877be2;outline-offset:6px}.s68 .tile{height:80px}
+.stage:has(.gallery){overflow:auto;padding:12px 0}.stage:has(.gallery) .gallery{margin:auto}
+.solo{display:grid;place-items:center;width:146px;height:146px;border-radius:32px;font-size:62px;background:white;color:#584add}
+.s3{background:#e2e7f1}.s3 .solo{--d:calc(var(--a)*1px);background:#e2e7f1;border:none;box-shadow:var(--d) var(--d) 22px #a3aec8,calc(-1 * var(--d)) calc(-1 * var(--d)) 22px white}.s3 .solo[aria-pressed=true]{box-shadow:inset var(--d) var(--d) 18px #a3aec8,inset calc(-1 * var(--d)) calc(-1 * var(--d)) 18px white}
+.s4:not(.bare) .solo{border-radius:calc(var(--a)*1px);background:#ff977e;color:#65233b;box-shadow:inset 10px 12px 14px #ffe2b1ab,inset -14px -20px 22px #cc4061ae,0 20px 25px #c9476738}
+.s5 .solo,.s17 .solo{height:90px;width:min(70%,235px);font:bold 20px "Segoe UI",sans-serif;border-radius:16px}
+.s5:not(.bare) .solo{background:#d1ff4c;border:4px solid #1d1832;box-shadow:calc(var(--a)*1px) calc(var(--a)*1px) #1d1832;color:#1d1832;border-radius:0}
+:is(.s6,.s7) .solo{background:#211649;color:white;width:100%;height:100%;border-radius:0;letter-spacing:.12em;font:bold 10cqw "Segoe UI";text-shadow:0 3px 25px #25084f80}
+.s6:not(.bare) .solo{background:radial-gradient(ellipse at calc(var(--a)*1%) 35%,#ffb595,transparent 48%),radial-gradient(at 5% 94%,#88edff,transparent 65%),radial-gradient(at 88% 99%,#ab7bff,transparent 58%),#713ae1}
+.s7:not(.bare) .solo{background:linear-gradient(calc(var(--a)*1deg),#0c1744 20%,#8972fe 37%,#70eeca 47%,transparent 68%),radial-gradient(ellipse at 10% 58%,#8fd5ff,#3f3cae 63%,#101339)}
+:is(.s8,.s9,.s10) canvas{position:absolute;width:100%;height:100%;object-fit:cover}
+.s11,.s19,.s53,.s55,.s62,.s57{background:#19172f}.s11 .solo,.s19 .solo{color:#fff;background:none}.s11:not(.bare) .solo{text-shadow:0 0 calc(var(--a)*1px) #6bf6fe,0 0 calc(var(--a)*2px) #31cdff,0 0 calc(var(--a)*3px) #4a48ff;font-size:100px}
+.s12:not(.bare) .solo{box-shadow:inset 0 calc(var(--a)*1px) calc(var(--a)*2px) #3021675e}
+.s13 .solo{width:min(76%,230px);height:132px;font-size:20px;padding:24px;border-radius:19px}.s13 small{font-size:14px;color:#66667a}.s13:not(.bare) .solo{box-shadow:0 2px 4px #32265f21,0 calc(var(--a)*1px) calc(var(--a)*2px) #32265f36}
+.s14 .solo,.s18 .solo{border-radius:50%;background:radial-gradient(circle at 35% 20%,#a498ff,#6650e8 50%,#312077)}
+.s14:not(.bare) .solo:before{content:"";z-index:-1;position:absolute;top:calc(50% + 56px);width:145px;height:30px;background:radial-gradient(ellipse,#28244688,transparent 71%);filter:blur(calc(var(--a)*1px))}
+.s17:not(.bare) .solo{background:linear-gradient(white,white) padding-box,linear-gradient(113deg,#36c4dc,#7148f4,#ff755c) border-box;border:calc(var(--a)*1px) solid transparent}
+.s18:not(.bare) .solo{background:radial-gradient(ellipse 18% 12% at calc(var(--a)*1%) 23%,white,#fff9 28%,transparent),radial-gradient(circle at 35% 20%,#a498ff,#6650e8 50%,#312077)}
+.s19 .solo{width:auto;font:bold min(18cqw,92px) "Segoe UI"}.s19:not(.bare) .solo{text-shadow:calc(var(--a)*1px) 0 #ff3577,calc(var(--a)*-1px) 0 #47f8ff}
+.split,.asym{width:90%;display:flex;background:white;border-radius:16px;overflow:hidden;height:225px}.split>*{padding:14px;display:grid;align-content:center}.split label,.asym div:first-child{width:calc(var(--a)*1%)}.split input{width:100%;border:1px solid #bbc0da;padding:6px}.split strong{font-size:min(7cqw,32px);flex:1;word-break:break-all}.asym div:last-child{padding:12px;align-self:center;color:#514995;font-size:min(3.7cqw,15px)}.asym strong{font-size:min(6cqw,25px)}.bare .asym div:first-child{width:50%}
+.hero{display:grid;align-content:center;justify-items:start;width:100%;height:100%;background:rgb(22 15 52/calc(var(--a)*1%));color:white;padding:9%;gap:12px;letter-spacing:.1em}.hero strong{font-size:min(10cqw,52px)}.hero button{color:#292442}
+.typecard{display:grid;width:min(90%,328px);padding:20px;background:white;border-radius:12px;gap:10px}.typecard b{font-size:24px}.typecard small,.typecard div:last-child{color:#5d5885}.s86:not(.bare) .typecard{gap:calc(var(--a)*1px);padding:calc(var(--a)*2px)}.s86:not(.bare) .typecard div:last-child{margin-top:calc(var(--a)*1px)}.s87:not(.bare) .typecard b{font-size:calc(var(--a)*1px)}
+.s89 .sample strong{font-size:30px}.statuses p{padding:5px;color:#147056}.statuses p:nth-child(2){color:#ae3339}.statuses p:last-child{color:#686581}.statuses i{margin-right:14px}
+.rows,.viewframe,.actor:has(.photo),.s90 .actor{width:min(78%,260px);display:grid;gap:12px}.rows div,.viewframe,.actor:has(.photo),.s90 .actor{background:white;padding:16px;border-radius:14px;box-shadow:0 10px 22px #30276915}.rows div{min-height:50px;border-left:6px solid #6e58eb}.rows div:nth-child(2){border-color:#fe9376}.rows div:nth-child(3){border-color:#37b9b5}.photo{border-radius:10px;height:126px}.viewframe{position:relative;height:215px;align-items:start;padding-left:28%;font-weight:bold}.viewframe .photo{position:absolute}
+.s27 .actor{display:grid;place-items:center;font-size:42px;color:white;background:#6556ed;width:140px;height:140px}
+.arena{width:min(82%,360px);height:56px;position:relative;border-bottom:2px solid #b5b4d5}.arena>*{position:absolute;bottom:0}.orb{width:34px;height:34px;transform:translateX(-100%);border-radius:50%;background:#5740d7;box-shadow:inset -3px -6px 9px #23175052}.block{width:40px;height:54px;background:#ff9675;border-radius:7px}.impact{color:#ffde58;font-size:76px;line-height:1;left:48%;transform:translate(-50%,20%);text-shadow:0 2px 5px #be3e10}.trigger{position:absolute;top:16%}
+.pond,.magnet,.hold{background:#5546dd;color:white;position:relative;overflow:hidden;padding:20px 40px;border-radius:18px}.pond i{position:absolute;background:white;width:360px;height:360px;left:50%;top:50%;border-radius:50%}
+.platform{position:absolute;inset:0;background:linear-gradient(#b3ceff,#ffeccf)}.platform:before,.platform:after{content:"";position:absolute;top:56%;bottom:0;width:40%;left:0;background:linear-gradient(#3cab98 9px,#31405d 9px)}.platform:after{left:62%}.heroDot{position:absolute;transform:translate(-50%,-100%);font-size:31px;color:#5d3dec;line-height:1;z-index:1}.s83 .meter{top:13%;bottom:auto}.gamebar,.cue{position:absolute;bottom:15px;display:flex;gap:5px;justify-content:center;align-items:center;padding:4px;background:#ffffffec;border-radius:10px;max-width:96%;font-size:12px}.gamebar button{padding:6px}.s83 .cue{top:0;bottom:auto;text-align:center}
+:is(.s53,.s54,.s55,.s56,.s57,.s58,.s59,.s60,.s61,.s62) .actor{position:relative;font:bold min(14cqw,82px)/1.5 "Segoe UI","Microsoft YaHei",sans-serif;white-space:nowrap;min-height:1.5em;letter-spacing:.025em}
+.s53 .actor span{display:inline-block}.s54 .actor{font-size:min(8cqw,40px);border-right:2px solid}.s56:not(.bare) .actor{color:transparent;background:linear-gradient(calc(var(--a)*1deg),#4430ba,#b12770,#ae4315);background-clip:text}.s58 .actor{position:absolute;left:0;width:max-content}.s59 .actor{font-variant-numeric:tabular-nums}.s60 .actor{font-family:"Segoe UI Variable","Segoe UI",sans-serif}.s60 .actor:after{content:"wght  " attr(data-weight);display:block;font:16px Consolas;text-align:center}.s61 .actor{color:white}.s61:not(.bare) .actor{-webkit-text-stroke:calc(var(--a)*1px) white;color:transparent}.s53,.s55,.s57,.s62{color:white}.s62 .actor span{position:absolute;inset:0;clip-path:inset(37% 0 40%);background:#19172f}
+.pad{touch-action:none;outline-offset:-4px}.s16:before,.s42:before{content:"";position:absolute;inset:0;background:radial-gradient(circle calc(var(--a)*1px) at var(--px) var(--py),transparent 36%,#070322e6)}.s42:before{background:radial-gradient(circle calc(var(--a)*1px) at var(--px) var(--py),#ffd6a2,#d486ff 46%,#4645af)}
+.postcard{width:59%;height:194px;box-shadow:0 20px 36px #1c173580;border:4px solid #fff;border-radius:19px;font:bold min(9cqw,42px) "Segoe UI";letter-spacing:.08em;padding:20px;text-shadow:0 2px 6px #362359}.postcard small{font-size:14px}.hoverfile{padding:20px}.s35 .hoverfile span{visibility:hidden;color:var(--violet)}.s35 .hoverfile:is(:hover,:focus) span,.s35.selected .hoverfile span{visibility:visible}.s36 .hoverfile:is(:hover,:focus),.s36.selected .hoverfile{transform:translateY(calc(var(--a)*-1px));box-shadow:0 20px 26px #2319486b}
+.speck,.cross,.magnify{position:absolute;pointer-events:none;border-radius:50%;transform:translate(-50%,-50%);left:var(--px);top:var(--py)}.speck{background:#7254ef;width:12px;height:12px}.s41{background:#181839}.s41 .speck{background:#ffd690;box-shadow:0 0 12px coral}.s38{cursor:none}.cross{width:calc(var(--a)*1px);aspect-ratio:1;border:1px solid #272244;background:linear-gradient(#272244,#272244) center/1px 100% no-repeat,linear-gradient(#272244,#272244) center/100% 1px no-repeat}.magnify{background:var(--art) center/cover;width:min(48%,175px);aspect-ratio:1;border:3px solid white;box-shadow:0 12px 35px #2a185f80}
+.far,.near{position:absolute;inset:0 0 -80px;background:var(--art) center/cover}.near{background:#2d2464;top:60%;clip-path:polygon(0 0,40% 40%,75% 30%,100% 4%,100% 100%,0 100%)}
+.chapter{height:100%;border-radius:0;padding:24px;font-size:18px}.chapter b{font-size:30px}.s45 .scroller{scroll-snap-type:y mandatory}.s45 .chapter{scroll-snap-align:start}.s47 .chapter{height:130%;justify-content:start;padding:0}.s47 .chapter b,.topnav{position:sticky;top:0;padding:10px;background:#21173ee6}.s47 .chapter p{padding:20px}.s48 .scroller{display:flex;align-items:center;padding:15px;gap:14px}.s48 .chapter{flex:0 0 72%;height:80%;border-radius:17px}.s49 progress{position:absolute;top:0;left:0;width:100%;height:21px;accent-color:#5747ed}.storypic{position:absolute;top:10%;right:10%;height:45%;width:65%;background:linear-gradient(#181138a8,transparent),var(--art) center/cover;color:white;padding:20px;pointer-events:none;border-radius:12px}.topnav{display:flex;justify-content:center;gap:3px;z-index:2}.topnav button{font-size:13px;padding:6px}.feed>div{margin:12px 18px;padding:18px;background:white;border-radius:12px}.more{margin:0 18px 25px}.fab{position:absolute;right:22px;bottom:18px;border-radius:50%;width:54px;height:54px;font-size:26px;background:var(--violet);color:white;box-shadow:0 5px 15px #24135644}
+.shade{position:absolute;inset:0;background:#17113295;display:grid;place-items:center;z-index:4}.pane{background:white;border-radius:16px;padding:16px;max-height:96%;overflow:auto;width:min(90%,300px)}.pane b{display:block;line-height:38px}.exit{float:right}.choices{display:grid;gap:4px;margin-top:12px}.s70 .pane{align-self:end;border-radius:18px 18px 0 0;width:100%;height:calc(var(--a)*1%)}.s71 .pane{justify-self:end;height:100%;max-height:none;width:calc(var(--a)*1%);border-radius:0}.s72 .pane{height:90%;width:92%;background:var(--art) center/contain no-repeat;color:white}.s72 .pane b{display:none}.s72 .exit{color:#222}.pane input{width:100%;padding:7px;border-radius:7px;border:1px solid #a6a6bd}
+.sortline,.swipe{background:#f0eeff;padding:9px;display:flex;align-items:center;gap:4px;border-radius:9px;position:relative;margin:5px 0;touch-action:none;cursor:grab;user-select:none}.sortline button:first-child{margin-left:auto}.sortline button{background:white;padding:5px 9px}
+.sample [role=option]{padding:4px 9px;cursor:pointer}.sample [aria-selected=true]{background:var(--wash);color:#3724a6}.sample details{margin:0;padding:0}.sample summary{cursor:pointer}.hold{touch-action:none;user-select:none}.sample progress{width:100%}.rub{position:relative;overflow:hidden}.swipe{height:70px;margin:0;padding:17px}.rub button{position:absolute;right:0;width:80px;height:100%;background:#3c3285;color:white}.s82 .rub{overflow:visible}.s82 .swipe{z-index:1}.s82 .sample{gap:27px}.s88 button:focus-visible{outline:calc(var(--a)*1px) solid #3724b3}.s91 .sample button{width:calc(var(--a)*1px);height:calc(var(--a)*1px);min-height:0;padding:0;margin-right:5px}
+@media(prefers-reduced-motion:reduce){.s36 .hoverfile:is(:hover,:focus){transform:none}}
+
+.postcard small,.hero small{color:white;text-shadow:0 1px 4px #1f1147}.s72 .openLayer{width:min(42%,180px);aspect-ratio:5/3;background:linear-gradient(transparent,#271845a6),var(--art) center/cover;color:white;align-items:end;border:3px solid white;box-shadow:0 12px 32px #24235d40}.s61:not(.bare) .actor{color:#251941;paint-order:stroke fill;-webkit-text-stroke-width:calc(2px * var(--a))}.s67 .chapter{justify-content:center}.s83 .meter{top:18%}.s83 .platform:focus-visible,.pad:focus-visible{outline-offset:-4px}.s54 .actor{font-size:min(7.6cqw,40px)}
+.s37:before,.s41:before{content:"移动指针，画一条线";opacity:.65}.s41:before{color:white}.s68 .gallery{grid-template-columns:repeat(auto-fit,minmax(min(100%,86px),1fr))}
+.mixScene{position:relative;background:var(--art) center/cover;height:235px;overflow:hidden;border-radius:16px;display:grid;place-items:center}.mixScene>div{background:white;color:#261d49;border-radius:12px;padding:16px;display:grid;gap:10px;width:70%;align-content:center}.mixScene b{font-size:18px}.mixScene button{position:absolute;bottom:10px;left:10px}.mixScene .switch{font-size:13px}.mixScene .switch i{flex:none}
+@media(max-width:1150px){.two .demo{height:410px}.two .under{gap:3px;padding:6px;flex-wrap:wrap}.two .under [data-time]{width:auto;min-width:0;flex:1}.two .pick{min-height:90px}}
+@media(max-width:800px){.two .pick{min-height:0}.two .demo{height:390px}.under{gap:5px;flex-wrap:wrap}.under [data-time]{width:auto;flex:1}.title>div{gap:4px}.pick{flex-wrap:wrap}.demo{min-height:406px}.actions button{min-width:105px}.filter select{max-width:75%}.search{min-width:0}dialog{padding:16px}.gamebar button{padding:4px}.dialogHead{flex-wrap:wrap}}
+@media(max-width:360px){.brand{font-size:16px}header{padding-inline:7px}header button{padding-inline:6px}h1{font-size:22px}}
+
+.curve{position:absolute;left:3%;top:14%;width:23%;background:#ffffffed;border-radius:8px;padding:3px;box-shadow:0 4px 16px #30275d0d}.s81 .swipe{touch-action:pan-y}.s36 .hoverfile{transition:transform .15s ease-out,box-shadow .15s ease-out}.s35 .hoverfile,.s36 .hoverfile{cursor:pointer}
+@container (max-width:410px){.curve{width:27%;left:1%;top:9%}.slidecard{padding:13px}.gamebar button{font-size:12px}.s83 .meter{font-size:12px}}
+
+.t11,.t19{background:#1f1941}.t11:after{content:"✳";text-shadow:0 0 6px #7afcf1,0 0 14px #21bdff}.t19:after{content:"O";text-shadow:2px 0 #45dcfa,-2px 0 #ff6d82}.t12,.t13,.t14,.t17{background:#efeffc}.t12:after,.t13:after,.t14:after,.t17:after{content:"";width:21px;height:21px;border-radius:6px;background:white;box-shadow:0 2px 4px #1b1a5544,0 5px 10px #69589f44}.t12:after{box-shadow:inset 0 4px 7px #22116577}.t14:after,.t18{border-radius:50%;background:radial-gradient(circle at 30% 20%,#b6abff,#4c35c5)}.t18:after{content:"";width:9px;height:6px;border-radius:50%;background:white;transform:translate(-6px,-10px);filter:blur(1px)}.t16{background:radial-gradient(circle at 40% 40%,#ffe8ad,transparent 48%),#15153b}.t17:after{background:linear-gradient(white,white) padding-box,linear-gradient(45deg,#554add,#fc7f95) border-box;border:2px solid transparent;box-shadow:none}
+.suggest{font-size:13px;background:var(--wash);color:var(--violet)}
+.tools{margin-top:-10px}.tools [data-do=playAll]{color:var(--violet);background:var(--wash);padding:6px 12px}
+@media(max-width:800px){.tools{margin-top:2px}}
+
+.magnetArea,.magnetArea:hover{padding:0;border:0;background:transparent;color:white}.magnetArea span{display:block;pointer-events:none}.magnetArea:focus-visible .magnet,.magnetArea:hover .magnet{background:#4030c6}
+.req{overflow-wrap:anywhere}
+@media(prefers-reduced-motion:reduce){.s36.selected .hoverfile{transform:none}.s36 .hoverfile{transition:none}}
+
+.sample details{border:0;border-radius:8px;padding:6px 0}.s83 .cue{top:12px}.s83 .meter{top:24%}
+.shade:not([hidden])~.meter{visibility:hidden}.paneHead{display:flex;justify-content:space-between;align-items:center;gap:8px}.paneHead .exit{float:none;margin-left:auto}.s73 .paneHead{margin-bottom:12px}
+.s86:not(.bare) .typecard{position:relative;padding-right:54px}
+.s86:not(.bare) .typecard b,.s86:not(.bare) .typecard div:last-child{position:relative}
+.s86:not(.bare) .typecard b:before,.s86:not(.bare) .typecard div:last-child:before{content:"";position:absolute;width:100%;bottom:100%;left:0;height:calc(var(--a)*1px);background:#7364e81a;border-inline:1px solid #7664d7}
+.s86:not(.bare) .typecard div:last-child:before{height:calc(var(--a)*2px);background:#12a7941c;border-color:#188774}
+.s86:not(.bare) .typecard b:after,.s86:not(.bare) .typecard div:last-child:after{position:absolute;left:calc(100% + 8px);bottom:calc(100% + var(--a)*.5px);transform:translateY(50%);content:var(--gap);font:600 12px Consolas;color:#5343b4}
+.s86:not(.bare) .typecard div:last-child:after{content:var(--group);bottom:calc(100% + var(--a)*1px);color:#097466}
+.s86 .typecard b{font-size:22px}
+/* The reading surfaces follow the theme. Color studies keep their own paper and ink. */
+:root,.stage{
+ color-scheme:light;
+ --page:#f8f9fc;--surface:#fff;--subtle:#f1f3f9;--line:#dfe1ec;--edge:#cbc9e8;
+ --ink:#191a28;--muted:#565a6e;--violet:#493ac3;--wash:#eeedff;--over:#e2deff;
+ --focus:#6151de;--fill:#5545d5;--strong:#4333ba;--alert:#a33228
+}
+:root[data-theme=dark]{
+ color-scheme:dark;
+ --page:#11131c;--surface:#1c1f2b;--subtle:#262a39;--line:#3a3e52;--edge:#56547b;
+ --ink:#f4f4fc;--muted:#c0c4d9;--violet:#cec8ff;--wash:#363157;--over:#443d70;
+ --focus:#b3a8ff;--fill:#6051dc;--strong:#5141ca;--alert:#ffb8ab
+}
+[data-theme=dark] .brand path{fill:var(--focus)}
+input::placeholder{opacity:1;color:var(--muted)}
+textarea,option{background:var(--surface);color:var(--ink)}
+button:disabled,button:disabled:hover{background:var(--subtle);color:var(--muted);border-color:var(--line)}
+#theme,#menu{padding:0;width:38px;flex:none}
+header>button{white-space:nowrap}
+#query::-webkit-search-cancel-button{display:none}
+#clearSearch{min-height:28px;width:28px;flex:none;padding:0;background:transparent;border:none;color:var(--muted);margin:-4px 0}
+#clearSearch:hover{color:var(--violet);background:var(--wash)}
+#clearSearch:not([hidden])+kbd{display:none}
+#examples{display:flex;flex-wrap:wrap;gap:6px;padding:0 16px 14px}
+#examples button{min-height:30px;border-radius:18px;font-size:12px;padding:4px 9px;background:var(--subtle);color:var(--muted);border:1px solid transparent}
+#examples button:hover,#examples button:focus-visible{background:var(--wash);border-color:var(--edge);color:var(--violet)}
+.actions{gap:6px;flex-wrap:wrap}
+.actions button{min-width:auto;gap:4px;padding-inline:6px}
+.inspector{container-type:inline-size}
+@container(max-width:298px){.actions:has([data-do^=css]:not([hidden])) button{font-size:13px}.actions:has([data-do^=css]:not([hidden])) svg{display:none}}
+@media(max-width:1100px){#examples{padding-inline:8px;gap:4px}#examples button{padding-inline:6px}}
+@media(max-width:800px){
+ body.navOpen{overflow:hidden}
+ nav{overscroll-behavior:contain}
+ #examples{padding-inline:14px}
+ #list{overscroll-behavior:contain}
+ header{align-content:center}
+}
+@media(max-width:365px){header{padding-inline:8px;gap:4px}header>button{padding:5px 7px;gap:3px}.brand{letter-spacing:0}#menu,#theme{width:32px}}
+@media(max-height:480px){#directory{overflow:auto}#list{overflow:visible}}
+/* Background colors of actual specimens are intentional in both themes. */
+.stage{color:var(--ink)}
+.stage:is(.s53,.s55,.s57,.s62){color:white}
+.stage:not(.s89) .sample,.slidecard,.pane,.feed>div,.typecard,.rows,.topnav button,.chapter button{color:var(--ink)}
+.stage button:not(.magnetArea,.fab,.pond,.hold,.openLayer,.rub button,.solo){color:var(--ink)}
+.stage :is(.sample,.pane,.split) input{color:var(--ink);background:white}
+.stage .gamebar,.stage .cue{color:#191a28}
+.stage .hero small,.stage .postcard small{color:white}
+.stage .hero small,.stage .hero strong,.s6 .solo,.s7 .solo,.weather,.mixScene .frosted{
+ text-shadow:0 0 2px #100a25,0 1px 3px #100a25,0 0 8px #100a25
+}
+.weather:before,.mixScene .frosted:before{content:"";position:absolute;inset:0;border-radius:inherit;background:#10092e94;pointer-events:none}
+.weather .lens{z-index:-1}
+.s20 .weather{isolation:isolate}
+.s20 .weather:before{z-index:0;background:#10092e68}
+.s20 .weather:after{pointer-events:none}
+.tile,.chapter,.postcard,.split strong,.storypic,.s72 .openLayer{background-blend-mode:normal,multiply;background-color:#706b78}
+:is(.s6,.s7) .solo,.hero strong,.hero small{-webkit-text-stroke:2px #180f39;paint-order:stroke fill}
+.hero :is(strong,small){background:#10092e96;border-radius:5px;padding-inline:6px;-webkit-text-stroke:0}
+.s37:before,.s41:before{opacity:1}
+.s41:before{background:#19172f;padding:4px 10px;border-radius:7px}
+.s61 .actor{background:#ffffff9c;padding-inline:.14em;border-radius:10px}
+.s61.bare .actor{color:#251941}
+.rule button{color:var(--ink)}
+.mixScene>div{position:relative;--spectrum:linear-gradient(113deg,#36c4dc,#7148f4,#ff755c)}
+.mixScene .rim{background:linear-gradient(white,white) padding-box,var(--spectrum) border-box}
+/* Clip only the rim on translucent panels so the gradient can't fill their center. */
+.mixScene .frosted{background-clip:padding-box!important}
+.mixScene .frosted>*{position:relative}
+.mixScene .rim.frosted:after{
+ content:"";position:absolute;inset:calc(-1 * var(--rim));border-radius:inherit;
+ background:linear-gradient(white,white) padding-box,var(--spectrum) border-box;
+ border:var(--rim) solid transparent;mask:linear-gradient(white,white) padding-box,linear-gradient(white,white) border-box;
+ mask-composite:exclude;pointer-events:none
+}
+@media(max-width:540px){.mixScene>div{padding:8px}.mixScene .switch{gap:2px;flex-wrap:wrap}.mixScene .switch i{width:27px}}
+</style>
+<header><div class="brand"><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><path fill="#5446ed" d="M15 1h6v10l8-7 4 5-10 7h12v6H24l8 7-5 4-6-8v10h-6V24l-8 9-4-5 9-7H1v-6h11L3 8l5-4 7 8z"/></svg>形色<span>设计词典</span></div>
+<button id="menu" aria-label="打开词目"></button><div class="search"><span id="mag"></span><input id="query" type="search" aria-label="搜索词典" placeholder="搜术语或描述效果，例如「弹窗有点弹性」"><button id="clearSearch" aria-label="清空搜索" title="清空搜索" hidden></button><kbd>/</kbd></div>
+<button id="theme"></button><button id="favList"></button><button id="mixList"></button></header>
+<div class="frame"><nav id="directory" aria-label="词典目录"><div class="filter"><select id="category" aria-label="选择分类"></select><span id="count"></span></div><div id="examples" aria-label="试试这样搜"></div><div id="list"></div></nav>
+<main id="content" tabindex="-1"></main></div>
+<dialog id="modal"><div class="dialogHead"><h2 id="dt"></h2><button id="dismiss" aria-label="关闭"></button></div><div id="dialogBody"></div></dialog>
+<div role="status" id="toast"></div>
+<script>const db=[{"id":1,"cn":"便当盒布局","en":"Bento Grid","category":"视觉风格","intro":"把内容排成大小不同、边缘对齐的卡片。","aliases":["便当盒","卡片矩阵","大小不一卡片","拼块"],"definition":"用规则网格中的跨行或跨列模块表达内容主次","use":"数据概览、功能入口","avoid":"需要按行比数的账表","mistake":"所有卡片一样抢眼","implementation":"用 grid 的跨列属性，窄屏按阅读顺序回流","check":"改变间距后边缘仍对齐，主模块面积最大","params":[{"name":"间隙","unit":"px","min":4,"max":28,"value":12,"step":2}],"related":[68,65,63,86],"conflicts":[63],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"叠层只用于局部，缩小画面后复查主体和文字对比","pairs":[68,86]},{"id":2,"cn":"毛玻璃","en":"Glassmorphism","category":"视觉风格","intro":"隔着半透明面板，能看见模糊的背景。","aliases":["磨砂玻璃","雾面","透明卡片","玻璃拟态"],"definition":"用半透明填充和背景模糊分离前后景，前景内容保持清晰","use":"悬浮天气卡、快捷面板","avoid":"密集文字或低对比背景","mistake":"只降透明度会让文字混入背景","implementation":"局部使用 backdrop-filter，后备样式用实色底","check":"换明暗背景，确认字清晰且只有卡片后方失焦","params":[{"name":"模糊半径","unit":"px","min":0,"max":32,"value":16,"step":1},{"name":"白色覆层","unit":"%","min":5,"max":65,"value":24,"step":1}],"related":[13,15,20,89],"conflicts":[20,15],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius","https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/backdrop-filter"],"version":"1.1","care":"只模糊背景，限制滤镜面积。低性能或降低透明度模式使用实色底，检查实际文字对比","pairs":[13,89]},{"id":3,"cn":"新拟物风格","en":"Neumorphism","category":"视觉风格","intro":"按钮和底板同色，靠明暗阴影显出凹凸。","aliases":["软浮雕","软质按钮","新拟物化"],"definition":"让同色控件用相反方向的亮暗投影塑形","use":"少量仪表按钮","avoid":"强光下的关键控件","mistake":"只靠微弱阴影表示可点","implementation":"成对设置高光和暗影，同时保留文字和焦点线","check":"按下时阴影内陷，未按时外凸","params":[{"name":"阴影偏移","unit":"px","min":2,"max":15,"value":7,"step":1}],"related":[12,13,89],"conflicts":[5],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"叠层只用于局部，缩小画面后复查主体和文字对比","pairs":[89]},{"id":4,"cn":"黏土风格","en":"Claymorphism","category":"视觉风格","intro":"图标圆润饱满，像用软陶捏出来的。","aliases":["软陶","胖乎乎","软糖","立体图标"],"definition":"用大圆角和有色内阴影营造柔软体积","use":"儿童产品、趣味徽章","avoid":"密集业务表单","mistake":"内阴影太黑像脏边","implementation":"叠加暖色内高光、冷色内阴影与落影","check":"圆角变化时仍有明确受光面和背光面","params":[{"name":"圆角","unit":"px","min":10,"max":58,"value":37,"step":1}],"related":[18,14,26],"conflicts":[5],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"叠层只用于局部，缩小画面后复查主体和文字对比","pairs":[18]},{"id":5,"cn":"新粗野主义","en":"Neobrutalism","category":"视觉风格","intro":"用粗黑边、亮色和硬阴影突出按钮。","aliases":["粗黑边","硬阴影","撞色","海报风"],"definition":"用实色粗轮廓、偏移硬影和高反差色块划分层次","use":"独立品牌、活动按钮","avoid":"低干扰的长时办公界面","mistake":"阴影与文字重叠","implementation":"保留零模糊投影，给投影预留外边距","check":"阴影边界清晰，按钮标签完整","params":[{"name":"硬阴影偏移","unit":"px","min":0,"max":16,"value":8,"step":1}],"related":[9,10,61],"conflicts":[3,4],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"叠层只用于局部，缩小画面后复查主体和文字对比","pairs":[9]},{"id":6,"cn":"网格渐变","en":"Mesh Gradient","category":"视觉风格","intro":"让多处色块自然融在一起，像晕开的颜料。","aliases":["渐变色斑","彩色晕染","多色融合"],"definition":"在二维网格的多个控制点间插值颜色，示例用柔化色斑近似过渡","use":"封面、海报底图","avoid":"需要精确读数的色阶图","mistake":"多种高饱和色争抢视觉中心","implementation":"可用多层径向渐变近似网格插值","check":"移动色心后过渡平滑且无硬边","params":[{"name":"色块中心","unit":"%","min":10,"max":90,"value":64,"step":1}],"related":[8,7,56],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"叠层只用于局部，缩小画面后复查主体和文字对比","pairs":[8]},{"id":7,"cn":"极光渐变","en":"Aurora Gradient","category":"视觉风格","intro":"让几条柔和的彩色光带交叠在暗色背景上。","aliases":["北极光","彩色光带","极光背景"],"definition":"将柔化的长条色带叠到深色底上","use":"音乐播放器、品牌封面","avoid":"正文阅读区","mistake":"亮带正好穿过浅色文字","implementation":"使用拉长的椭圆渐变，限制模糊区域","check":"改变角度后光带仍连续，暗部可辨","params":[{"name":"倾角","unit":"°","min":-45,"max":45,"value":-20,"step":1}],"related":[6,11,8],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"叠层只用于局部，缩小画面后复查主体和文字对比","pairs":[6]},{"id":8,"cn":"胶片颗粒","en":"Film Grain","category":"视觉风格","intro":"在画面上加细小颗粒，模拟老胶片。","aliases":["噪点","电影颗粒","砂纸质感"],"definition":"叠加细粒度亮度变化，让大色面有胶片质感","use":"摄影、复古海报","avoid":"小字号文字区","mistake":"噪点过强掩盖主体","implementation":"复用固定噪声，以强度系数缩放每个像素的亮度扰动，不持续重绘","check":"调至零应恢复干净原图，放大后颗粒均匀","params":[{"name":"颗粒不透明度","unit":"%","min":0,"max":70,"value":30,"step":1}],"related":[10,6,9],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"高分辨率照片先降采样预览，噪点不要覆盖小字","pairs":[10]},{"id":9,"cn":"半调网点","en":"Halftone","category":"视觉风格","intro":"用大小或疏密不同的圆点表现明暗，像印刷漫画。","aliases":["漫画网点","印刷圆点","波普"],"definition":"用点的覆盖面积表现连续的明暗层次","use":"复古印刷、漫画封面","avoid":"精细线稿和小字","mistake":"缩放时网点与像素网格干涉","implementation":"按局部明暗计算网点半径，网点间距以绘图缓冲区像素为单位","check":"深色区域的点更大，远看可辨主体","params":[{"name":"网点间距","unit":"px","min":4,"max":24,"value":10,"step":1}],"related":[5,10,8],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"叠层只用于局部，缩小画面后复查主体和文字对比","pairs":[5]},{"id":10,"cn":"双色调","en":"Duotone","category":"视觉风格","intro":"用两种颜色分别表现照片的暗部和亮部。","aliases":["双色","两色照片","双色海报"],"definition":"将图像的相对明暗映射到两端指定的颜色之间","use":"系列封面、品牌摄影","avoid":"需要保留真实颜色的商品图","mistake":"两端亮度过近导致主体消失","implementation":"先转灰度再按明暗线性混合两色","check":"换亮部色时阴影仍保持原基色","params":[{"name":"亮部色相","unit":"°","min":0,"max":360,"value":36,"step":1}],"related":[9,8,56],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"叠层只用于局部，缩小画面后复查主体和文字对比","pairs":[9]},{"id":11,"cn":"发光效果","en":"Glow Effect","category":"光影与质感","intro":"亮色图标周围散出一圈柔光。","aliases":["霓虹","外发光","光晕"],"definition":"在发光主体外围叠加渐弱的同色亮度","use":"选中提示、夜间仪表","avoid":"浅底长文本","mistake":"光晕扩大后字形糊成一片","implementation":"保留锐利实心前景，单独控制外影","check":"调大半径也能看清前景的边界","params":[{"name":"发光半径","unit":"px","min":0,"max":44,"value":21,"step":1}],"related":[7,17,18],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"叠层只用于局部，缩小画面后复查主体和文字对比","pairs":[7]},{"id":12,"cn":"内阴影","en":"Inner Shadow","category":"光影与质感","intro":"阴影落在边框内侧，让输入框看起来凹进去。","aliases":["内凹","凹槽","内投影"],"definition":"将阴影裁切到形状内部形成下陷感","use":"输入槽、按下状态","avoid":"普通链接","mistake":"内影盖住内容","implementation":"用 inset 阴影并增加内边距","check":"影子完全落在轮廓内，中心保持清晰","params":[{"name":"内影深度","unit":"px","min":0,"max":20,"value":9,"step":1}],"related":[3,18,13],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"叠层只用于局部，缩小画面后复查主体和文字对比","pairs":[3]},{"id":13,"cn":"多层阴影","en":"Layered Shadows","category":"光影与质感","intro":"叠加近处的窄阴影和远处的柔影，表现悬浮高度。","aliases":["柔和投影","双层阴影","立体层次","多重阴影","分层投影","层次"],"definition":"让近处紧实的接触影配合远处扩散的柔影","use":"弹窗、浮层","avoid":"每行数据都投影的表格","mistake":"两层影子的光向不一致","implementation":"分别设小模糊近影和大模糊远影","check":"近边清楚、远影渐淡，悬浮高度易辨","params":[{"name":"投影距离","unit":"px","min":2,"max":32,"value":16,"step":1}],"related":[14,2,71],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"叠层只用于局部，缩小画面后复查主体和文字对比","pairs":[2,71]},{"id":14,"cn":"环境阴影","en":"Ambient Shadow","category":"光影与质感","intro":"物体周围有一层淡淡的阴影，像放在桌面上。","aliases":["接触阴影","柔影","贴地感"],"definition":"用低对比、弱方向性的遮蔽模拟周围光线受阻","use":"浅底物件、贴地按钮","avoid":"必须突出投影方向的场景","mistake":"偏移过大变成定向投影","implementation":"在接触面附近使用低透明度软影","check":"物体下方影子集中，远离边缘渐淡","params":[{"name":"柔化半径","unit":"px","min":2,"max":36,"value":17,"step":1}],"related":[13,4,18],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"叠层只用于局部，缩小画面后复查主体和文字对比","pairs":[13]},{"id":15,"cn":"背景模糊","en":"Backdrop Blur","category":"光影与质感","intro":"模糊面板后面的景物，面板上的字保持清晰。","aliases":["背景虚化","背后模糊","看不清后面"],"definition":"对元素覆盖区域后方的像素做模糊采样，前景保持锐利","use":"弹窗遮罩、照片上叠字","avoid":"设备性能受限的大面积滚动层","mistake":"给父级加 filter 会连文字一起模糊","implementation":"用 backdrop-filter 并保持背景有透明度","check":"只有背景失焦，文字与图标保持锐利","params":[{"name":"模糊半径","unit":"px","min":0,"max":36,"value":12,"step":1}],"related":[2,24,71],"conflicts":[2,20],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius","https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/backdrop-filter"],"version":"1.1","care":"只模糊背后内容，大半径全屏滤镜先在低端设备测试","pairs":[24,71]},{"id":16,"cn":"聚光效果","en":"Spotlight Effect","category":"光影与质感","intro":"局部变亮，像手电筒跟着鼠标照过去。","aliases":["手电筒","局部照亮","跟随光斑"],"definition":"按指针位置改变局部亮度，周围维持较暗","use":"展览互动、探索式插画","avoid":"关键说明和表格","mistake":"移开指针后关键信息不可见","implementation":"用径向遮罩并提供方向键控制","check":"中心亮度随位置移动，边缘过渡自然","params":[{"name":"光斑半径","unit":"px","min":50,"max":240,"value":135,"step":5}],"related":[42,39,34],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"叠层只用于局部，缩小画面后复查主体和文字对比","pairs":[39]},{"id":17,"cn":"渐变边框","en":"Gradient Border","category":"光影与质感","intro":"颜色沿着边框变化，内部底色不变。","aliases":["彩色边框","渐变描边"],"definition":"将色彩过渡限制在元素边缘","use":"选中卡片、会员徽章","avoid":"所有控件同时强调","mistake":"填充层盖住边框","implementation":"用独立内层与渐变外壳保持圆角差","check":"增厚后内部仍为纯色","params":[{"name":"边框厚度","unit":"px","min":1,"max":10,"value":3,"step":1}],"related":[11,6,56],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"叠层只用于局部，缩小画面后复查主体和文字对比","pairs":[11]},{"id":18,"cn":"镜面高光","en":"Specular Highlight","category":"光影与质感","intro":"在金属或玻璃表面呈现一小片明亮反光。","aliases":["反光点","金属光泽","表面高光"],"definition":"在特定光照和观察方向上出现集中的表面反射","use":"材质预览、拟物图标","avoid":"大段文字背板","mistake":"高光与阴影方向冲突","implementation":"以小范围亮斑模拟镜面反射","check":"调节光位后亮斑移动，球形仍可辨","params":[{"name":"高光位置","unit":"%","min":12,"max":88,"value":31,"step":1}],"related":[20,4,14],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"保持光源方向一致，避免移动的光斑干扰正文阅读","pairs":[20]},{"id":19,"cn":"色差效果","en":"Chromatic Aberration","category":"光影与质感","intro":"让画面边缘出现轻微错位的红蓝色边。","aliases":["红蓝重影","色散","镜头色边"],"definition":"让不同颜色通道的轮廓产生空间偏差","use":"复古镜头、标题特效","avoid":"小字和精细数据图","mistake":"彩边取代原轮廓","implementation":"用红蓝分色偏移模拟镜头色边，文字主体保持清楚","check":"位移为零时各通道重新对齐","params":[{"name":"通道偏移","unit":"px","min":0,"max":12,"value":4,"step":1}],"related":[62,8,10],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"叠层只用于局部，缩小画面后复查主体和文字对比","pairs":[62]},{"id":20,"cn":"液态玻璃","en":"Liquid Glass","category":"光影与质感","intro":"边缘会扭曲背后的图案，像透过圆润的水滴。","aliases":["水晶","水滴","折射","苹果玻璃","流体玻璃"],"definition":"通过边缘折射、透明叠层与镜面高光表现透明材质，本例为二维采样近似","use":"短标签、图标和悬浮控件","avoid":"阅读区和复杂表格","mistake":"整块均匀模糊会失去透镜感","implementation":"沿圆角边缘偏移背景采样，性能不足时退回实色","check":"边缘处的背景线条偏移，内容本身不变形","params":[{"name":"折射位移","unit":"px","min":0,"max":50,"value":24,"step":1},{"name":"高光","unit":"%","min":10,"max":95,"value":70,"step":5}],"related":[18,2,15],"conflicts":[2,15],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"动态折射成本高，可退为静态半透明层，检查文字边缘","pairs":[18]},{"id":21,"cn":"依次入场","en":"Staggered Animation","category":"动画与转场","intro":"列表项按顺序出现，后一项稍晚一点启动。","aliases":["错峰","逐个出现","依次浮现","交错动画"],"definition":"同组元素采用相似轨迹，启动时间按顺序错开","use":"短菜单、相册入场","avoid":"很长的列表","mistake":"每项等前一项结束才开始","implementation":"单项约 360ms，按索引加延迟，长列表限制总时长","check":"拖动时间轴能看到相邻项开始时间不同","params":[{"name":"间隔","unit":"ms","min":30,"max":250,"value":110,"step":10}],"related":[24,25,23],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius","https://web.dev/articles/animations-guide"],"version":"1.1","care":"控制同时运动的元素数量，减弱动态时保留清晰终态","pairs":[24]},{"id":22,"cn":"弹簧动画","en":"Spring Animation","category":"动画与转场","intro":"模拟弹簧的拉力和阻力，让面板自然停稳。","aliases":["有点弹性","有一点弹性","回弹","阻尼","弹窗弹出来","别太弹","弹一下"],"definition":"用阻尼振子描述回位过程。本例从静止出发，阻尼比从小于 1 接近 1 时振荡逐渐减弱","use":"窗口弹出、抽屉归位、拖放反馈","avoid":"连续刷新或精确跟手的操作","mistake":"阻尼太小会反复晃动","implementation":"用二阶弹簧阶跃响应，接近静止再收尾","check":"按当前阻尼检查首次超出终点的比例，临界阻尼应无越界","params":[{"name":"阻尼比","unit":"","min":0.3,"max":1,"value":0.7,"step":0.05},{"name":"固有频率","unit":"Hz","min":1,"max":5,"value":2.5,"step":0.1}],"related":[71,26,30],"conflicts":[23,30],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius","https://web.dev/articles/animations-guide"],"version":"1.1","care":"根据设备帧时钟求解位移，减弱动态时直接就位或淡入，保持焦点稳定","pairs":[71,26]},{"id":23,"cn":"缓动","en":"Easing","category":"动画与转场","intro":"让动画途中改变速度，比如抽屉先快后慢地滑出。","aliases":["先快后慢","丝滑","自然停下","缓出","减速"],"definition":"用时间曲线分配变化进度，本例使用幂函数缓出，指数为 1 时匀速","use":"工具面板和菜单","avoid":"需要匀速的计时指针","mistake":"进出动画机械套同一曲线","implementation":"将归一化时间 t 映射为 1−(1−t)ⁿ，n 取减速指数","check":"指数大于一时起步快、收尾慢，最终不越界","params":[{"name":"时长","unit":"ms","min":180,"max":1500,"value":600,"step":20},{"name":"减速指数","unit":"倍","min":1,"max":5,"value":3,"step":1}],"related":[25,24,71],"conflicts":[22,30],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius","https://web.dev/articles/animations-guide"],"version":"1.1","care":"控制同时运动的元素数量，减弱动态时保留清晰终态","pairs":[71,24]},{"id":24,"cn":"淡入","en":"Fade In","category":"动画与转场","intro":"画面从透明逐渐变得清晰可见。","aliases":["渐入","透明度渐变","慢慢出现"],"definition":"在固定位置把透明度从零升到一","use":"图片载入、视图切换","avoid":"需要解释移动方向的转场","mistake":"淡入时仍占用不可见焦点","implementation":"改变 opacity 并同步交互可用状态","check":"中途位置不变，结束完全可见","params":[{"name":"时长","unit":"ms","min":160,"max":1800,"value":700,"step":20}],"related":[23,21,44],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius","https://web.dev/articles/animations-guide"],"version":"1.1","care":"控制同时运动的元素数量，减弱动态时保留清晰终态","pairs":[23,21]},{"id":25,"cn":"滑入","en":"Slide In","category":"动画与转场","intro":"让侧栏从屏幕边缘滑进来。","aliases":["侧滑","滑出面板","从右进来"],"definition":"从容器外沿指定方向平移到目标位置","use":"抽屉、移动端导航","avoid":"反复出现的即时信息","mistake":"用布局坐标推动周围内容","implementation":"使用 translateX，限定容器溢出","check":"主体从右侧入场，周围布局不跳动","params":[{"name":"时长","unit":"ms","min":160,"max":1600,"value":500,"step":20}],"related":[71,23,24],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius","https://web.dev/articles/animations-guide"],"version":"1.1","care":"控制同时运动的元素数量，减弱动态时保留清晰终态","pairs":[71,24]},{"id":26,"cn":"缩放动画","en":"Scale Animation","category":"动画与转场","intro":"按钮按下时缩小一点，松开后恢复。","aliases":["放大缩小","按压缩小","缩放反馈"],"definition":"围绕锚点改变元素的视觉尺寸","use":"按钮反馈、徽标登场","avoid":"需要文字持续锐利的长文","mistake":"缩放改变可点击范围导致误触","implementation":"对内层使用 scale，外层保留命中区","check":"中心位置不漂移，末帧回到原尺寸","params":[{"name":"起始尺寸","unit":"%","min":50,"max":120,"value":72,"step":1}],"related":[22,30,24],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius","https://web.dev/articles/animations-guide"],"version":"1.1","care":"控制同时运动的元素数量，减弱动态时保留清晰终态","pairs":[22,24]},{"id":27,"cn":"形态变换","en":"Morphing","category":"动画与转场","intro":"让一个轮廓逐渐变成另一个，比如圆变成方块。","aliases":["变形","圆变方","图标变形"],"definition":"沿时间连续插值轮廓或路径控制点","use":"图标状态过渡、标识动画","avoid":"两端形状毫无对应关系","mistake":"路径点顺序错误产生扭结","implementation":"简单图形插值圆角，复杂路径先对齐节点","check":"中间帧轮廓连续，无突跳","params":[{"name":"时长","unit":"ms","min":250,"max":2000,"value":900,"step":50}],"related":[26,28,23],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius","https://web.dev/articles/animations-guide"],"version":"1.1","care":"控制同时运动的元素数量，减弱动态时保留清晰终态","pairs":[26]},{"id":28,"cn":"共享元素转场","en":"Shared Element Transition","category":"动画与转场","intro":"点开相册时，同一张缩略图连续放大成详情大图。","aliases":["图片点开变大","连贯转场","共享元素"],"definition":"让两个视图中同一语义对象的位置和尺寸保持视觉连续","use":"图库缩略图到详情","avoid":"无关页面之间","mistake":"起点或终点重复显示同一张图","implementation":"测量两端矩形，过渡时只绘制一个共享副本","check":"全程只有一个主图，结尾与详情边缘重合","params":[{"name":"时长","unit":"ms","min":240,"max":1600,"value":700,"step":20}],"related":[29,72,23],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius","https://web.dev/articles/animations-guide"],"version":"1.1","care":"控制同时运动的元素数量，减弱动态时保留清晰终态","pairs":[29]},{"id":29,"cn":"布局过渡算法","en":"FLIP Animation","category":"动画与转场","intro":"先算出排版前后的位置差，再让元素平滑移到新位置。","aliases":["列表重排","平滑换位","FLIP","排序动画"],"definition":"先记录布局变化前后的矩形，再用反向变换抵消差异并播放到新位置。本例仅改变位置","use":"卡片换位、排序","avoid":"持续自由拖动阶段","mistake":"逐帧改布局导致反复测量","implementation":"先批量测量首尾位置，再用 transform 插值","check":"交换后内容身份不变，终点吻合新布局","params":[{"name":"时长","unit":"ms","min":240,"max":1600,"value":760,"step":20}],"related":[74,28,23],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius","https://aerotwist.com/blog/flip-your-animations/"],"version":"1.1","care":"控制同时运动的元素数量，减弱动态时保留清晰终态","pairs":[74]},{"id":30,"cn":"越界回落","en":"Overshoot","category":"动画与转场","intro":"元素先超过终点一点，再退回目标位置。","aliases":["冲过头","超调","越过终点","回一点","回弹幅度"],"definition":"先超过目标，再沿连续轨迹回到终点一次","use":"强调面板到位、徽标登场","avoid":"精确对位或边缘空间不足","mistake":"越界后遮挡相邻按钮","implementation":"在约七成时间处设峰值，末帧回到目标值","check":"观察峰值和终点，越界幅度为零时不应冲过终点","params":[{"name":"越界幅度","unit":"%","min":0,"max":22,"value":10,"step":1},{"name":"时长","unit":"ms","min":300,"max":1500,"value":700,"step":20}],"related":[26,22,25],"conflicts":[22,23],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius","https://web.dev/articles/animations-guide"],"version":"1.1","care":"控制同时运动的元素数量，减弱动态时保留清晰终态","pairs":[26]},{"id":31,"cn":"打击停顿","en":"Hitstop","category":"动画与转场","intro":"游戏里命中瞬间短暂停住动作，突出力度。","aliases":["卡肉","命中停顿","打击感","受击停帧"],"definition":"命中时冻结局部动作一小段时间，再恢复模拟","use":"动作游戏的撞击反馈","avoid":"节奏输入和联网全局时钟","mistake":"暂停全部逻辑使输入丢失","implementation":"只冻结撞击双方的表现时钟，保留输入处理","check":"逐帧检查相撞后位置保持设定时长","params":[{"name":"停顿","unit":"ms","min":0,"max":200,"value":85,"step":5}],"related":[32,30,83],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"不暂停输入或网络时钟。提供减弱或禁用选项，暂停长度以毫秒计","pairs":[32]},{"id":32,"cn":"冲击帧","en":"Impact Frame","category":"动画与转场","intro":"碰撞瞬间插入一两帧强对比画面，强调冲击。","aliases":["冲击画面","撞击闪帧","重击强调"],"definition":"在撞击时短暂插入高对比的强调画面，不要求暂停物体运动","use":"低频重要碰撞","avoid":"高频连击和对闪烁敏感的场景","mistake":"连续全屏明暗交替","implementation":"只改撞击局部的形状和对比，减弱动态时静态显示","check":"拖动到碰撞瞬间可看到独立的强调图形","params":[{"name":"强调时长","unit":"ms","min":16,"max":100,"value":48,"step":4}],"related":[31,19,30],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"只在局部短暂强调，避免高频闪烁，允许关闭","pairs":[31]},{"id":33,"cn":"磁吸按钮","en":"Magnetic Button","category":"鼠标交互","intro":"鼠标靠近时，按钮朝指针挪动一点。","aliases":["按钮吸过来","磁性吸附","靠近按钮"],"definition":"指针靠近时按钮图形向指针小幅移动","use":"大尺寸主按钮","avoid":"相邻密集工具栏","mistake":"命中区域也跟着跑","implementation":"固定点击区，按距离衰减内层位移","check":"靠近再离开能归位，键盘仍可操作","params":[{"name":"最大偏移","unit":"px","min":0,"max":34,"value":16,"step":1}],"related":[36,34,40],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"保持真实点击区固定，触屏和减弱动态模式保留原位按钮","pairs":[36]},{"id":34,"cn":"立体倾斜","en":"3D Tilt","category":"鼠标交互","intro":"指针移到卡片一侧，卡片跟着倾斜。","aliases":["卡片跟着歪","倾斜卡片","透视旋转"],"definition":"将指针相对中心的位置映射到横纵两轴旋转","use":"作品封面、展示卡片","avoid":"正文和精细操作区","mistake":"旋转过大导致边缘裁切","implementation":"设置 perspective，限制旋转角","check":"移过中心时两轴归零，移出后回正","params":[{"name":"最大倾角","unit":"°","min":0,"max":35,"value":16,"step":1}],"related":[16,18,36],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"限制每帧更新量，给触屏和键盘提供等价入口","pairs":[16]},{"id":35,"cn":"悬停显示","en":"Hover Reveal","category":"鼠标交互","intro":"鼠标移到文件名上，才显示更多操作。","aliases":["移上去才显示","悬浮出现","隐藏按钮"],"definition":"指针悬停或键盘聚焦时展示辅助操作","use":"文件列表中的次要功能","avoid":"唯一的关键操作入口","mistake":"触屏用户无法悬停","implementation":"同时响应焦点和点击，为操作预留空间","check":"不用鼠标也能看到并使用操作","params":[],"related":[78,36,77],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"限制每帧更新量，给触屏和键盘提供等价入口","pairs":[78]},{"id":36,"cn":"悬停抬升","en":"Hover Lift","category":"鼠标交互","intro":"鼠标移到卡片上，卡片微微上浮、阴影加深。","aliases":["悬浮上移","鼠标移上去浮起来","卡片上浮"],"definition":"指针或焦点进入时，用小幅上移表现可点击性","use":"商品卡、入口","avoid":"逐行操作的表格","mistake":"抬升触发重排或来回抖动","implementation":"仅移动视觉层并增加投影","check":"移出后位置恢复，邻居不移动","params":[{"name":"抬升高度","unit":"px","min":0,"max":24,"value":10,"step":1}],"related":[13,35,33],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"限制每帧更新量，给触屏和键盘提供等价入口","pairs":[13]},{"id":37,"cn":"指针拖尾","en":"Cursor Trail","category":"鼠标交互","intro":"鼠标移动时，身后留下一条逐渐消失的轨迹。","aliases":["鼠标尾巴","轨迹","残影"],"definition":"按时间保留指针路径的有限采样点并逐渐淡出","use":"绘图教学、路线展示","avoid":"需要精确点击的编辑器","mistake":"轨迹拦截点击或不断累积","implementation":"限制点数，图层忽略指针事件","check":"停止移动后尾迹消失，节点数有上限","params":[{"name":"残留点数","unit":"个","min":3,"max":30,"value":14,"step":1}],"related":[41,38,16],"conflicts":[41],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"限制每帧更新量，给触屏和键盘提供等价入口","pairs":[38]},{"id":38,"cn":"自定义指针","en":"Custom Cursor","category":"鼠标交互","intro":"把默认箭头换成放大镜、画笔等图案。","aliases":["鼠标样式","换鼠标","光标变成十字"],"definition":"用工具语义对应的指针形状提示当前操作","use":"取色、瞄准、画布","avoid":"普通文本选择和表单，尤其需要使用系统放大指针时","mistake":"隐藏原生光标却未提供后备","implementation":"仅在操作区隐藏系统指针，用圆环和十字定位，离开后恢复","check":"十字中心与真实指针重合，离开画布恢复","params":[{"name":"指示环直径","unit":"px","min":18,"max":72,"value":36,"step":2}],"related":[39,16,37],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"限制到操作区内，支持键盘定位，系统指针必须可恢复","pairs":[39]},{"id":39,"cn":"图片放大镜","en":"Image Magnifier","category":"鼠标交互","intro":"鼠标停在哪儿，局部窗口就放大那一块。","aliases":["局部放大","看细节","放大镜"],"definition":"保持全图可见，在指针周围展示同一区域的放大采样","use":"商品细节、地图","avoid":"原图分辨率不足","mistake":"放大中心和指针不对齐","implementation":"用同一底图并按指针坐标换算背景偏移","check":"移动到地平线附近，放大圆心仍在地平线上","params":[{"name":"放大倍率","unit":"倍","min":1.2,"max":4,"value":2,"step":0.1}],"related":[38,72,16],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"限制每帧更新量，给触屏和键盘提供等价入口","pairs":[38]},{"id":40,"cn":"点击波纹","en":"Ripple Effect","category":"鼠标交互","intro":"从点击位置向外扩散一圈水波。","aliases":["水波纹","点击涟漪","点击反馈"],"definition":"从操作落点扩张并淡出圆形反馈","use":"触屏按钮、画布确认","avoid":"连续拖动","mistake":"每次都从中心扩散，忽略真实落点","implementation":"把坐标转按钮局部值，键盘用中心","check":"分别点两侧，波纹起点不同","params":[{"name":"扩散时长","unit":"ms","min":200,"max":1200,"value":580,"step":20}],"related":[36,84,33],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"限制每帧更新量，给触屏和键盘提供等价入口","pairs":[36]},{"id":41,"cn":"粒子拖尾","en":"Particle Trail","category":"鼠标交互","intro":"移动指针时，身后散落光点或星屑。","aliases":["星星拖尾","光点跟随","星屑"],"definition":"在指针路径附近发射有独立速度和寿命的粒子","use":"节庆互动、创意画布","avoid":"后台管理工具","mistake":"无限增加粒子引起卡顿","implementation":"限制粒子池，生命周期结束即移除","check":"离开轨迹后光点分散并消失","params":[{"name":"粒子寿命","unit":"ms","min":200,"max":1400,"value":720,"step":20}],"related":[37,11,38],"conflicts":[37],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"限制每帧更新量，给触屏和键盘提供等价入口","pairs":[11]},{"id":42,"cn":"跟随指针的渐变","en":"Cursor-following Gradient","category":"鼠标交互","intro":"鼠标移动时，背景渐变的色彩中心跟着走。","aliases":["鼠标跟随渐变","颜色跟着走","跟随光效"],"definition":"以指针为径向渐变中心，让色彩分布跟随操作","use":"创意封面、互动海报","avoid":"需要稳定颜色判断的画布","mistake":"每帧重排页面","implementation":"仅更新局部渐变中心坐标","check":"指针移到四角时色彩中心同步跟随","params":[{"name":"色斑半径","unit":"px","min":70,"max":400,"value":190,"step":10}],"related":[6,16,7],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"限制每帧更新量，给触屏和键盘提供等价入口","pairs":[6]},{"id":43,"cn":"视差滚动","en":"Parallax Scrolling","category":"滚动效果","intro":"前景移动快，远景移动慢，画面就有了纵深。","aliases":["远慢近快","多层滚动","景深"],"definition":"同一滚动量驱动不同深度图层以不同比例移动，速度相同则无相对视差","use":"风景叙事、产品介绍","avoid":"眩晕敏感人群和表单","mistake":"多层同时快速反向运动","implementation":"固定参照层，远层位移按近层乘比例","check":"速度比调到 1 时两层相对位置不变","params":[{"name":"远景速度比","unit":"倍","min":0,"max":1,"value":0.3,"step":0.05}],"related":[51,46,90],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"减弱动态时远近层保持一致，避免劫持页面滚动","pairs":[51,90]},{"id":44,"cn":"滚动显现","en":"Scroll Reveal","category":"滚动效果","intro":"内容进入可视区域时，触发一次入场动画。","aliases":["滚到才出现","进入视口","渐显","滚动出现"],"definition":"首次跨过可见阈值后按时间入场","use":"长文配图、分段介绍","avoid":"首屏主操作和必读信息","mistake":"脚本未启动时把正文永久藏起来","implementation":"进入可见区域达到阈值后启动计时动画，完成后解除观察。演示用滚动进度 26% 模拟阈值","check":"停下滚动仍会播完，回滚不重复入场","params":[{"name":"时长","unit":"ms","min":160,"max":1200,"value":460,"step":20}],"related":[24,21,51],"conflicts":[46],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"轻量监听滚动，保留键盘浏览和静态阅读路径","pairs":[24]},{"id":45,"cn":"滚动吸附","en":"Scroll Snap","category":"滚动效果","intro":"松手后页面自动停在最近的一张图或一整屏。","aliases":["一屏一屏","自动对齐","整页吸附"],"definition":"结束滚动后让视口对齐附近的指定停靠位置","use":"分屏相册、轮播","avoid":"内容高度超过一屏的正文","mistake":"强吸附使中间内容到不了","implementation":"设置 scroll-snap-type 和子项对齐点","check":"慢滚松开后自动对齐，键盘能到末项","params":[],"related":[48,49,51],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius","https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll_snap"],"version":"1.1","care":"轻量监听滚动，保留键盘浏览和静态阅读路径","pairs":[48]},{"id":46,"cn":"滚动驱动动画","en":"Scroll-driven Animation","category":"滚动效果","intro":"滚得越远，图形转得越多，往回滚就反转。","aliases":["边滚边动","滚动联动","滚动旋转","滚轮控制"],"definition":"将滚动区间的位置比例连续映射为属性值","use":"产品旋转、步骤进度","avoid":"长篇阅读的持续大幅运动","mistake":"用一次性触发替代连续映射","implementation":"用 scroll-timeline 或帧内读取滚动比例","check":"滚到一半约为总角度的一半，回滚同步反转","params":[{"name":"总转角","unit":"°","min":45,"max":720,"value":360,"step":15}],"related":[49,43,50],"conflicts":[44],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius","https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll-driven_animations"],"version":"1.1","care":"每帧合并更新，保留浏览器原生滚动。偏好减弱动态时提供静态或离散刻度","pairs":[49]},{"id":47,"cn":"滚动固定","en":"Sticky Scroll","category":"滚动效果","intro":"滚到某个位置时标题暂时停住，本节结束后再离开。","aliases":["滚动钉住","粘性标题","固定一段"],"definition":"元素在容器界内达到阈值后保持原位，离开容器后释放","use":"分节标题、对照说明","avoid":"可用高度很小的窗口","mistake":"忘记设置阈值或父级意外滚动","implementation":"在分节内部使用 sticky 和 top 偏移","check":"下一节推走上一节标题，无重叠","params":[],"related":[67,51,49],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"轻量监听滚动，保留键盘浏览和静态阅读路径","pairs":[67]},{"id":48,"cn":"横向滚动","en":"Horizontal Scroll","category":"滚动效果","intro":"左右滑动查看更多内容，适合时间轴或相册。","aliases":["左右滑动","横滑","横着滚"],"definition":"用横向视口浏览宽于容器的内容","use":"缩略图带、时间轴","avoid":"主要阅读流程","mistake":"隐藏滚动提示且无按钮","implementation":"保留 overflow-x 并提供前后按钮","check":"触屏滑动和键盘都能到最右项","params":[],"related":[45,63,49],"conflicts":[81],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"轻量监听滚动，保留键盘浏览和静态阅读路径","pairs":[45]},{"id":49,"cn":"滚动进度","en":"Scroll Progress","category":"滚动效果","intro":"顶部细线随阅读进度逐渐变长。","aliases":["阅读进度","进度条","读到哪了"],"definition":"将已滚距离除以可滚总距离，显示相对位置","use":"长文、章节阅读","avoid":"高度频繁变化的列表","mistake":"直接除以内容总高度导致无法满格","implementation":"分母减去视口高度，处理内容不溢出情形","check":"首端为零，末端为百分之百","params":[],"related":[46,47,67],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"轻量监听滚动，保留键盘浏览和静态阅读路径","pairs":[46]},{"id":50,"cn":"滚动控制播放","en":"Scroll Scrubbing","category":"滚动效果","intro":"往下滚让视频前进，往上滚让视频倒放。","aliases":["滚轮控制视频","滚动播放","倒放","逐帧","滚动控制进度"],"definition":"把滚动位置映射到媒体时间轴，前后滚动可逐帧定位","use":"产品拆解、短镜头回放","avoid":"直播和超大未缓冲视频","mistake":"每个滚动事件都请求远程媒体","implementation":"预载关键帧，按首尾都计入的总帧数映射到最近帧，合并重复绘制","check":"停住不跳帧，来回滚到同一位置画面一致","params":[{"name":"片段帧数","unit":"帧","min":12,"max":120,"value":60,"step":6}],"related":[51,49,46],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"片段采用离线程序绘制，生产环境避免每次滚动解码整段视频，提供静态关键帧","pairs":[51]},{"id":51,"cn":"滚动叙事","en":"Scrollytelling","category":"滚动效果","intro":"读到不同段落时，旁边的图表跟着切换内容。","aliases":["边看边讲","滚动讲故事","叙事滚动"],"definition":"滚到不同文字段落时，旁边的视觉内容切换到对应故事阶段","use":"数据报道、概念教学","avoid":"快速操作页","mistake":"图文节奏错位","implementation":"以段落可见范围作为阶段开关，为图像提供文字等价物","check":"回滚时图像能恢复到对应段落","params":[],"related":[47,43,50],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"轻量监听滚动，保留键盘浏览和静态阅读路径","pairs":[47]},{"id":52,"cn":"无限滚动","en":"Infinite Scroll","category":"滚动效果","intro":"接近列表底部时自动加载下一批内容。","aliases":["到底加载更多","无尽列表","无限下拉"],"definition":"接近列表尾端时追加一批数据，保持现有阅读位置","use":"探索式内容流","avoid":"需要页码定位和固定页脚","mistake":"重复请求同一批或焦点丢失","implementation":"观察尾部哨兵，加并发锁和末页状态，保留手动加载","check":"到末尾只追加一批，数据耗尽后停止","params":[{"name":"每批条数","unit":"条","min":3,"max":12,"value":6,"step":1}],"related":[49,48,85],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"保留手动加载与可达的页尾。演示上限为 30 条，真实长列表需回收离屏节点","pairs":[85]},{"id":53,"cn":"动态文字排版","en":"Kinetic Typography","category":"文字与排版","intro":"让字幕随语气或节拍移动、放大、重排。","aliases":["动感字幕","跳字","卡点文字","字幕跟着节奏"],"definition":"按节奏改变文字的位置或层级，让排版本身传达语气","use":"音乐短片、片头","avoid":"长篇台词","mistake":"每个字不停跳动，读不完整","implementation":"按每拍 60000 除以 BPM 毫秒安排重音","check":"每一拍强调一个字，末帧能读完整句","params":[{"name":"节拍速度","unit":"BPM","min":60,"max":180,"value":100,"step":5}],"related":[21,57,61],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"控制同时运动的元素数量，减弱动态时保留清晰终态","pairs":[21]},{"id":54,"cn":"打字机效果","en":"Typewriter Effect","category":"文字与排版","intro":"文字逐字出现，像有人正在输入。","aliases":["逐字出现","打字效果","像在打字"],"definition":"按字素逐个揭示文本，模拟键入节奏","use":"短引语、终端展示","avoid":"用户急需的错误说明","mistake":"拆开组合字符或让读屏逐字播报","implementation":"按字素切分，辅助技术一次读完整句","check":"逐字增加且不跳行，结尾文字完整","params":[{"name":"每字间隔","unit":"ms","min":40,"max":300,"value":120,"step":10}],"related":[55,57,53],"conflicts":[55],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"对复杂文字按字素簇切分，读屏一次读完全文，偏好减弱动态时直接显示全文","pairs":[57]},{"id":55,"cn":"乱字符解码","en":"Text Scramble","category":"文字与排版","intro":"先显示跳动的随机字符，再逐个变成目标文字。","aliases":["乱码变文字","黑客解码","解密字"],"definition":"用短暂随机占位字符替换未揭示的文字，再依次锁定","use":"技术片头、谜题","avoid":"数字金额、敏感提示","mistake":"字符宽度不同引起排版抖动","implementation":"固定字符格宽和随机序列，保留静态可读文本","check":"已锁定字符不再改变，回放终点一致","params":[{"name":"时长","unit":"ms","min":300,"max":2200,"value":1100,"step":50}],"related":[54,62,57],"conflicts":[54],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"控制同时运动的元素数量，减弱动态时保留清晰终态","pairs":[62]},{"id":56,"cn":"渐变文字","en":"Gradient Text","category":"文字与排版","intro":"让颜色沿着字形变化，比如标题从蓝过渡到紫。","aliases":["彩色文字","字体渐变","渐变标题"],"definition":"把背景色彩变化裁切在文字轮廓内","use":"短标题、品牌字","avoid":"小字号长文","mistake":"浅色一端与背景融在一起","implementation":"使用 background-clip 文字裁切并保留纯色回退","check":"两端文字与底色均有足够对比","params":[{"name":"渐变角度","unit":"°","min":0,"max":360,"value":110,"step":5}],"related":[17,6,89],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"控制同时运动的元素数量，减弱动态时保留清晰终态","pairs":[17]},{"id":57,"cn":"文字揭示","en":"Text Reveal","category":"文字与排版","intro":"像拉开幕布一样，逐渐露出原本被遮住的文字。","aliases":["遮罩文字","幕布揭开","文字擦入"],"definition":"改变遮罩范围，连续露出已有的完整排版","use":"海报标题入场","avoid":"需要立即阅读的操作提示","mistake":"用容器改宽导致换行","implementation":"通过 clip-path 插值改变可见区","check":"揭开时文字本身不移动、不换行","params":[{"name":"时长","unit":"ms","min":200,"max":1800,"value":800,"step":20}],"related":[24,53,54],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"控制同时运动的元素数量，减弱动态时保留清晰终态","pairs":[24]},{"id":58,"cn":"跑马灯","en":"Text Marquee","category":"文字与排版","intro":"长标题沿一行连续移动，循环展示。","aliases":["循环文字","字幕横滚","滚动公告"],"definition":"让一行文字连续平移，首尾拼接成循环","use":"场馆短公告、片尾装饰","avoid":"关键通知和长段阅读","mistake":"无暂停或副本被读屏重复朗读","implementation":"复制一段相同宽度的内容，只移动一个周期","check":"周期首尾画面对齐，可随时暂停","params":[{"name":"一轮时长","unit":"秒","min":3,"max":18,"value":8,"step":1}],"related":[57,90,48,88],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"提供暂停，辅助技术只读一次，减弱动态时显示静态全文","pairs":[90,88]},{"id":59,"cn":"数字递增动画","en":"Count-up Animation","category":"文字与排版","intro":"数字从起点快速跳到目标值，比如销量从零涨到一万。","aliases":["计数器","数字滚动","数字跳动"],"definition":"在限定时间内将起点数值插值为最终值","use":"仪表盘首次载入","avoid":"交易金额、实时读数","mistake":"把模拟增长误当真实变化","implementation":"使用等宽数字，读屏只报最终值","check":"结束时精确显示目标数，暂停不再增加","params":[{"name":"目标数","unit":"","min":100,"max":10000,"value":3200,"step":100}],"related":[23,85,21],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"控制同时运动的元素数量，减弱动态时保留清晰终态","pairs":[23]},{"id":60,"cn":"可变字体动画","en":"Variable Font Animation","category":"文字与排版","intro":"让同一款字体的粗细或宽窄连续变化。","aliases":["字重变化","字体粗细变化","可变字重"],"definition":"沿可变字体的字重轴连续改变笔画粗细","use":"品牌标题、强调状态","avoid":"缺少对应字体轴的正文","mistake":"用缩放冒充字重变化","implementation":"选择支持 wght 轴的字体，缺失时提供固定字重","check":"笔画随进度加粗，字号保持不变","params":[{"name":"目标字重","unit":"","min":400,"max":900,"value":850,"step":10}],"related":[53,87,56],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius","https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Fonts/Variable_fonts"],"version":"1.1","care":"确认字库带有 wght 轴，否则选择可读的静态字重","pairs":[53]},{"id":61,"cn":"文字描边","en":"Text Stroke","category":"文字与排版","intro":"给每个字加一圈轮廓线，让字幕在复杂背景上更好认。","aliases":["描边字","字体轮廓","字幕黑边"],"definition":"沿字形轮廓增加一层对比色线条","use":"视频字幕、复杂图片上的标题","avoid":"小字号正文","mistake":"粗描边堵塞字腔","implementation":"先绘制外描边，再填充字形","check":"检查图片明暗交界处的字形，描边不能堵塞字腔","params":[{"name":"描边宽度","unit":"px","min":0,"max":6,"value":2,"step":0.5}],"related":[89,53,10],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"控制同时运动的元素数量，减弱动态时保留清晰终态","pairs":[89]},{"id":62,"cn":"故障效果","en":"Glitch Effect","category":"文字与排版","intro":"让文字短暂抖动、错位或分色，模拟信号干扰。","aliases":["故障字","画面错位","信号干扰"],"definition":"将字形切成局部条带并短暂水平错移","use":"科技片头、游戏标志","avoid":"高频闪烁和阅读页面","mistake":"持续抖动影响阅读","implementation":"局部裁切文字副本并平移，原文保持静态可访问","check":"错位只发生在部分条带，结尾回到原字形","params":[{"name":"横向错位","unit":"px","min":0,"max":22,"value":9,"step":1}],"related":[19,55,90],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"避免反复闪动，偏好减弱动态时直接显示原文","pairs":[90]},{"id":63,"cn":"瀑布流","en":"Masonry Layout","category":"页面布局","intro":"不同高度的图片紧凑排列，像拼贴照片墙。","aliases":["长短不齐的图片墙","拼图墙","Pinterest"],"definition":"多列内允许每张图片保持自身高度，尽量减少空洞","use":"照片墙、灵感收集","avoid":"依赖严格逐行阅读的时间线","mistake":"视觉顺序和键盘顺序脱节","implementation":"用分栏保持纵向阅读顺序，动态列表可按最短列分配","check":"长短图不被拉伸，列内空隙一致","params":[{"name":"列间距","unit":"px","min":4,"max":26,"value":12,"step":1}],"related":[1,68,72],"conflicts":[1],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"窄屏和放大模式都要保持逻辑阅读顺序","pairs":[68,72]},{"id":64,"cn":"分屏布局","en":"Split Screen","category":"页面布局","intro":"左右分区同时显示内容，比如左边编辑、右边预览。","aliases":["一边编辑一边预览","左右两栏","双栏"],"definition":"将相互关联的两个视图并排呈现，共享同一状态","use":"编辑与预览、前后对照","avoid":"两个区域都需要大画布的小屏","mistake":"窄栏没有最小宽度","implementation":"允许调节分隔线，小屏改为纵向排列","check":"改左侧文字，右侧同步更新","params":[{"name":"左栏占比","unit":"%","min":30,"max":70,"value":44,"step":1}],"related":[65,68,71],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"窄屏可上下分区或切换标签页，预览与编辑同步且保留输入焦点","pairs":[65]},{"id":65,"cn":"非对称布局","en":"Asymmetric Layout","category":"页面布局","intro":"一边放大图，另一边放少量文字，突出主次。","aliases":["不对称版式","左大右小","偏心构图","非对称","非对称页面布局","不对称布局"],"definition":"以不等面积的图文和留白形成平衡与主次","use":"杂志专题、作品集","avoid":"同等权重的对比项","mistake":"尺寸不同却没有对齐基准","implementation":"按比例分轨并保留共同边线","check":"改变主图占比时标题仍完整可读","params":[{"name":"主图占比","unit":"%","min":45,"max":78,"value":64,"step":1}],"related":[66,64,86],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"窄屏和放大模式都要保持逻辑阅读顺序","pairs":[66]},{"id":66,"cn":"首屏主视觉区","en":"Hero Section","category":"页面布局","intro":"页面开头用主图、标题和关键操作说明产品用途。","aliases":["头图","首屏大图","大标题","横幅"],"definition":"在页面开头集中表达主题、价值和首要行动","use":"产品介绍、专题首页","avoid":"每天反复操作的工作台","mistake":"主按钮淹没在背景中","implementation":"为主标题和行动区预留安全区域","check":"不滚动就能看出主题和首要操作","params":[{"name":"遮罩浓度","unit":"%","min":20,"max":85,"value":50,"step":1}],"related":[65,61,89],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"窄屏和放大模式都要保持逻辑阅读顺序","pairs":[65]},{"id":67,"cn":"吸顶导航","en":"Sticky Navigation","category":"页面布局","intro":"向下阅读时，导航栏留在顶部，随时能切换栏目。","aliases":["顶部固定","导航一直在","顶栏不消失"],"definition":"导航到达顶部后持续可见，方便跨区跳转","use":"长页面、多节帮助中心","avoid":"本就很矮的横屏","mistake":"遮挡锚点标题和键盘焦点","implementation":"设置 sticky 和内容滚动留白","check":"点击导航后目标标题完整显示","params":[],"related":[47,49,73],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"窄屏和放大模式都要保持逻辑阅读顺序","pairs":[47]},{"id":68,"cn":"响应式网格","en":"Responsive Grid","category":"页面布局","intro":"窗口变窄时，内容从四列自动改成两列或一列。","aliases":["手机自适应","自动换列","响应式布局"],"definition":"根据可用宽度和最小单元宽度自动分配列数","use":"卡片库、商品目录","avoid":"必须保持二维关系的矩阵","mistake":"固定列宽挤出横向滚动","implementation":"按可用宽度调整列数，最小格宽约 86px，保留 6px 间隙","check":"缩小容器时列数减少，信息不被截断","params":[{"name":"容器宽度","unit":"%","min":45,"max":100,"value":94,"step":1}],"related":[1,63,86],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"窄屏和放大模式都要保持逻辑阅读顺序","pairs":[1]},{"id":69,"cn":"悬浮操作按钮","en":"Floating Action Button","category":"页面布局","intro":"滚动列表时，右下角的新建按钮仍然可用。","aliases":["右下角加号","悬浮按钮","FAB"],"definition":"把高频的单一主操作固定在内容上方","use":"记事本新建、地图定位","avoid":"存在多个同等重要操作","mistake":"浮钮盖住列表最后一项","implementation":"考虑安全区并给列表末尾留出空间","check":"滚到末项仍能看清文字并触发新建","params":[],"related":[70,40,91],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"保留键盘入口，退出后恢复焦点，避免遮挡主操作","pairs":[70]},{"id":70,"cn":"底部面板","en":"Bottom Sheet","category":"页面布局","intro":"从手机屏幕底部拉出分享或筛选选项。","aliases":["底部弹出","半屏菜单","底部抽屉"],"definition":"从下边缘进入的补充操作区保留当前页面背景","use":"手机分享、轻量筛选","avoid":"需要长时间输入的复杂表单","mistake":"只支持滑动关闭","implementation":"提供明确关闭入口，模态时管理焦点和返回","check":"能用按钮或 Escape 关闭并回到原入口","params":[{"name":"面板高度","unit":"%","min":38,"max":85,"value":58,"step":1}],"related":[25,78,71,88],"conflicts":[71],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"保留键盘入口，退出后恢复焦点，避免遮挡主操作","pairs":[78,88]},{"id":71,"cn":"侧边抽屉","en":"Drawer","category":"页面布局","intro":"从侧边展开设置面板，关闭后仍停在原页面。","aliases":["侧滑菜单","侧边栏","侧面板","Drawer"],"definition":"从左右边缘展开辅助内容，保持主视图的上下文","use":"筛选器、属性面板","avoid":"必须持续对照的两个视图","mistake":"关闭后丢失滚动位置","implementation":"保留入口焦点，关闭时归还，不遮挡退出控件","check":"打开后可操作，Escape 关闭并返回入口","params":[{"name":"面板宽度","unit":"%","min":48,"max":90,"value":68,"step":1}],"related":[22,25,78,23,13],"conflicts":[70],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"打开模态抽屉时约束焦点，关闭后归还。常驻工具栏不应困住键盘焦点","pairs":[23,13]},{"id":72,"cn":"灯箱预览","en":"Lightbox","category":"页面布局","intro":"点击图片后原地放大，周围背景变暗。","aliases":["大图预览","点图放大","暗背景看图"],"definition":"在遮罩上方突出当前媒体，关闭后返回缩略图","use":"相册、商品图","avoid":"频繁对照多张图的工作流","mistake":"遮罩下方仍可被键盘选中","implementation":"限制焦点范围，关闭时恢复原焦点","check":"打开后可按 Escape 返回同一缩略图","params":[],"related":[28,39,63],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"保留键盘入口，退出后恢复焦点，避免遮挡主操作","pairs":[28]},{"id":73,"cn":"命令面板","en":"Command Palette","category":"操作体验与游戏手感","intro":"按快捷键调出搜索框，输入功能名就能执行。","aliases":["快捷键搜索功能","全局命令","搜功能","CtrlK"],"definition":"通过统一的可搜索入口定位并执行命令","use":"编辑器、桌面工具","avoid":"只有一个操作的页面","mistake":"只支持快捷键且无法发现","implementation":"提供可见入口、方向键选择和回车执行","check":"仅用键盘找到并执行命令，取消时焦点返回","params":[],"related":[75,78,88],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"保留键盘入口，退出后恢复焦点，避免遮挡主操作","pairs":[75]},{"id":74,"cn":"拖放","en":"Drag and Drop","category":"操作体验与游戏手感","intro":"拖动文件到目标位置，松手完成移动或排序。","aliases":["拖拽","拖动排序","拉过去","重新排列"],"definition":"选中对象并移动到有效目标后提交位置变化","use":"清单排序、素材编排","avoid":"必须精确对位的小触屏","mistake":"没有键盘或单击替代方案","implementation":"用 Pointer Events 支持触屏，并提供上下移按钮","check":"用手指和按钮得到相同顺序，取消不改数据","params":[],"related":[29,79,88],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"同时提供移动按钮，重排后焦点跟随项目","pairs":[29]},{"id":75,"cn":"自动补全","en":"Autocomplete","category":"操作体验与游戏手感","intro":"输入前几个字，系统就列出可能的完整选项。","aliases":["输入建议","联想词","搜索候选","自动填充"],"definition":"根据已输入的片段列出可选结果，用户确认后填入","use":"城市选择、文档检索","avoid":"敏感字段或强制猜测输入","mistake":"覆盖用户还没选定的内容","implementation":"使用组合框语义，方向键选项、回车确认，兼容中文输入法","check":"输入可筛选，取消保留原输入，回车填入当前项","params":[],"related":[76,73,88],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius","https://www.w3.org/WAI/ARIA/apg/patterns/combobox/"],"version":"1.1","care":"保留键盘入口，退出后恢复焦点，避免遮挡主操作","pairs":[76]},{"id":76,"cn":"防抖","en":"Debounce","category":"操作体验与游戏手感","intro":"等连续输入停顿片刻再搜索，减少重复请求。","aliases":["别每敲一个字就刷新","停下来再搜索","输入防抖","别频繁请求","打完字再查"],"definition":"重复输入会重新计时，本例只在最后一次输入后静默足够时间才自动查询","use":"联想搜索、草稿保存","avoid":"需要连续跟手的画笔","mistake":"忽略中文选字，或旧请求覆盖新结果","implementation":"重设定时器，避开输入法合成期，回车取消等待，按序号丢弃旧结果","check":"连续输入只查一次，回车不重复查询。倒序返回时只显示最新结果","params":[{"name":"等待","unit":"ms","min":100,"max":1000,"value":300,"step":50}],"related":[75,85,73],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius","https://developer.mozilla.org/en-US/docs/Glossary/Debounce"],"version":"1.1","care":"不要延迟输入回显，取消过时任务并忽略晚到的旧结果","pairs":[75]},{"id":77,"cn":"原位编辑","en":"Inline Editing","category":"操作体验与游戏手感","intro":"直接点击列表里的文件名修改，无需另开窗口。","aliases":["就地修改","双击改名","直接改名字"],"definition":"将展示位置临时切换为编辑控件，保留原上下文","use":"名称、表格单元格","avoid":"需要多字段校验的长表单","mistake":"误触失焦就静默提交","implementation":"明确提供保存和取消，失败保留输入","check":"回车保存，Escape 取消且保留原值","params":[],"related":[79,35,88],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"提供明确的结果提示，避免重复提交，保留无手势入口","pairs":[79]},{"id":78,"cn":"渐进式披露","en":"Progressive Disclosure","category":"操作体验与游戏手感","intro":"先展示常用设置，点开高级选项再看细节。","aliases":["高级选项","用时展开","折叠设置","渐进展示"],"definition":"按任务层级延后展示低频信息和高级选项","use":"复杂设置、初学者界面","avoid":"必须提前知道的费用和风险","mistake":"把必要信息一起藏起来","implementation":"保持主要操作可见，用展开按钮表达状态","check":"默认能完成常用任务，展开后可操作高级项","params":[],"related":[71,73,35],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"提供明确的结果提示，避免重复提交，保留无手势入口","pairs":[71]},{"id":79,"cn":"撤销操作","en":"Undo Pattern","category":"操作体验与游戏手感","intro":"移动文件后提供撤销入口，点一下就能还原。","aliases":["撤回","后悔药","恢复上一步","取消归档"],"definition":"操作生效后在限定时间内允许反向操作","use":"归档、移动、批量整理","avoid":"不可逆的外部提交","mistake":"只隐藏提示却没有恢复原数据","implementation":"保存原条目和位置，提供等价键盘入口与长期恢复途径","check":"点击归档再撤销，原内容和位置都恢复","params":[{"name":"撤销窗口","unit":"秒","min":3,"max":20,"value":8,"step":1}],"related":[81,84,77],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"提供明确的结果提示，避免重复提交，保留无手势入口","pairs":[81]},{"id":80,"cn":"长按","en":"Long Press","category":"操作体验与游戏手感","intro":"按住一会儿再触发操作，比如呼出快捷菜单。","aliases":["按住不放","长按触发","按住菜单"],"definition":"在持续按压达到阈值后触发次要操作","use":"触屏快捷菜单","avoid":"唯一的高频入口","mistake":"滑动途中仍被当成长按","implementation":"移开或取消指针时清除计时，另设普通按钮","check":"提前松开不触发，按够时间只触发一次","params":[{"name":"触发时长","unit":"ms","min":300,"max":1200,"value":600,"step":50}],"related":[81,40,91],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"按下到释放期间处理手势取消、移出和失焦，另设可见按钮供触屏和键盘使用","pairs":[81]},{"id":81,"cn":"滑动操作","en":"Swipe Actions","category":"操作体验与游戏手感","intro":"向左滑动一条消息，露出归档或删除按钮。","aliases":["左滑删除","右滑操作","滑出按钮"],"definition":"横向拖动列表项，跨过阈值才展开隐藏操作","use":"消息归档、邮件整理","avoid":"与横向滚动冲突的列表","mistake":"一滑就执行不可逆动作","implementation":"判定主方向，露出操作后再确认，保留按钮","check":"短滑复位，长滑只露出按钮，纵向仍能滚动","params":[{"name":"触发距离","unit":"px","min":30,"max":100,"value":60,"step":5}],"related":[79,80,35],"conflicts":[48],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"横滑保留纵向平移，执行前二次确认，键盘可切换并选择操作","pairs":[79]},{"id":82,"cn":"边缘回弹","en":"Rubber Banding","category":"操作体验与游戏手感","intro":"滚到尽头再拉会有阻力，松手后弹回边界。","aliases":["拉到头回弹","橡皮筋","边界阻力"],"definition":"在滚动边界增加非线性阻力，释放后恢复边界","use":"触屏相册、边界反馈","avoid":"精确滚动或易晕动场景","mistake":"与浏览器原生回弹重复","implementation":"对越界距离用饱和函数，释放时回零","check":"越拉越费力，松手后内容回原位","params":[{"name":"最大拉伸","unit":"px","min":18,"max":100,"value":68,"step":2}],"related":[22,45,90],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"提供明确的结果提示，避免重复提交，保留无手势入口","pairs":[22]},{"id":83,"cn":"土狼时间","en":"Coyote Time","category":"操作体验与游戏手感","intro":"游戏角色刚走出平台边缘，短时间内仍能起跳。","aliases":["土狼跳","跳跃宽限","离开平台还能跳","踩空也能跳"],"definition":"刚离开平台时短暂保留一次地面起跳资格，本例把宽限边界算在窗口内","use":"平台跳跃游戏","avoid":"要求严格起跳时机的竞赛模式","mistake":"没有消耗资格导致空中连跳","implementation":"记录离地时刻，首次起跳立即清空资格","check":"以离开平台后经过的时间与宽限比较，边界时刻仍允许一次地面跳跃","params":[{"name":"宽限时间","unit":"ms","min":0,"max":250,"value":120,"step":10}],"related":[31,22,85],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"按实际时间计，不随帧率改变宽限，不额外发放空中跳跃","pairs":[31]},{"id":84,"cn":"乐观更新","en":"Optimistic UI","category":"操作体验与游戏手感","intro":"点赞后界面先加一，服务器保存失败就还原并提示。","aliases":["先点赞","秒赞","先显示后保存","失败回滚"],"definition":"在服务器确认前先展示预期状态，失败时撤回并解释","use":"可恢复的点赞或收藏","avoid":"支付、转账等高风险操作","mistake":"只更新界面不处理失败","implementation":"保存旧值并隔离并发提交，失败时回滚并提示","check":"模拟失败后数值恢复，成功时保留变化","params":[{"name":"模拟延迟","unit":"ms","min":300,"max":3000,"value":1200,"step":100}],"related":[79,85,40],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius","https://react.dev/reference/react/useOptimistic"],"version":"1.1","care":"提供明确的结果提示，避免重复提交，保留无手势入口","pairs":[79]},{"id":85,"cn":"感知延迟","en":"Perceived Latency","category":"操作体验与游戏手感","intro":"用户感觉等了多久。点击后立即给出反馈，等待感会减轻。","aliases":["感觉快一点","等待感","加载反馈","点了没反应"],"definition":"在相同等待时长下，及时反馈会改变用户对响应速度的感受","use":"加载列表、保存任务","avoid":"用提前显示成功来掩盖仍未完成的请求","mistake":"用假完成掩盖真正失败","implementation":"先反馈已收到，再显示真实完成结果","check":"两侧耗时相同，一侧先显示占位状态","params":[{"name":"实际等待","unit":"ms","min":500,"max":3500,"value":1600,"step":100}],"related":[84,76,21],"conflicts":[],"sources":["https://www.xiaoheihe.cn/app/bbs/link/6c2472f2ca32","https://www.teapawt.net/afabriciius"],"version":"1.1","care":"使用可被读屏感知的状态，避免重复播报，不能虚报实际完成时间","pairs":[84]},{"id":86,"cn":"间距系统","en":"Spacing Scale","category":"基础规范与可访问性","aliases":["留白","空白太挤","间隔不统一","呼吸感"],"intro":"把相关信息放近一点，把不同组拉开。","definition":"用少量可复用的间距级别表达分组和节奏","use":"表单、列表、仪表盘","avoid":"图文碰撞需光学微调的海报","mistake":"所有距离都设成一样，分组反而消失","implementation":"组内用一个基准，组间和内边距用两倍","check":"缩放后同组更近且正文没有裁切","params":[{"name":"基准间距","min":4,"max":16,"value":8,"step":2,"unit":"px"}],"related":[87,68,65],"conflicts":[],"version":"1.1","sources":["https://carbondesignsystem.com/elements/spacing/overview/"],"care":"大字号下允许纵向增长，别用固定卡片高度","pairs":[87]},{"id":87,"cn":"文字层级","en":"Typographic Hierarchy","category":"基础规范与可访问性","aliases":["字体层级","字号体系","哪个是标题","没有重点"],"intro":"只扫一眼，也能看出标题、正文和注释。","definition":"通过字号、字重、行高和组间留白建立阅读先后顺序，语义层级与视觉层级应一致","use":"长文、资料卡、产品页","avoid":"所有数字必须同权比较的密集表格","mistake":"只用浅色来弱化次要信息","implementation":"标题加粗，正文 14px，注释保留清晰对比，结构使用语义标题","check":"放大后各级文字可辨且没有重叠","params":[{"name":"标题字号","min":18,"max":42,"value":28,"step":1,"unit":"px"}],"related":[86,89,60],"conflicts":[],"version":"1.1","sources":["https://carbondesignsystem.com/elements/typography/overview/"],"care":"尊重字号缩放，避免层级过多","pairs":[86]},{"id":88,"cn":"键盘焦点可见","en":"Focus Visible","category":"基础规范与可访问性","aliases":["焦点环","焦点丢了","Tab键","看不出选中了谁"],"intro":"按 Tab 时看得出下一次回车会操作哪里。","definition":"键盘可操作元素获得焦点时有可见标识","use":"按钮、表单、导航","avoid":"纯装饰图案不应加入键盘顺序","mistake":"清除浏览器轮廓却没有替代样式","implementation":"用 :focus-visible 外轮廓，和控件隔开 2px","check":"Tab 正反向遍历时指示清楚且没有被裁掉","params":[{"name":"轮廓宽度","min":2,"max":6,"value":3,"step":1,"unit":"px"}],"related":[91,73,75],"conflicts":[],"version":"1.1","sources":["https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html"],"care":"不要只在悬停时画焦点，测试高对比模式","pairs":[91]},{"id":89,"cn":"文字对比度","en":"Text Contrast","category":"基础规范与可访问性","aliases":["灰字太浅","文字不清楚","字太淡","颜色对比"],"intro":"看白底上的灰字够不够清楚。","definition":"按较亮色与较暗色的相对亮度分别加 0.05 后相除计算对比度，白底灰字只是一种情况","use":"界面正文、表单提示、字幕","avoid":"不能据此判断字号和阅读顺序是否合适","mistake":"只测纯色底，忽略照片和透明叠层","implementation":"按 sRGB 线性化计算亮度，使用白底，灰字三通道同值","check":"按 WCAG AA 普通正文至少 4.5∶1，使用未舍入值判断","params":[{"name":"灰阶值","min":0,"max":255,"value":105,"step":1,"unit":""}],"related":[87,2,92],"conflicts":[],"version":"1.1","sources":["https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"],"care":"灰阶演示只覆盖白底，实际作品要测最终合成颜色","pairs":[87]},{"id":90,"cn":"减弱动态效果","en":"Reduced Motion","category":"基础规范与可访问性","aliases":["减少动效","头晕","晕动","不要晃","关掉动画"],"intro":"保留状态变化，减少让人不适的大幅移动。","definition":"响应用户的减弱动态偏好，为非必要位移和缩放提供更平静的替代反馈","use":"转场、视差、浮层","avoid":"必要的轨迹教学应另给可控逐帧方式","mistake":"关掉动画也丢掉了完成提示","implementation":"读取 prefers-reduced-motion，开启时取消大幅位移，保留短淡入","check":"两种模式都能看到保存结果，减弱模式没有横移","params":[],"related":[24,43,50],"conflicts":[],"version":"1.1","sources":["https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html"],"care":"只在用户主动播放时展示完整动效","pairs":[24]},{"id":91,"cn":"触控目标尺寸","en":"Target Size","category":"基础规范与可访问性","aliases":["热区","按钮点不到","总点错","手指太粗","点击区域"],"intro":"图标可以很小，手指能点到的范围要足够大。","definition":"按实际可接受指针输入的区域度量目标尺寸","use":"移动工具栏、相邻图标","avoid":"内联文本等例外要单独判断","mistake":"加大图标却没有扩大点击范围","implementation":"扩大按钮内边距，避免相邻热区覆盖","check":"检查实际命中框，WCAG 2.2 AA 一般至少 24×24 CSS px，间距充分等例外另判","params":[{"name":"正方形边长","min":24,"max":60,"value":44,"step":2,"unit":"px"}],"related":[88,69,80],"conflicts":[],"version":"1.1","sources":["https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html"],"care":"按 CSS 像素检查实际命中区，键盘也应能激活，不把示例边长当成所有场景的唯一合格条件","pairs":[88]},{"id":92,"cn":"非颜色提示","en":"Use of Color","category":"基础规范与可访问性","aliases":["色盲","红绿分不清","灰度","不能只靠颜色"],"intro":"状态同时写出名称或加符号，黑白显示也能读懂。","definition":"当颜色承载信息时提供额外的视觉线索","use":"错误提示、图例、状态列表","avoid":"没有语义的装饰配色不必附加图例","mistake":"只把红绿换成蓝黄","implementation":"用文字和形状重复表达含义，给图例提供名称","check":"切换灰度仍能逐项辨认完成、失败和等待","params":[],"related":[89,84,85],"conflicts":[],"version":"1.1","sources":["https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html"],"care":"动态更新时为读屏用户提供状态通知","pairs":[89]}];
+// Shared deterministic retrieval and prompt compiler. No I/O.
+const normalize=s=>String(s).normalize('NFKC').toLowerCase().replace(/[\s，、。！!？?「」“”'’‘.\-_/]+/gu,'')
+const apiVersion='1.2.1', vocabularyVersion='1.1'
+// Only high-confidence problem / goal families. These rank suggestions, not mandates.
+const problems=[
+ [/(弹窗|面板|弹出|转场|窗口|菜单|出现|切换).*(硬|突兀|突然|僵|太冲|不自然|生涩|吓一跳)|硬邦邦.*弹/,[23,24,22],'试短缓出，让面板逐渐停稳。先确认没有加载卡顿。'],
+ [/(动画|动效|转场|过渡|切换).*(拖|磨蹭|迟缓|慢吞吞|太慢|不(?:够|太)?(?:利落|干脆|爽快))/,[23,24],'先缩短过渡，确认等待耗时是否来自数据。'],
+ [/(挤|透口气|喘口气|喘不过气|太密|没.*呼吸|塞得满)/,[86,87],'拉开组间距，在窄屏检查换行。'],
+ [/(字|阅读|读起|看久).*(费劲|费力|吃力|累|辨认|模糊|发灰|不清|看不|太淡|难读)/,[89,87],'先检查实际背景上的文字对比，再看字号和行距。'],
+ [/(按|点|触摸).*(没.*(感觉|反馈|反应|动静)|不像.*按|不明显)/,[40,26,85],'先让操作立即可见，再反馈真实结果。'],
+ [/(滚|滑动|拖动).*(不.*跟手|迟钝|脱节|滞后|卡顿|延迟|慢半拍)/,[46,90],'先排查主线程阻塞、额外延迟和滚动劫持，不必增加动效。'],
+ [/(背景|底图|壁纸).*(抢|显眼|喧宾|干扰|花|刺眼)/,[15,89],'先降低背景对比或简化底图，局部模糊仅为备选。'],
+ [/(空间感|纵深|立体感|层次感)/,[13,14,86],'先以留白和轻投影建立层次。'],
+ [/(廉价|粗糙|不够精致|塑料感|不高级|不够高级|不够细腻)/,[86,87,13],'先核对对齐、留白和字号层级，再决定是否需要材质。'],
+ [/(别|不|避免|禁止).*(晃|抖动|摇摆|眩晕)/,[90,24],'取消往复位移，可选轻淡入。']
+]
+const routes=[
+ [/^(?:用|保留|加|想要|想加|要|增加|希望有)?(?:柔和|轻微|轻|浅)?阴影$/,[13,14]],
+ [/滚.{0,20}(一帧|倒着|逐格|倒退)|一帧一帧.{0,8}(倒|滑|走)|逐帧.{0,10}滚/,[50,46],'需要逐帧定位时按滚动进度选帧，反向滚动应回到原帧。'],
+ [/滚轮往回滑|滚动.{0,6}反向/,[46,50]],
+ [/键盘tab|tab.{0,10}(切|位置|看不|找不)|焦点.{0,5}哪里/,[88]],
+ [/弹窗.{0,10}(别弹|不要弹|不要回弹|不要反弹)|完全不回弹/,[23,22],'用缓出，或将弹簧阻尼比设为 1。'],
+ [/按钮.{0,5}(点不准|误触|太小)|手指.{0,6}(点错|按错)/,[91,88]],
+ [/导航.{0,5}(固定|不动|贴顶|吸顶)|顶栏.{0,4}(一直|固定)/,[67,47]],
+ [/拉.{0,6}(尽头|到底|边缘).{0,5}弹/,[82]],
+ [/踩空|离开.{0,4}(平台|悬崖|边缘).{0,8}跳/,[83]],
+ [/间距.{0,5}(统一|太挤)|挤在一起|留点空/,[86,87]],
+ [/弹簧.{0,4}(别弹|不回弹)/,[22]],
+ [/苹果.{0,12}(质感|高级|细腻|风格|感觉)|高级.{0,10}(界面|苹果|设计)|apple.*(ui|design)/i,[86,87,13,23,2],'先统一间距、字号层级和对齐，用轻阴影区分层次。交互及时反馈，透明材质只用于少量浮层。'],
+ [/弹性|弹簧|阻尼|弹(出来|窗).*弹|有点弹|轻弹|回弹.{0,4}(自然|克制)/,[22,30,23],'优先调整阻尼。需要完全不回弹时改用缓出。'],
+ [/搜索框.{0,6}(停|等|别)|每(敲|输|打).{0,9}(搜|查|刷新|请求)|打完.{0,4}(搜|查)|输入.{0,6}(频繁|停止|停下|停顿)|别.{0,4}刷新/,[76,75],'区分输入法选字与提交。'],
+ [/刚.{0,5}(边缘|平台|踩空)|走出.{0,5}跳|跳跃.{0,4}宽容/,[83]],
+ [/击中|命中|打击感/,[31,32]],
+ [/滚.{0,8}(视频|倒放|逐帧)|视频.{0,6}滚/,[50,46]],
+ [/滚.{0,8}(出现|进场|显示)/,[44]],
+ [/文字.{0,6}(跟|随).{0,4}(音乐|节拍)|字幕.{0,4}节奏/,[53]],
+ [/不想.{0,5}(选项|设置)|藏.{0,5}高级|太多.{0,3}(按钮|选项)/,[78]],
+ [/键盘.{0,6}(定位|在哪|焦点|选中)/,[88]],
+ [/字.{0,4}看不清|文字对比度/,[89,61]],
+ [/撤回|撤销|误删/,[79]],
+ [/毛玻璃|磨砂/,[2,15]],
+ [/搜索.{0,4}(提示|建议|候选)/,[75]],
+ [/点赞.{0,8}(失败|先|马上|立刻)/,[84]],
+ [/一张一张|依次出现|逐个出现/,[21]],
+ [/不(要|想).{0,4}(晃|弹跳)|减少动画/,[90,23]]
+]
+function rank(db,query,category='',limit=5,strict=false){
+ const q=normalize(query), items=db.filter(x=>!category||x.category===category)
+ const route=[...routes,...problems].find(([re])=>re.test(q))
+ const ranked=[]
+ for(const x of items){
+  const fields=[x.cn,x.en,...x.aliases].map(normalize)
+  let score=!q?1:0
+  if(q && (/^#?\d+$/.test(q)&&+q.replace('#','')===x.id||fields.includes(q)))score=1000
+  else if(q){
+   for(const f of fields){
+    if(f.length>=2&&q.includes(f))score=Math.max(score,90+f.length)
+    if(!strict&&f.includes(q))score=Math.max(score,60)
+    if(!strict&&q.length>2&&f.length>=4){
+     let hits=0;for(let j=0;j<f.length-1;j++)hits+=+q.includes(f.slice(j,j+2))
+     if(hits>=2&&hits/(f.length-1)>=.45)score=Math.max(score,48+hits)
+    }
+   }
+   if(normalize(x.category)===q)score=Math.max(score,45)
+   if(!strict&&normalize([x.intro,x.use,x.definition,x.category].join(' ')).includes(q))score=Math.max(score,25)
+   const n=route?.[1].indexOf(x.id)??-1
+   if(n>=0)score=500-n*10
+   if(strict&&score<45)score=0
+  }
+  if(score)ranked.push({x,score})
+ }
+ return {hint:route?.[2]||'',items:ranked.sort((a,b)=>b.score-a.score).slice(0,limit).map(r=>r.x)}
+}
+
+
+// Scope a restriction to a clause. Never build a request merely because a word matched.
+const hardStop=/(?:不(?:要|用|再|想|需要|允许|可以|能|可|得|希望|必|许)?|别|禁止|避免|不能有|杜绝)(?:再|有|发生|出现|产生|让它|让|任何|明显的|一点|有任何|发生任何|再有|任何形式的|出现任何){0,3}(?:回弹|反弹|超调|过冲|越界|越过|冲过|超过终点|弹跳|来回弹|弹(?!簧|性|窗|出))|(?:零|无)(?:回弹|超调|过冲)|(?:no|without)overshoot/i
+const soften=/(?:别|不用|不要|不需要|不必|不能|不想|避免|不宜)(?:做得|显得|表现得|弄得|加得|调得|有|那么|这么|过于|特别)*(?:太|过分|明显|夸张|强烈|浓重|刺眼|亮眼|过度)|弱一?点|轻一?些|轻一?点|淡一?点|低调|收敛|收一?点|克制|减弱|弱化|调低|减轻|太明显|太重|太浓|过强|轻微|降低强度|小一?点|少一?点/
+const negative=/(?:停止(?:使用|采用|添加|显示|应用|启用|制作)|停止(?=播放)|去除|杜绝|舍掉|勿用|请勿|不要|没有|没用|没必要|免去|不含|不提供|未启用|未使用|不设|不准备|不打算|不再用|不安排|不再|不需要|无需|不用|不想|不希望|不喜欢|不加|不做|不采用|不使用|不启用|不保留|不允许|不可以|不能|不得|不准|不要用|去掉|取消|关闭|移除|禁用|禁止|排除|拒绝|避免|舍弃|删掉|去除|撤掉|拿掉|弃用|停用|关掉|放弃|舍去|不考虑|不选|不支持|不显示|不应|不打算|别(?!名)|莫用|不带|无须|\bno\b|without\b|avoid\b|disable\b|remove\b|\bnot\b|don't\b|do not\b)/i
+const askOnly=/(什么意思|是什么|什么是|有何区别|怎么理解|什么含义|有啥用|是啥|解释|含义|(?<!自)定义|原理|科普|介绍一下|和.{1,16}的区别|什么叫|了解一下|有什么用|有什么区别|what is|explain\b|meaning of)/i
+const conceptGroups=[
+ [/玻璃|glass/i,[2,15,20]],[/动效|动画|animations?$/i,[...Array.from({length:12},(_,i)=>21+i),40,44,46,50,53,54,55,57,58,59,60,62]],
+ [/阴影|投影/,[12,13,14]],[/弹簧|弹性/,[22,30]],[/固定|吸顶|粘住/,[67,47]],[/渐变/,[6,7,17,42,56]],[/模糊/,[15,2]],[/回弹|反弹|越界|超调/,[22,30]]
+]
+function mentions(db,clause){
+ const key=normalize(clause), found=[]
+ for(const x of db){
+  const names=[x.cn,x.en,...x.aliases].map(normalize)
+  for(const name of names){
+   const at=key.indexOf(name)
+   if(at>=0)found.push({id:x.id,at,end:at+name.length})
+  }
+ }
+ // Long labels own nested words, e.g. 文字对比度 and 颜色对比.
+ return [...new Set(found.filter(a=>!found.some(b=>b.at<=a.at&&b.end>=a.end&&b.end-b.at>a.end-a.at)).sort((a,b)=>a.at-b.at).map(a=>a.id))]
+}
+// Resolve a refusal after its object before splitting a replacement into clauses.
+const refusal=/(?:就|先|还是|干脆|也|都|可以|暂时|直接|给我)*(?:免了|免掉|免去|算了|作罢|省了|省掉|省去|略过|跳过|作废|撤了|删了|拿掉|去掉|关掉|删掉|取消|舍弃|去除|撤掉|移除|不要了|不需要了|不用了|不必了|不想要了|不做了|不留了|不加了|不考虑了|不保留了)(?:吧|了|啊|哈|啦|哦)*$/u
+const plainBase=/(?:纯色|实色|不透明)(?:背景|底色|底)?/
+const glassSurfaces=[2,15,20]
+const grouped=phrase=>conceptGroups.filter(([re])=>re.test(phrase)).flatMap(([,ids])=>ids)
+function scope(db,text,forced){
+ // Normalise direction before polarity. Numeric edits keep the named effect.
+ const raw=text.normalize('NFKC').trim()
+  .replace(/(?:不能|不可|不得|不能够)(?:没有|少了?|缺少|缺失|缺了?|缺)|不可或缺|少不了|不能不(?:用|要|加|保留)/g,'必须有')
+ let ambiguousSwap=false
+ const words=raw
+  .replace(/(免了|算了|去掉|不要了|不用了)(?:吧)?(?=换成|改用|改成|换为|替换为|只用|只要|只保留|保留)/g,'$1,')
+  .replace(/,\s*(?=(?:换成|换为|改用|改为|改成|替换成|替换为|换用)(?!\s*[-+.\d]))/g,(comma,index,source)=>{
+   const left=source.slice(0,index).split(/[,。;!?\n]/).pop().trim()
+   return negative.test(left)||refusal.test(left)?comma:''
+  }).split(/[,。;；!?！？\n]+/).map(s=>{
+  s=s.trim().replace(/^(?:请)?(?:不要|不用|别)(?:跟我|给我)?解释(?:了)?$/,'')
+  // Keep the old object explicit even without punctuation before the new one.
+  if(refusal.test(s))return s
+  const swap=s.match(/^(.+?)(?:改用|换用|改成|换成|改为|换为|转为|替换成|替换为)(.+)$/)
+  const reverse=s.match(/^(?:请)?(?:改用|采用|使用|用|拿)?(.+?)(?:替代|取代|代替|替换掉)(.+)$/)
+  if(!swap&&!reverse)return s
+  const [,a,b]=swap||reverse
+  const [from,to]=swap?[a,b]:[b,a]
+  if(negative.test(s)||/^(?:约|为)?\s*[-+.\d]/.test(to))return s
+  if(swap&&/(?:强度|半径|时长|间距|频率|阻尼比|宽度|时间|参数|高度|值|大小|透明度|幅度)$/.test(from))return s
+  if(/保留|继续用/.test(from))ambiguousSwap=true
+  return '去掉'+from.replace(/^(?:请)?(?:把|将)/,'')+',改用'+to
+ }).join(',')
+ const parts=words.replace(/(不要|别用|不用|去掉|移除|取消)([^,;。!?]{2,24}?)(?:只要|只用|保留|想要|换用|改做|转用|加上|需要|要用|而要|而用|要(?!太|那么))/g,'$1$2,').split(/[,。;；!?！？\n]+|(?:但是|不过|而是|而要|而用|同时|但(?!(?:是|凡))|改成|改用|换成|换为|替换为|改为|然后|转而)/i).map(t=>t.trim()).filter(Boolean)
+ const excluded=new Set(), positive=[], limits=[], named=new Set()
+ let uncertain=/(不是不|不要取消|不要去掉|不要关掉|别去掉|别取消|不排除|不要禁用|并非不|不是不要|不一定|别把.*(?:去掉|删|取消)|不要.*(?:去掉|取消|关掉)|是否|要不要|能不能|还是用|可不可以)/.test(words)
+ const explain=askOnly.test(raw.replace(/(?:不要|不用|别)(?:跟我|给我)?解释/g,''))
+ let bounce=false
+ const swapMarker=/(?:改成|改用|换成|换为|替换为|改为|而是|转而|换用|替换成)(?!\s*[+\-.\d])/
+ const swaps=words.split(swapMarker)
+ const replace=swaps.length>1
+ if(ambiguousSwap)uncertain=true
+ for(const tail of swaps.slice(1)){
+  const to=tail.split(',')[0].trim()
+  if(!plainBase.test(to)&&!mentions(db,to).length&&!/^约?\s*[-+.\d]/.test(to))uncertain=true
+ }
+ const explicitSpring=forced===22||/弹簧|弹性|阻尼|spring/i.test(words)
+ let fallback=false,adjust=false,context=forced
+ const deny=ids=>ids.forEach(n=>excluded.add(n))
+ for(let part of parts){
+  const k=normalize(part)
+  const m=mentions(db,part)
+  const literal=db.find(x=>[x.cn,x.en,...x.aliases].some(f=>normalize(f)===k))
+  if(literal){
+   positive.push(literal.id);named.add(literal.id);context=literal.id
+   continue
+  }
+  const local=rank(db,part,'',4,true).items.map(x=>x.id)
+  const decline=refusal.exec(part)
+  if(decline){
+   const object=part.slice(0,decline.index).trim()
+   // A negated cancellation, a retained object or mixed owners need confirmation.
+   if(/(?:别|不要|不用|不必|不能|不想|不应|不许|不要把|别把|必须|保留|留下|继续用)/.test(object)){
+    uncertain=true;continue
+   }
+   const bareObject=object.replace(/^(?:请|把|将|这个|那个|它|这项|这种|效果|样式)+/,'')
+   const ids=m.length?m:grouped(object)
+   if(m.length&&/(边框|边线|阴影|投影)$/.test(object)&&!m.some(n=>[12,13,14,17].includes(n))){
+    const suffix=object.match(/(边框|边线|阴影|投影)$/)[0]
+    deny(/边/.test(suffix)?[17]:[12,13,14]);limits.push('排除'+suffix);positive.push(...m);continue
+   }
+   if(!ids.length&&/边框|边线|描边/.test(object))ids.push(17)
+   if(!ids.length&&!bareObject&&context)ids.push(context)
+   if(!ids.length&&local.length&&/磨砂|吸顶/.test(object))ids.push(local[0])
+   if(!ids.length){uncertain=true;continue}
+   deny(ids)
+   limits.push('排除'+(bareObject?object:db.find(x=>x.id===ids[0])?.cn))
+   continue
+  }
+  const isStop=hardStop.test(k)&&!/(回弹幅度|越界回落|越界效果)/.test(k)
+  if(/免了|算了|作罢|省掉|免掉/.test(k)){uncertain=true;continue}
+  const neg=negative.exec(part.replace(/特别|区别|分别|个别/g,'特殊'))
+  const problem=problems.some(([r])=>r.test(k))
+  // A bare negative character in a modifier does not govern the rest of a sentence.
+  // Treat it as an exclusion only at a complete label boundary.
+  if(!neg&&!isStop&&!problem&&m.length){
+   const direct=m.filter(n=>{
+    const term=db.find(x=>x.id===n)
+    return [term.cn,term.en,...term.aliases].some(label=>{
+     const name=normalize(label),idx=k.indexOf(name)
+     return idx>0&&/[无勿非不]$/.test(k.slice(0,idx))&&/^(?:$|的|效果|样式|设计|了)/.test(k.slice(idx+name.length))
+    })
+   })
+   if(direct.length){
+    deny(direct);limits.push(part)
+    positive.push(...m.filter(n=>!direct.includes(n)));continue
+   }
+   const firstTerm=db.find(x=>x.id===m[0])
+   const index=Math.min(...[firstTerm.cn,firstTerm.en,...firstTerm.aliases].map(f=>k.indexOf(normalize(f))).filter(n=>n>=0))
+   if(index>1&&/^(无|不|非)/.test(k)){
+    const qualifier=k.slice(0,index).replace(/的$/,'')
+    if(/^无(?:边框|描边|边线)/.test(qualifier))deny([17])
+    limits.push(qualifier)
+   }
+  }
+  const weakening=soften.test(k)
+  const deniesTerm=neg&&mentions(db,part.slice(neg.index+neg[0].length)).includes(76)
+  const isTrigger=!deniesTerm&&!k.includes('防抖')&&/每(敲|打|输)|打完.*查|停.*再搜|频繁.*(请求|刷新)/.test(k)&&local[0]===76
+  const target=forced||m[0]||local[0]||context
+  if(isStop&&!/不要弹簧|取消弹簧|别用弹簧|禁用弹簧/.test(part)){
+   bounce=true;deny([30])
+   if(explicitSpring)positive.push(22)
+   else positive.push(23)
+   limits.push('不回弹，不越过终点')
+   continue
+  }
+  if(neg&&!isTrigger&&!(problem&&/没有(?:反应|感觉|反馈|重点)/.test(part))){
+   const before=part.slice(0,neg.index),after=part.slice(neg.index+neg[0].length)
+   const right=mentions(db,after),left=mentions(db,before)
+   // In “不要遮住正文的…”, the action has its own object. Ask before rejecting the host.
+   const modifier=after.indexOf('的')
+   if(modifier>0&&right.length&&!mentions(db,after.slice(0,modifier)).length&&
+      /[挡住影响占盖耗丢挤压破坏干扰]/.test(after.slice(0,modifier))){
+    uncertain=true;positive.push(...right);continue
+   }
+   const byNumber=after.match(/^(?:第|#|编号)?\s*(\d+)(?:号|项|$)/)
+   if(byNumber&&db.some(x=>x.id===+byNumber[1]))right.push(+byNumber[1])
+   const restrictions=weakening&&/^(?:做得|表现得|显得|弄得|加得|那么|这么|过于|特别|有|调得)*(太|过分|明显|夸张|强烈|浓重|刺眼|过度)/.test(after)
+   if(!restrictions){
+    let ids=right
+    if(!right.length&&/^(?:再|添加|有|加|用|显示|使用|保留)*(?:边框|描边|轮廓线|边线)$/.test(after)){
+     deny([17]);limits.push('无边框');positive.push(...left);continue
+    }
+    const group=conceptGroups.find(([test])=>test.test(after))
+    if(!ids.length&&group)ids=grouped(after)
+    if(!ids.length&&/晃|摇摆|抖动/.test(after)){deny([22,30,34,62]);positive.push(90,24)}
+    else if(!ids.length&&/花哨|太花|装饰|复杂/.test(after))limits.push('保持克制，避免多余装饰')
+    else{
+     if(!ids.length&&(!after||/^(了|它|这个|这种效果|这个效果|了吧|掉|使用|需要|保留)$/.test(after)))ids=left.length?left:local.slice(0,1)
+     if(!ids.length&&local.length&&/^(?:再|让|用|继续|使用|采用|加上|设置|启用|出现|有)*.{0,5}(?:吸顶|固定|磨砂|虚化|模糊|动画|弹性|晃动)$/.test(after))ids=local.slice(0,1)
+     if(/\d/.test(after)&&!byNumber&&!right.length)uncertain=true
+     if(!ids.length&&target&&(!after||/^(了|这个|它|这种效果|这个效果|了吧)$/.test(after)))ids=[target]
+     if(!ids.length){uncertain=true;positive.push(...left,...local)}
+     deny(ids)
+     if(right.length||group)for(const n of left)if(!excluded.has(n)){positive.push(n);named.add(n)}
+    }
+    limits.push(part)
+    continue
+   }
+  }
+  if(weakening&&/花哨|装饰/.test(part))limits.push('避免过度装饰')
+  if(weakening||/太慢|快一点|慢一点|提速|拖泥带水|\d/.test(k))adjust=true
+  if(plainBase.test(part)&&(replace||excluded.size>0||/只用|只要|仅用/.test(part))){fallback=true;limits.push('改用不透明实色底');continue}
+  const ids=m.length?m:local
+  if(ids.length){
+   positive.push(...ids)
+   m.forEach(n=>named.add(n))
+   context=ids[0]
+  }
+ }
+ if(forced&&replace&&/^(?:改用|改成|换成|换为|替换为|改为|换用|替换成)/.test(words)&&!positive.includes(forced)){
+  deny([forced]);limits.push('排除'+db.find(x=>x.id===forced)?.cn)
+ }
+ if(fallback){
+  if(positive.some(n=>glassSurfaces.includes(n))&&(!replace||/保留|继续用/.test(raw)))uncertain=true
+  deny(glassSurfaces)
+ }
+ if(forced&&!excluded.has(forced))positive.unshift(forced)
+ if(excluded.has(15)&&positive.includes(2)&&!excluded.has(2))uncertain=true
+ if(excluded.has(22)&&explicitSpring&&bounce)uncertain=true
+ if(positive.includes(22)&&bounce&&/阻尼比[^0-9]{0,5}0?\.\d+/.test(raw))uncertain=true
+ if(excluded.size&&positive.some(n=>excluded.has(n))&&!bounce&&(!fallback||/保留/.test(raw)))uncertain=true
+ return {explain,uncertain,excluded,positive,named:[...named].filter(n=>!excluded.has(n)),limits,replace,fallback,adjust,bounce}
+}
+
+
+// Short dimensions belong to the active effect, not every number with the same unit.
+const dimensionNames=[
+ [/宽度$/,['宽度','宽']],
+ [/高度$/,['高度','高']],
+ [/字号$/,['字号','字体大小']],
+ [/起始尺寸$/,['尺寸','大小','缩放','初始尺寸','起始大小','缩放比例']],
+ [/边长$/,['边长','尺寸','大小']],
+ [/直径$/,['直径','大小']],
+ [/(倾角|角度|转角)$/,['倾角','倾斜角度','角度']]
+]
+function shortDimensions(params){
+ const owners=new Map()
+ for(const [i,p] of params.entries())for(const [suffix,labels] of dimensionNames){
+  if(!suffix.test(p.name))continue
+  for(const label of labels)owners.set(label,owners.has(label)?-1:i)
+ }
+ return owners
+}
+const hostNoun='(?:窗口|弹窗|容器|视口|屏幕|卡片|页面|按钮|图标|图片|设备|面板|顶栏|侧栏|底栏|导航栏|边栏|正文|标题|画布|文本框|输入框|浏览器|父元素|父容器)'
+const hostSize='(?:宽度?|高度?|大小|尺寸|圆角|字号|字体大小|字体|字高|边长|直径|角度|边距)'
+const externalSize=new RegExp(hostNoun+'的?'+hostSize+'$')
+const prefixedSize=new RegExp('^的?(?:'+hostNoun+'|'+hostSize+'的?.{0,16}'+hostNoun+'|分辨率|布局|列|行)')
+// Only the part after the last term name can name a separate host. For
+// example, 侧边栏 itself is an alias, while 卡片 in 毛玻璃卡片宽度 is a host.
+function dimensionOwner(owner,names){
+ let end=0
+ for(const name of names){
+  const at=owner.lastIndexOf(name)
+  if(at>=0)end=Math.max(end,at+name.length)
+ }
+ const tail=owner.slice(end).replace(/^(?:请|帮我|把|将|让|它|这个|的)+/,'')
+ return {tail,hasTerm:end>0}
+}
+// Bind each explicit number once. Unrelated layout dimensions stay with their host.
+// Unresolved targets never authorize a prompt built from the dictionary default.
+function numericTargets(x,input){
+ const text=input.normalize('NFKC').toLowerCase(),bound=new Map()
+ const fail=reason=>({bound,error:'参数待确认。'+reason})
+ if(/[零一二三四五六七八九十百千万两半](?:个)?(?:像素|毫秒|秒|px|ms|hz|赫兹)|百分之[零一二三四五六七八九十百]/.test(text))return fail('请使用阿拉伯数字和对应单位。')
+ const units={毫秒:'ms',像素:'px',赫兹:'hz',度:'°',s:'秒',秒钟:'秒'}
+ const names=[x.cn,x.en,...x.aliases].map(s=>s.toLowerCase().replace(/\s+/g,''))
+ const shorts=shortDimensions(x.params)
+ const fields=x.params.map(p=>{
+  const label=p.name.replace(/^(模拟|总|实际)/,'')
+  const aliases={'阻尼比':['阻尼'],'固有频率':['频率'],'模糊半径':['模糊','模糊度'],'白色覆层':['覆层'],'基准间距':['间距']}
+  const list=[p.name.toLowerCase(),label.toLowerCase(),...(aliases[p.name]||[])]
+  if(p.name==='模糊半径')list.push('毛玻璃半径')
+  if(x.id===76)list.push('防抖时间','防抖时长','防抖延迟','等待时间','延迟时间','等待时长','延时','延迟','时间','时长')
+  return list
+ })
+ const change=/(?:\s|的|(?:重新)?(?:调整|调节|设置|设定|指定|修改|改变|调高|调低|调小|调大|调短|调长|提高|降低|增大|减小|减至|增至|缩短|压缩|缩减|延长|减少|增加|控制|缩小|放大|改|调|设|定|降|升|减|加|改动|变|拉长|压|降为)(?:到|至|为|成|在)?|为|到|至|取|约|用|:|=)+$/u
+ const independent=/(?:行距|行高|标题|正文|刷新率|下载)$/
+ if(/^#?\d+$/.test(text)&&Number(text.replace('#',''))===x.id)return {bound}
+ for(const match of text.matchAll(/([+-]?(?:\d+(?:\.\d+)?|\.\d+))\s*(毫秒|秒钟|秒|像素|赫兹|度|°|%|帧|倍|个|条|[a-z]+)?/g)){
+  const lead=text.slice(0,match.index).split(/[,。;!?、\n]/).pop().trim()
+  const rest=text.slice(match.index+match[0].length).trim()
+  if(match[2]==='d'&&match[1]==='3'&&/^tilt/.test(rest))continue
+  if(!match[2]&&(/(?:#|编号|第)$/.test(lead)||/^(?:号|项)/.test(rest)))continue
+  const owner=lead.replace(change,'').replace(/\s+/g,'')
+  const named=fields.map((list,i)=>list.some(f=>{
+   if(!owner.endsWith(f))return false
+   if(x.id!==76||!['时间','时长','延迟','延时'].includes(f))return true
+   return owner===f||/防抖的?(?:时间|时长|延迟|延时)$/.test(owner)
+  })?i:-1).filter(i=>i>=0)
+  const direct=names.some(f=>owner.endsWith(f))
+  const u=units[match[2]]||match[2]
+  if(!named.length&&!direct){
+   const {tail,hasTerm}=dimensionOwner(owner,names)
+   const index=shorts.get(tail)
+   if(index===-1)return fail('该维度对应多个参数，请使用完整参数名。')
+   if(index!==undefined)named.push(index)
+   else if(externalSize.test(tail)||(!hasTerm&&independent.test(tail))||(!owner&&prefixedSize.test(rest)))continue
+  }
+  if(/(?:不超过|不低于|至多|至少|最多|最少|上限|下限|大于|小于|以内|不高于|不要|别|增加了|减少了)$/.test(owner)||/^(?:以内|以上|以下|之内|左右到)/.test(rest))return fail('请确认目标值，不能把范围当作定值。')
+  const candidates=[]
+  for(const [i,p] of x.params.entries()){
+   const unit=p.unit.toLowerCase()
+   if(named.length?!named.includes(i):!(direct||!owner))continue
+   let amount=Number(match[1])
+   if(u==='秒'&&unit==='ms')amount*=1000
+   else if(u==='ms'&&unit==='秒')amount/=1000
+   else if(u&&unit!==u)continue
+   if(!u&&!named.length&&unit)continue
+   candidates.push({i,amount})
+  }
+  if(candidates.length!==1)return fail('无法确认「'+match[0].trim()+'」对应的字段或单位，请给出参数名和单位。')
+  const {i,amount}=candidates[0],p=x.params[i],steps=(amount-p.min)/p.step
+  if(amount<p.min||amount>p.max||Math.abs(steps-Math.round(steps))>1e-7)
+   return fail(p.name+'支持 '+p.min+'–'+p.max+p.unit+'，步长 '+p.step+p.unit+'。')
+  if(bound.has(i)&&bound.get(i)!==amount)return fail(p.name+'出现多个目标值，请分对象指定。')
+  bound.set(i,amount)
+ }
+ return {bound}
+}
+
+// Positional --values retain the existing quantisation and clamping contract.
+function parameters(x,values=[],feedback='',targets=numericTargets(x,feedback)){
+ const text=feedback.normalize('NFKC').toLowerCase()
+ return x.params.map((p,i)=>{
+  const specified=targets.bound.has(i)
+  let v=specified?targets.bound.get(i):Number.isFinite(values[i])?values[i]:p.value
+  const soft=soften.test(text)
+  if(!specified&&x.id===22&&i===1){
+   if(/慢一点|慢一些/.test(text))v*=.8
+   if(/快一点|快一些/.test(text))v*=1.2
+  }
+  if(x.id===22&&i===0){
+   if(!specified&&/不要太夸张|有一?点弹性|克制|轻微|别太弹|别太夸张/.test(text))v=.75
+   if(!specified&&/太弹|弹得少|弹.{0,4}(太大|太高|太多|过头)|减弱|再轻|收一?点/.test(text))v+=.1
+   if(!specified&&/更弹|弹性大/.test(text))v-=.1
+   if(hardStop.test(normalize(text)))v=1
+  }else if(!specified&&soft&&[2,3,5,8,11,12,13,15,17,19,20,30,33,34,36,37,42,43,61,62,66,82].includes(x.id)&&p.unit!=='ms'){
+   v*=.6
+  }
+  if(!specified&&x.id===23&&i===0&&/硬|突兀|突然|拖|不(?:够|太)?(?:干脆|利落|爽快)|磨蹭/.test(text))v=240
+  if(!specified&&['时长','扩散时长','每字间隔','一轮时长'].includes(p.name)&&/慢一?点|快一?点|太慢|太快|提速/.test(text))v*= /慢一?点|太快/.test(text)?1.25:.8
+  return +Math.max(p.min,Math.min(p.max,p.min+Math.round((v-p.min)/p.step)*p.step)).toFixed(4)
+ })
+}
+function acceptance(x,v=parameters(x)){
+ if(x.id===83&&v[0]===0)return '离地 80ms 试跳应失败，离开平台后没有额外起跳宽限'
+ if(x.id===23&&v[1]===1)return '按时间匀速前进，到达终点且不越界'
+ if(x.id===30&&v[0]===0)return '到达终点后保持静止，不越界'
+ if(x.id===31&&v[0]===0)return '撞击后立即分离，不额外停顿'
+ if(x.id===43)return '近景移动 80px 时远景移动 '+ +(80*v[0]).toFixed(2)+'px'
+ if(x.id===46)return '滚动一半转过 '+v[0]/2+'°，反向滚动能退回起点'
+ if(x.id===50)return '首帧为第 1 帧，滚到末尾为第 '+v[0]+' 帧，回滚同一位置不跳帧'
+ if(x.id===76)return '最后一次输入后等待 '+v[0]+'ms，只查询一次。回车立即提交，不重复查询，旧结果晚到时丢弃'
+ if(x.id===79)return '归档后 '+v[0]+' 秒内可撤销，超时关闭快捷入口'
+ if(x.id===80)return '持续按住 '+v[0]+'ms 才触发一次，提前松开应取消'
+ if(x.id===84)return '立即更新，模拟 '+v[0]+'ms 后响应，失败时恢复旧值并提示，成功时保留'
+ if(x.id===85)return '两项均等待 '+v[0]+'ms，其中一项先给出反馈'
+ if(x.id===26&&v[0]===100)return '起止尺寸相同，中心不漂移'
+ if(x.id===89&&v[0]<=118)return x.check+'。当前示例普通正文达到 AA'
+ if(v[0]===0&&[2,5,8,11,12,15,19,20,33,34,36,61,62].includes(x.id))return '关闭'+x.params[0].name+'，检查基础状态与其他参数保持不变'
+ if(x.id===22&&v[0]>.9&&v[0]<1)return '从静止入场，理论首次越界小于 0.1%，目视接近无越界'
+ if(x.id===22)return v[0]===1?'从静止入场，单调趋近终点，不越界':'从静止入场，首次越界约 '+(Math.exp(-Math.PI*v[0]/Math.sqrt(1-v[0]**2))*100).toFixed(1)+'%，最后停稳'
+ if(x.id===83)return '离地 80ms 试跳应'+(v[0]>=80?'成功':'失败')+'，超过宽限后不能起跳'
+ if(x.id===89)return x.check+(v[0]>118?'。当前示例对比不足，仅用作反例，交付时加深文字':'')
+ return x.check
+}
+function promptFor(x,values=[]){
+ if(Object.hasOwn(x,"request")&&!values.length)return x.request
+ const v=parameters(x,values)
+ const spec=x.params.map((p,i)=>p.name+' '+v[i]+p.unit).join('，')
+ return '采用'+x.cn+'（'+x.en+'）。'+x.definition+'。'+(spec?spec+'。':'')+x.implementation+'。'+acceptance(x,v)+'。'
+}
+
+
+// Returned terms are copies. The source DB and its defaults stay immutable.
+function resolve(db,text='',options={}){
+ const {id,category='',values=[],feedback='',limit=2,browse=false,exclude=[]}=options
+ const input=[text,feedback].filter(Boolean).join('，').trim()
+ const plan=scope(db,input,id)
+ for(const n of exclude)plan.excluded.add(n)
+ if(plan.excluded.has(15)&&!plan.excluded.has(2)&&plan.positive.includes(2))plan.uncertain=true
+ const scoped=db.filter(x=>!category||x.category===category)
+ const byId=n=>scoped.find(x=>x.id===n)
+ const ranked=rank(db,text||feedback,category,db.length,!browse)
+ const exact=ranked.items.find(x=>[x.cn,x.en,...x.aliases].some(s=>normalize(s)===normalize(text)))
+ const diagnostic=problems.find(([re])=>re.test(normalize(input)))
+ const excluded=[...plan.excluded]
+ const constrained=excluded.length||plan.limits.length||plan.replace
+ let order=id&&!(plan.replace&&plan.excluded.has(id))?[id]:constrained?plan.positive:ranked.items.map(x=>x.id)
+ if(exact&&!id&&!constrained)order.unshift(exact.id)
+ if(plan.bounce&&!id&&!exact){const spring=/弹簧|阻尼|弹性|spring/i.test(input)&&!plan.excluded.has(22);order=[spring?22:23,...order.filter(n=>![22,23,30].includes(n))]}
+ if(plan.fallback&&!id&&!plan.positive.length)order=[]
+ if(!input&&!id&&!category)order=[]
+ if(!id&&/^#?\d+$/.test(text.trim()))order=[Number(text.trim().replace('#',''))]
+ const allowed=[...new Set(order)].filter(n=>byId(n)&&!plan.excluded.has(n))
+ const targets=allowed.length?numericTargets(byId(allowed[0]),input):null
+ if(targets?.error&&!plan.explain)plan.uncertain=true
+ if(plan.bounce&&allowed[0]===22&&targets?.bound.has(0)&&targets.bound.get(0)!==1)plan.uncertain=true
+ const clauses=[...new Set(plan.limits)]
+ const other=plan.named.filter(n=>n!==allowed[0]&&!plan.excluded.has(n)&&byId(n))
+ if(other.length&&allowed.length&&constrained&&!plan.bounce&&!plan.explain&&!diagnostic)clauses.push('同时考虑'+other.map(n=>byId(n).cn).join('、'))
+ if(exclude.length)clauses.push('排除'+exclude.map(n=>db.find(x=>x.id===n)?.cn).filter(Boolean).join('、'))
+ const constraint=clauses.length?'设计限制「'+clauses.join('，')+'」。':''
+ const status=plan.explain?'explain':plan.uncertain?'uncertain':!allowed.length?(constrained?'excluded':'no_match'):diagnostic?'advice':plan.replace?'replace':constrained?'constrained':plan.adjust||values.length||feedback?'adjust':'match'
+ const blocked=['uncertain','explain','no_match','excluded'].includes(status)
+ const refs=[...new Set([...plan.positive,...excluded,...ranked.items.slice(0,1).map(x=>x.id)])].filter(byId).slice(0,3)
+ const hint=({uncertain:targets?.error||'请按对象分别确认保留和排除的效果。'+(refs.length?'可参考编号 '+refs.join('、')+'。':''),explain:'仅解释术语，不生成执行要求。',excluded:'已记录排除条件，不会采用被排除的效果。',no_match:'没有可靠匹配，可换用效果名称或浏览分类。'})[status]||diagnostic?.[2]||(excluded.length?'请遵守排除条件，再确认候选。':ranked.hint)
+ const items=(status==='uncertain'?[]:allowed).slice(0,limit).map((n,i)=>{
+  const x=byId(n),local=i===0?input:''
+  const v=parameters(x,i===0&&(!id||id===n)?values:[],local,i===0?targets:undefined)
+  const suggest=status==='advice'||(!text&&!id)||(!id&&browse&&!rank(db,text,category,1,true).items.length)
+  const executable=!blocked&&!suggest&&i===0
+  const request=executable?constraint+promptFor(x,v):constraint+(plan.explain?'仅释义。':'候选参考，确认适用性后再选用。')+x.cn+'。'+x.definition+'。参考判据为'+acceptance(x,v)+'。'
+  return {...x,executable,values:v,params:x.params.map((p,k)=>({...p,default:p.value,value:v[k]})),
+   check:acceptance(x,v),request,pairs:x.pairs.filter(t=>!plan.excluded.has(t))}
+ })
+ return {apiVersion,vocabularyVersion,status,hint,excluded,constraints:clauses,...(status==='uncertain'?{references:refs}:{}),items,
+  request:items[0]?.executable?items[0].request:(status==='excluded'&&constraint?constraint:null)}
+}
+function search(db,query,category='',limit=5,strict=false){
+ if(!strict)return rank(db,query,category,limit,false)
+ return resolve(db,query,{category,limit})
+}
+if(typeof module!=='undefined')module.exports={apiVersion,vocabularyVersion,search,resolve,parameters,promptFor,acceptance}
+
+// Original mountain print. Seeded details keep the two views registered.
+function landscape(){
+ let n=127;const r=()=>((n=(n*16807)%2147483647)/2147483647)
+ const line=(y,amp,f,shift)=>Array.from({length:251},(_,i)=>{let x=i*4;return [x,Math.round(y+amp*(Math.sin(i*f+shift)+.35*Math.sin(.09*i+shift)+.14*Math.cos(i*.27)+.08*r()))]})
+ const layers=['#b578a0','#905b90','#694a82','#453e78','#302e60','#201f49']
+ let svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600"><defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#6660bb"/><stop offset=".29" stop-color="#ec91a0"/><stop offset=".55" stop-color="#ffce96"/><stop offset="1" stop-color="#fc968b"/></linearGradient><linearGradient id="lake" x2="0" y2="1"><stop stop-color="#ffb899"/><stop offset=".53" stop-color="#ba779d"/><stop offset="1" stop-color="#4e4491"/></linearGradient><radialGradient id="halo"><stop stop-color="#ffedb0"/><stop offset="1" stop-color="#ffad80" stop-opacity="0"/></radialGradient></defs><path fill="url(#sky)" d="M0 0H1000V600H0Z"/><circle cx="746" cy="202" r="230" fill="url(#halo)"/><circle cx="746" cy="202" r="60" fill="#fff2c2"/>'
+ for(let i=0;i<60;i++)svg+='<ellipse opacity=".14" fill="#ffdfbd" cx="'+r()*1000+'" cy="'+(80+r()*188)+'" rx="'+(10+r()*110)+'" ry="'+r()*2+'"/>'
+ for(let k=0;k<4;k++){
+ let pts=line(253+k*37,50-k*5,.044,k*1.4)
+ svg+='<path fill="'+layers[k]+'" d="M'+pts.map(([x,y])=>x+','+(y-Math.round(Math.pow(Math.abs(x-540)/550,2)*90))).join(' ')+' V510H0Z"/>'
+ }
+ svg+='<path fill="url(#lake)" d="M0 372H1000V600H0Z"/>'
+ for(let j=0;j<470;j++){let x=r()*1000,y=r()*230+372;svg+='<path stroke="'+(Math.abs(x-746)<80*r()?'#fff7b0':'#59468f')+'" opacity="'+(.09+r()*.42)+'" d="M'+x.toFixed(0)+' '+y.toFixed(0)+'h'+(r()*57).toFixed(0)+'"/>'}
+ for(let k=0;k<3;k++){
+ let flip=k%2, w=[570,395,455][k]
+ let pts=line(300+71*k,15,.05,k).filter(([x])=>x<=w).map(([x,y])=>[x,Math.round(y+x*.27)])
+ svg+='<g transform="'+(flip?'translate(1000 0) scale(-1 1)':'')+'" fill="'+layers[3+k]+'"><path d="M0 0 '+pts.map(p=>p.join(',')).join(' ')+'H0Z"/>'
+ for(let [x,y] of pts){let h=(7+Math.pow(1-x/w,1.3)*r()*(100+k*60))|0;svg+='<path d="M'+x+' '+(y-h)+'l-'+(h*.16|0)+' '+(h+3)+'h'+(h*.32|0)+'Z"/>'}
+ svg+='</g>'
+ }
+ return 'url("data:image/svg+xml,'+encodeURIComponent(svg+'</svg>')+'")'
+}
+const art=landscape()
+document.documentElement.style.setProperty('--art',art)
+const ico=(d,w=18)=>'<svg width="'+w+'" height="'+w+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+d+'"/></svg>'
+const icons={star:'m12 3 2.9 5.9 6.6 1-4.8 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5-4.8-4.6 6.6-1Z',stack:'m2 8 10-5 10 5-10 5z M2 12l10 5 10-5M2 16l10 5 10-5',compare:'M10 4H3v16h7M14 4h7v16h-7M12 2v20',copy:'M9 9h12v12H9zM5 15H3V3h12v2',reset:'M3 4v6h6M3 10a9 9 0 1 1 2 8',plus:'M5 12h14M12 5v14',search:'M18 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0M16 16l5 5',left:'m14 6-6 6 6 6',right:'m10 6 6 6-6 6',play:'M6 4v16l13-8Z',pause:'M8 5v14M16 5v14',menu:'M3 6h18M3 12h18M3 18h18',close:'M6 6l12 12M18 6 6 18',sliders:'M3 7h5m4 0h9M3 17h9m4 0h5M8 4h4v6H8zM12 14h4v6h-4z'}
+const icon=k=>ico(icons[k])
+const cloud=ico('M6 19h12a4 4 0 1 0-.9-7.9A6 6 0 0 0 5.5 10a4.5 4.5 0 0 0 .5 9ZM14 6a4 4 0 1 1 6 5M19 1v1M23 5h-1',36)
+
+// Static studies and live layouts. All source art is generated locally.
+function examples({stage,$,on,html,hint,box,id,v,under,sig,scene}){
+ const many=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('')
+ const tiles=(n)=>many(n,i=>'<div class="tile" style="--i:'+i+'">'+['山野','海岸','长夜','微光','松林','清晨'][i%6]+'</div>')
+ let update=()=>{}
+ const solo=t=>html('<div class="solo">'+t+'</div>')
+ if([1,63,68].includes(id)){
+  html('<div class="gallery">'+tiles(id===1?4:6)+'</div>')
+  hint(id===68?'缩窄容器，观察换列的临界宽度':id===1?'主图跨越两行，小模块与主图对齐':'按列阅读，保留每张照片的高度')
+ }else if(id<=19){
+  const content={3:'✦',4:'✿',5:'EXPLORE ↗',6:'MESH',7:'AURORA',11:'✳',12:'◉',13:'行程提醒',14:'',17:'形色工作室',18:'',19:'OPTICS'}
+  if([8,9,10].includes(id)){
+   const c=document.createElement('canvas');stage.append(c);c.width=840;c.height=504
+   const g=c.getContext('2d',{willReadFrequently:true}),img=new Image();let pixels,out,noise,luma
+   img.onload=()=>{if(sig.aborted)return;g.drawImage(img,0,0,840,504);pixels=g.getImageData(0,0,c.width,c.height);update()}
+   img.src=art.slice(5,-2)
+   update=()=>{
+    if(!pixels)return
+    const a=v[0],{width:w,height:h,data:d}=pixels
+    const light=i=>(d[i]*.2126+d[i+1]*.7152+d[i+2]*.0722)/255
+    if(id===9){
+     out??=g.createImageData(w,h)
+     halftone(pixels,out,Math.max(1,Math.round(a)))
+     g.putImageData(out,0,0);return
+    }
+    if(!out){
+     out=g.createImageData(w,h);out.data.set(d)
+     // Noise and luminance depend only on the source, never on the slider.
+     if(id===8){
+      noise=new Float32Array(w*h);let seed=1
+      for(let i=0;i<noise.length;i++)noise[i]=((seed=seed*16807%2147483647)/2147483647-.5)*255/100
+     }else{
+      luma=new Float32Array(w*h)
+      for(let i=0;i<luma.length;i++)luma[i]=light(i*4)
+     }
+    }
+    const p=out.data
+    if(id===8){
+     for(let i=0,k=0;i<d.length;i+=4,k++){
+      const offset=noise[k]*a
+      p[i]=d[i]+offset;p[i+1]=d[i+1]+offset;p[i+2]=d[i+2]+offset
+     }
+    }else{
+     g.fillStyle='hsl('+a+' 95% 75%)';g.fillRect(0,0,1,1)
+     const [r,g1,b]=g.getImageData(0,0,1,1).data
+     for(let i=0,k=0;i<d.length;i+=4,k++){
+      const q=luma[k]
+      p[i]=32+(r-32)*q;p[i+1]=18+(g1-18)*q;p[i+2]=71+(b-71)*q
+     }
+    }
+    g.putImageData(out,0,0)
+   }
+   hint({8:'对照原图，观察暗部颗粒',9:'观察明暗区域的网点大小',10:'比较阴影与亮部的两种色调'}[id])
+   const b=document.createElement('button');b.innerText='查看原图';under.append(b)
+   on(b,'click',()=>{c.hidden=!c.hidden;stage.classList.toggle('scenic');b.innerText=c.hidden?'查看效果':'查看原图'})
+   return {update}
+  }
+  if(id===3){html('<button class="solo" aria-pressed="false" aria-label="切换凹凸">✦</button>');const e=$('button');on(e,'click',()=>e.setAttribute('aria-pressed',e.getAttribute('aria-pressed')!=='true'));hint('点击按钮切换凸起和按下状态')}
+  else {solo(content[id]);hint('调节参数，或切换基础样式做对照')}
+  if(id===13)$('.solo').innerHTML='<b>明日出发</b><small>晨光列车　07:15</small>'
+  if(id===17)$('.solo').innerHTML='<b>形色工作室</b>'
+ }else if(id===64){
+  html('<div class="split"><label>标题<input maxlength="12" value="山湖之约"></label><strong>山湖之约</strong></div>')
+  on($('input'),'input',e=>$('strong').textContent=e.target.value);hint('改写标题，右侧封面会同步更新')
+ }else if(id===65){
+  html('<div class="asym"><div></div><div>VOL. 02<br><strong>向山而行</strong><br>山谷的来信</div></div>');hint('调整主图所占空间，比较两边的视觉重量')
+ }else if(id===66){
+  scene();html('<div class="hero"><small>MOUNTAIN JOURNAL</small><strong>寻找日落</strong><button>开始探索 →</button></div>')
+  on($('button'),'click',()=>{$('strong').textContent=$('strong').textContent==='寻找日落'?'第一站，暮光湖':'寻找日落';$('button').textContent=$('strong').textContent==='寻找日落'?'开始探索 →':'返回首页'})
+  hint('改变遮罩深浅，检查标题和按钮是否醒目')
+ }else if(id===86||id===87){
+  html('<div class="typecard"><small>FIELD NOTES　 /　 01</small><b>山间的一天</b><div>日出前出发，在湖边等第一束光。</div><div>暮光湖　　徒步 3.5 公里</div></div>')
+  if(id===86)update=()=>{const s=$('.typecard').style;s.setProperty('--gap','"'+v[0]+'px"');s.setProperty('--group','"'+(2*v[0])+'px"')}
+  hint(id===86?'对比组内与组间距离，观察哪些信息属于一组':'调节标题大小，检查窄屏是否挤压正文')
+ }else if(id===89){
+  box('<strong aria-hidden="true">山川日记</strong><span aria-hidden="true">普通正文示例</span><output aria-live="polite"></output>')
+  update=()=>{let c=v[0]/255,l=c<=.04045?c/12.92:((c+.055)/1.055)**2.4,q=1.05/(l+.05)
+   $('.sample').style.color='rgb('+[v[0],v[0],v[0]].join(',')+')';$('output').textContent=q.toFixed(2)+' ∶ 1　'+(q>=4.5?'正文达到 AA':'正文对比不足，以下为清晰版')+(q<4.5?'。山川日记　普通正文示例':'')}
+  hint('白底灰字，用未舍入的比值判断普通正文')
+ }else if(id===92){
+  box('<b>导出结果</b><div class="statuses"></div><label><input type="checkbox"> 模拟灰度显示</label>')
+  const row=$('.statuses');row.innerHTML=['完成','失败','等待'].map((s,i)=>'<p><i>'+['✓','×','…'][i]+'</i>'+s+'</p>').join('')
+  on($('input'),'change',e=>row.style.filter=e.target.checked?'grayscale(1)':'none')
+  hint('去掉色彩，仍可通过符号和文字识别状态')
+ }
+ if([1,4,5,6,7,11,12,13,14,17,18,19,63,65,86,87].includes(id)){
+  const b=document.createElement('button');b.innerText='基础样式';under.append(b)
+  on(b,'click',()=>{const off=stage.classList.toggle('bare');b.innerText=off?'查看效果':'基础样式'})
+ }
+ return {update}
+}
+// Rasterize clipped dots into one reusable buffer. A one-pixel coverage ramp
+// softens each rim. Overlapping dots take the darker coverage, never an extra layer.
+function halftone(source,out,step){
+ const {width:w,height:h,data:src}=source,p=out.data
+ for(let k=0;k<p.length;k+=4){p[k]=255;p[k+1]=191;p[k+2]=170;p[k+3]=255}
+ for(let y=0;y<h;y+=step)for(let x=0;x<w;x+=step){
+  const k=4*(x+y*w)
+  const luminance=(src[k]*.2126+src[k+1]*.7152+src[k+2]*.0722)/255
+  const radius=.56*step*Math.sqrt(Math.max(0,1-luminance))
+  const reach=Math.ceil(radius),left=Math.max(0,x-reach),right=Math.min(w,x+reach)
+  for(let row=Math.max(0,y-reach),end=Math.min(h,y+reach);row<end;row++){
+   const dy2=(row+.5-y)**2
+   for(let col=left,i=4*(row*w+left);col<right;col++,i+=4){
+    const cover=Math.min(1,radius+.5-Math.sqrt((col+.5-x)**2+dy2))
+    if(cover<=0||p[i]<=255-218*cover)continue
+    p[i]=255-218*cover;p[i+1]=191-159*cover;p[i+2]=170-106*cover
+   }
+  }
+ }
+}
+
+// Seekable clips. Positions are functions of track time, independent of display refresh.
+function motion({id,v,html,stage,under,$,on,run,freeze,seek,ease,clamp,scene,reduced}){
+ let duration=()=>v[0],draw,replay=()=>{},update=()=>{}
+ const put=text=>{html('<div class="actor">'+text+'</div>');return $('.actor')}
+ const photo='<div class="photo"></div>'
+ const hint=s=>{const t=document.createElement('span');t.className='cue';t.textContent=s;stage.append(t)}
+ if(id===21||id===29){
+  html('<div class="rows">'+['01　山林','02　云海','03　湖畔'].map(s=>'<div>'+s+'</div>').join('')+'</div>')
+  let cards=Array.from($('.rows').children)
+  if(id===21){
+   duration=()=>360+2*v[0]
+   draw=t=>cards.forEach((el,i)=>{const f=ease(clamp((t*duration()-i*v[0])/360));el.style.transform='translateY('+(1-f)*28+'px)';el.style.opacity=f})
+  }else{
+   const items=$('.rows');let delta
+   update=()=>{
+    cards.forEach(el=>el.style.transform='')
+    items.replaceChildren(...cards);const first=cards.map(el=>el.offsetTop)
+    items.replaceChildren(cards[2],cards[0],cards[1])
+    delta=cards.map((el,i)=>first[i]-el.offsetTop)
+   }
+   draw=t=>cards.forEach((el,i)=>el.style.transform='translateY('+delta[i]*(1-ease(t))+'px)')
+  }
+ }else if(id===28){
+  html('<div class="viewframe"><span>暮光湖</span>'+photo+'</div>')
+  const pic=$('.photo');draw=t=>{const f=ease(t);pic.style.inset= (6-6*f)+'% auto auto '+(5-5*f)+'%';pic.style.width=25+75*f+'%';pic.style.height=26+74*f+'%';pic.style.borderRadius=14-12*f+'px'}
+ }else if([24,25,26,27].includes(id)){
+  const el=put(id===27?'✦':photo+'<b>湖畔的傍晚</b>')
+  if(id===26)duration=()=>650
+  draw=t=>{
+   const f=ease(t)
+   if(id===24)el.style.opacity=f
+   if(id===25)el.style.transform='translateX('+(1-f)*100+'cqw)'
+   if(id===26)el.style.transform='scale('+(v[0]+(100-v[0])*f)/100+')'
+   if(id===27)el.style.borderRadius=50-44*f+'%'
+  }
+ }else if(id===31||id===32){
+  html('<div class="arena"><div class="orb"></div><div class="block"></div><div class="impact">✷</div></div><output class="meter"></output><button class="trigger">碰一下</button>')
+  duration=()=>940+(id===31?v[0]:0)
+  draw=t=>{
+   const ms=t*duration(),hit=ms>=419.99&&ms<420+v[0],f=clamp((ms-420-(id===31?v[0]:0))/520)
+   $('.orb').style.left=ms<420?6+42*ms/420+'%':48-18*ease(f)+'%'
+   $('.block').style.left=48+36*ease(f)+'%'
+   $('.impact').hidden=!(hit&&id===32)
+   $('.meter').textContent=Math.round(ms)+' ms　'+(hit?(id===31?'停顿':'冲击帧'):ms<420?'接近':'分离')
+  }
+  on($('.trigger'),'click',()=>{if(reduced)seek(420/duration());else run()})
+ }else if(id===40){
+  html('<button class="pond">点击任意位置<i></i></button>')
+  let ring=$('i');draw=t=>{ring.style.transform='translate(-50%,-50%) scale('+t+')';ring.style.opacity=(1-t)*.8}
+  on($('.pond'),'click',e=>{const r=e.currentTarget.getBoundingClientRect();ring.style.left=(e.detail?e.clientX-r.left:r.width/2)+'px';ring.style.top=(e.detail?e.clientY-r.top:r.height/2)+'px';if(reduced)seek(.45);else run()})
+ }else if(id===83){
+  html('<div class="platform" tabindex="0"><i></i><div class="heroDot">◆</div></div><output class="meter"></output><div class="gamebar"><button>起跑</button><button>跳跃</button><button>离地 80ms 试跳</button></div>')
+  let attemptAt=null,ms=0
+  duration=()=>2400
+  replay=()=>{attemptAt=null}
+  draw=t=>{
+   ms=t*duration()
+   const tried=attemptAt!==null&&ms+1e-6>=attemptAt
+   const jump=tried&&attemptAt<=1000+v[0]+1e-6?attemptAt:null, failed=tried&&jump===null
+   let x=8+ms*.032
+   let y=ms<=1000?0:((ms-1000)/100)**2*4
+   if(jump!==null&&ms>=jump){
+    let u=(ms-jump)/900
+    const drop=Math.pow(Math.max(0,jump-1000)/100,2)*4
+    y=drop-126*u*(1-u)
+    if(u>=1&&jump<100)y=ms<=1000?0:((ms-1000)/100)**2*4
+    else if(jump+900>=1687.5&&x>=62&&u>.5&&y>=0)y=0
+   }
+   const el=$('.heroDot');el.style.left=x+'%';el.style.top=(56+y)+'%'
+   $('.meter').textContent=(ms<=1000?'平台上':Math.round(ms-1000)+' ms 离地')+'　'+(ms>=jump&&jump!==null?(x>=62&&y===0?'着陆':'已起跳'):failed?'错过窗口':ms>1000&&ms<=1000+v[0]?'仍可跳':'')
+  }
+  const attempt=()=>{if(ms===0||(attemptAt!==null&&ms>=attemptAt))return;attemptAt=ms;draw(ms/duration())}
+  const buttons=stage.querySelectorAll('button')
+  on(buttons[0],'click',()=>{run();$('.platform').focus()});on(buttons[1],'click',attempt)
+  on($('.platform'),'keydown',e=>{if(e.code==='Space'){e.preventDefault();attempt()}})
+  on(buttons[2],'click',()=>{run();freeze();seek(1080/duration());attempt()})
+  hint('到断崖后按空格或点跳跃。定时试跳后按播放继续。')
+ }else if(id===90){
+  const el=put('行程已保存')
+  duration=()=>800;draw=t=>{el.style.transform=$('input').checked?'none':'translateX('+(1-ease(t))*80+'cqw)';el.style.opacity=clamp(t*4)}
+  stage.insertAdjacentHTML('beforeend','<label class="cue"><input type="checkbox" '+(reduced?'checked':'')+'> 减弱动态效果</label>')
+  on($('input'),'change',()=>run())
+ }else{
+  const word=id===61?'落日之前':id===60?'Motion':id===58?'MOTION　✳　':id===54?'暮色落在平静的湖面。':id===53?'风从山间来':id===57?'在山海之间':'NOVA'
+  let el=put(word)
+  if(id===53){
+   el.innerHTML=[...word].map(c=>'<span>'+c+'</span>').join('')
+   duration=()=>60000/v[0]*word.length
+   draw=t=>[...el.children].forEach((span,i)=>{let z=Math.sin(Math.PI*clamp(t*word.length-i));span.style.transform='translateY('+(-z*24)+'px) scale('+(1+z*.3)+')';span.style.color=z>.2?'#ffda80':'white'})
+  }
+  if(id===54){el.setAttribute('role','img');el.setAttribute('aria-label',word);duration=()=>v[0]*word.length;draw=t=>el.textContent=word.slice(0,Math.floor(t*word.length))}
+  if(id===55){draw=t=>el.textContent=[...word].map((c,i)=>t>=(i+1)/word.length?c:'XLY9APZ7QK'[(i+Math.floor(t*36))%10]).join('')}
+  if(id===56||id===61){
+   under.innerHTML='<span>'+(id===56?'观察色带在字形中的方向':'观察文字与山脊交界处的轮廓')+'</span>'
+   if(id===61)scene()
+   let b=document.createElement('button');b.textContent='基础样式';under.append(b)
+   on(b,'click',()=>{b.textContent=stage.classList.toggle('bare')?'查看效果':'基础样式'})
+   return {}
+  }
+  if(id===57)draw=t=>el.style.clipPath='inset(0 '+(1-ease(t))*100+'% 0 0)'
+  if(id===58){el.setAttribute('role','img');el.setAttribute('aria-label',word);el.textContent=word.repeat(8);duration=()=>v[0]*1000;draw=t=>el.style.transform='translateX('+(-t*12.5)+'%)'}
+  if(id===59){duration=()=>1350;draw=t=>el.textContent=Math.round(ease(t)*v[0]).toLocaleString('en-US')}
+  if(id===60){duration=()=>1250;draw=t=>{const weight=Math.round(300+t*(v[0]-300));el.style.fontWeight=weight;el.style.fontVariationSettings='"wght" '+weight;el.dataset.weight=weight}}
+  if(id===62){
+   duration=()=>1000
+   el.innerHTML=word+'<span aria-hidden="true">'+word+'</span>'
+   draw=t=>{const f=t>.28&&t<.68&&v[0]>0?1:0;el.querySelector('span').style.transform='translateX('+v[0]*f+'px)';el.style.textShadow=f?'-3px 0 #ff4b8d,3px 0 #53f3ff':'none'}
+  }
+ }
+ return {draw,duration,replay,update}
+}
+// Input widgets, scrolling and accessibility examples, scoped to one preview.
+function interaction({stage,host,under,$,id,v,html,box,field,hint,action,on,sig,later,set,reduced,clamp,scene}){
+ const all=s=>[...stage.querySelectorAll(s)]
+ let update=()=>{}
+ const city=['杭州','北京','上海','南京','成都','深圳','苏州','西安']
+ const listenDrag=(el,move,end)=>{
+  let point=null
+  on(el,'pointerdown',e=>{if(point||e.target.closest('button'))return;el.setPointerCapture(e.pointerId);point=e})
+  on(el,'pointermove',e=>{if(point&&point.pointerId===e.pointerId)move(e.clientX-point.clientX,e.clientY-point.clientY)})
+  for(let k of ['pointerup','pointercancel','lostpointercapture'])on(el,k,e=>{if(point&&point.pointerId===e.pointerId){const first=point;point=null;end(k==='pointerup'?e.clientX-first.clientX:0,k==='pointerup'?e.clientY-first.clientY:0)}})
+ }
+ if([16,33,34,35,36,37,38,39,41,42].includes(id)){
+  if([16,34,36,39].includes(id))scene()
+  stage.tabIndex=0;stage.classList.add('pad');stage.setAttribute('aria-label','演示操作区，使用方向键变换位置')
+  const targets={33:'<button class="magnetArea"><span class="magnet">发现山野 ↗</span></button>',34:'<div class="postcard">RIDGE<br><small>山色档案</small></div>',35:'<button class="hoverfile">山野笔记 <span>查看详情 ↗</span></button>',36:'<button class="hoverfile">晴空日记 ↗</button>',38:'<div class="cross"></div>',39:'<div class="magnify"></div>'}
+  html((targets[id]||'')+'<output class="meter"></output>')
+  const meter=$('.meter')
+  let x=.5,y=.5
+  function point(X,Y,emit=true){
+   x=clamp(X);y=clamp(Y)
+   const a=v[0],w=stage.clientWidth,h=stage.clientHeight
+   set('px',x*w+'px');set('py',y*h+'px')
+   if(id===33){
+    const d=Math.hypot((x-.5)*w,(y-.5)*h),f=a*clamp(1-d/185)*clamp(d/45)
+    $('.magnet').style.transform='translate('+((x-.5)*w*f/(d||1))+'px,'+((y-.5)*h*f/(d||1))+'px)'
+   }
+   if(id===34)$('.postcard').style.transform='perspective(650px) rotateY('+((x-.5)*a*2)+'deg) rotateX('+((.5-y)*a*2)+'deg)'
+   if(id===39){
+    const zoom=$('.magnify'),scale=Math.max(w/1000,h/600)*a
+    zoom.style.backgroundSize=(1000*scale)+'px '+(600*scale)+'px'
+    zoom.style.backgroundPosition=(zoom.clientWidth/2-500*scale+(.5-x)*w*a)+'px '+(zoom.clientHeight/2-300*scale+(.5-y)*h*a)+'px'
+   }
+   if((id===37||id===41)&&emit){
+    const nodes=all('.speck')
+    if(nodes.length>=(id===37?a:42))nodes[0].remove()
+    const dot=document.createElement('i');dot.className='speck';dot.style.left=x*w+'px';dot.style.top=y*h+'px'
+    stage.append(dot)
+    const trail=id===41
+    const anim=dot.animate([{opacity:1},{opacity:0,transform:trail&&!reduced?'translate('+(Math.random()-.5)*100+'px,70px) scale(.3)':'scale(.15)'}],reduced?160:trail?a:680)
+    anim.onfinish=()=>dot.remove()
+   }
+   meter.textContent='X '+Math.round(x*100)+'%　Y '+Math.round(y*100)+'%'
+  }
+  update=()=>point(x,y,false)
+  const handle=e=>{const r=stage.getBoundingClientRect();point((e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height)}
+  on(stage,'pointermove',e=>{if(!reduced||e.buttons)handle(e)});on(stage,'pointerdown',handle)
+  on(stage,'pointerleave',e=>{if(e.pointerType==='mouse')point(.5,.5,false)})
+  on(stage,'keydown',e=>{if(e.key.startsWith('Arrow')){e.preventDefault();point(x+.06*((e.key==='ArrowRight')-(e.key==='ArrowLeft')),y+.06*((e.key==='ArrowDown')-(e.key==='ArrowUp')))}})
+  if($('button'))action('button',()=>{stage.classList.toggle('selected');meter.textContent=stage.classList.contains('selected')?'已打开山野笔记':'已返回'})
+  hint(id===35||id===36?'悬停、点击或用 Tab 聚焦按钮':reduced?'已减弱动态，按住拖动或用方向键体验':'移动指针、触摸画面或聚焦后按方向键')
+  let ro=new ResizeObserver(update);ro.observe(stage);sig.addEventListener('abort',()=>ro.disconnect())
+ }else if([43,45,47,48,49,51,52,67,69].includes(id)){
+  const strip=id===48,items=Array.from({length:strip?6:4},(_,i)=>'<div class="chapter" style="--i:'+i+'"><b>'+['日出','森林','山顶','晚霞','海面','夜行'][i]+'</b><p>第 '+(i+1)+' 站</p></div>').join('')
+  const story='<div class="track"><div class="sticky"><div class="far"></div><div class="near"></div><output class="meter"></output></div></div>'
+  const feed=()=>'<div class="feed"></div><button class="more">加载更多</button>'
+  const nav='<div class="topnav">'+['日出','森林','山顶','晚霞'].map(t=>'<button>'+t+'</button>').join('')+'</div>'
+  html('<div class="scroller" tabindex="0" aria-label="滚动示例">'+(id===43?story:id===52||id===69?feed():(id===67?nav:'')+items)+'</div>'+(id===49?'<progress max="1" value="0"></progress>':id===69?'<button class="fab" aria-label="新建一条">＋</button>':id===51?'<output class="storypic"></output>':''))
+  const sc=$('.scroller')
+  const sync=()=>{
+   const f=sc.scrollTop/Math.max(1,sc.scrollHeight-sc.clientHeight)
+   if(id===43&&reduced){$('.meter').textContent='已减弱动态　滚动 '+Math.round(f*100)+'%';return}
+   if(id===43){$('.far').style.transform='translateY('+(-80*f*v[0])+'px)';$('.near').style.transform='translateY('+(-80*f)+'px)';$('.meter').textContent='远景 '+Math.round(f*80*v[0])+' px　近景 '+Math.round(f*80)+' px'}
+   if(id===49)$('progress').value=f
+   if(id===51){
+    let idx=Math.min(3,Math.floor(f*4));const pic=$('.storypic')
+    pic.style.filter='hue-rotate('+idx*65+'deg)';pic.textContent=['晨光照亮山谷','穿过杉树林','抵达最高处','余晖映上湖面'][idx]
+   }
+   if(id===52&&sc.scrollTop+sc.clientHeight>=sc.scrollHeight-4)append()
+  }
+  let total=0
+  function append(){
+   if(total>=30)return
+   let end=Math.min(30,total+(id===69?10:v[0]))
+   while(total<end)$('.feed').insertAdjacentHTML('beforeend','<div>'+String(++total).padStart(2,'0')+'　'+city[total%8]+'旅行手记</div>')
+   if(total>=30){$('.more').disabled=true;$('.more').textContent='已加载全部 30 条'}
+  }
+  if(id===52||id===69){
+   action('.more',append)
+   update=()=>{total=0;$('.feed').replaceChildren();$('.more').disabled=false;$('.more').textContent='加载更多';append()}
+   if(id===69)action('.fab',()=>{$('.feed').insertAdjacentHTML('afterbegin','<div>✦　新建旅行手记</div>');sc.scrollTop=0})
+  }else update=sync
+  on(sc,'scroll',sync)
+  all('.topnav button').forEach((el,i)=>on(el,'click',()=>sc.scrollTop=all('.chapter')[i].offsetTop-$('.topnav').offsetHeight))
+  hint(strip?'左右滑动相册':id===52?'滚到末尾或点击加载，调节每批数量会重置列表':'在画面内滚动，或聚焦后用方向键翻阅')
+  if(strip||id===45){
+   for(let dir of [-1,1]){let btn=document.createElement('button');btn.textContent=dir===1?'下一张':'上一张';under.append(btn);on(btn,'click',()=>sc.scrollBy({left:strip?sc.clientWidth*.72*dir:0,top:strip?0:sc.clientHeight*dir,behavior:reduced?'instant':'smooth'}))}
+  }
+ }else if([70,71,72,73].includes(id)){
+  if(id!==72)scene();const name={70:'分享',71:'筛选',72:'放大照片',73:'打开命令面板'}[id]
+  html('<button class="openLayer">'+name+'</button><div class="shade" hidden><div role="dialog" aria-modal="true" aria-label="'+name+'" class="pane"><div class="paneHead"><b>'+name+'</b><button class="exit">关闭</button></div><div class="choices"></div></div></div><output class="meter">暮光湖</output>')
+  const shade=$('.shade'),trigger=$('.openLayer'),opts=$('.choices'),result=$('.meter')
+  const close=()=>{shade.hidden=true;trigger.focus()}
+  let selected=0
+  function filter(q=''){
+    selected=0
+    opts.innerHTML=({70:['复制示例链接','保存到相册'],71:['只看收藏','显示全部'],72:[],73:['新建画布','打开照片','切换主题']}[id]).filter(s=>s.includes(q)).map(s=>'<button>'+s+'</button>').join('')
+    if(id===73){if(!opts.children.length)opts.textContent='无匹配命令';else opts.firstChild.classList.add('active')}
+    all('.choices button').forEach(el=>on(el,'click',()=>{result.textContent='模拟选择　'+el.textContent;close()}))
+  }
+  if(id===73){
+   opts.insertAdjacentHTML('beforebegin',field)
+   const input=$('input');on(input,'input',()=>filter(input.value));on(input,'keydown',e=>{
+    let bs=all('.choices button');if(!bs.length||e.isComposing)return
+    if(e.key==='Enter'){e.preventDefault();e.stopPropagation();bs[selected].click()}
+    if(e.key.startsWith('Arrow')){e.preventDefault();bs[selected].classList.remove('active');selected=(selected+(e.key==='ArrowUp'?-1:1)+bs.length)%bs.length;bs[selected].classList.add('active')}
+   })
+  }
+  on(trigger,'click',()=>{shade.hidden=false;if(!reduced&&id<72)$('.pane').animate([{transform:id===70?'translateY(100%)':'translateX(100%)'},{transform:'none'}],{duration:240,easing:'ease-out'});if($('input'))$('input').value='';filter();($('input')||$('.exit')).focus()})
+  action('.exit',close);on(shade,'click',e=>{if(e.target===shade)close()})
+  on(shade,'keydown',e=>{
+   if(e.key==='Escape'){e.stopPropagation();close()}
+   if(e.key==='Tab'){let bs=all('.shade :is(button,input)');if(e.shiftKey&&e.target===bs[0]){e.preventDefault();bs.at(-1).focus()}else if(!e.shiftKey&&e.target===bs.at(-1)){e.preventDefault();bs[0].focus()}}
+  })
+  if(id===73)on(stage,'keydown',e=>{if(e.ctrlKey&&e.key==='k'){e.preventDefault();trigger.click()}})
+  hint(id===73?'聚焦示例后按 Ctrl+K，方向键选择，回车模拟执行':'点击体验，按 Esc 或点空白处退出，所有操作均为模拟')
+ }else if(id===74){
+  box('<b>行程排序</b><div class="sortbox"></div>')
+  let names=['松林','湖畔','山顶']
+  const reorder=(i,j)=>{if(i===j||j<0||j>=names.length)return;names.splice(j,0,...names.splice(i,1));paint();all('.sortline')[j].focus()}
+  function paint(){
+   $('.sortbox').innerHTML=names.map(n=>'<div tabindex="0" class="sortline">⠿ '+n+'<button aria-label="上移'+n+'">↑</button><button aria-label="下移'+n+'">↓</button></div>').join('')
+   all('.sortline').forEach((el,i)=>{
+    const [u,d]=el.querySelectorAll('button');u.disabled=!i;d.disabled=i===2
+    on(u,'click',()=>reorder(i,i-1));on(d,'click',()=>reorder(i,i+1))
+    listenDrag(el,(_,y)=>{el.style.transform='translateY('+y+'px)';el.style.zIndex=2},(_,y)=>{el.style.transform='';el.style.zIndex='';reorder(i,clamp(i+Math.round(y/el.offsetHeight),0,2))})
+   })
+  }paint();hint('拖动地名排序，也可以点上下箭头')
+ }else if(id===75){
+  box('<b>目的地</b>'+field+'<div role="listbox"></div>')
+  const input=$('input'),ul=$('[role=listbox]');let k=0,match=[]
+  ul.id='cities'+(++cityInstance);input.setAttribute('role','combobox');input.setAttribute('aria-controls',ul.id);input.setAttribute('aria-autocomplete','list')
+  function paint(){ul.innerHTML=match.map((c,i)=>'<div role="option" id="'+ul.id+'-option-'+i+'" aria-selected="'+(i===k)+'">'+c+'</div>').join('');input.setAttribute('aria-expanded',!!match.length);if(match.length)input.setAttribute('aria-activedescendant',ul.id+'-option-'+k);else input.removeAttribute('aria-activedescendant')}
+  function choose(i){if(match[i])input.value=match[i];match=[];paint()}
+  on(input,'input',e=>{if(!e.isComposing){k=0;match=city.filter(c=>c.includes(input.value)).slice(0,4);paint()}})
+  on(input,'compositionend',()=>{input.dispatchEvent(new Event('input'))})
+  on(input,'keydown',e=>{if(e.isComposing)return;if(e.key==='Escape')choose(-1);if(e.key==='Enter')choose(k);if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(!match.length){match=city.slice(0,4);k=0}else k=(k+(e.key==='ArrowDown'?1:-1)+match.length)%match.length;paint()}})
+  on(ul,'click',e=>{if(e.target!==ul)choose([...ul.children].indexOf(e.target))});paint();hint('输入「京」试试，或按向下键查看建议')
+ }else if(id===77){
+  box('<b>旅行文件夹</b><button>山野相册</button><div hidden>'+field+'<button>保存</button><button>取消</button></div>')
+  const [name,ok,no]=all('button'),input=$('input'),edit=input.parentElement
+  on(name,'click',()=>{name.hidden=true;edit.hidden=false;input.value=name.textContent;input.select()})
+  const done=save=>{if(save&&input.value.trim())name.textContent=input.value.trim();name.hidden=false;edit.hidden=true;name.focus()}
+  on(input,'keydown',e=>{if(!e.isComposing&&['Enter','Escape'].includes(e.key))done(e.key==='Enter')});on(ok,'click',()=>done(true));on(no,'click',()=>done(false));hint('点名称修改。回车保存，Esc 取消')
+ }else if(id===78){
+  box('<b>导出图片</b><label>格式 <select><option>PNG</option><option>JPEG</option></select></label><details><summary>高级设置</summary><label><input type="checkbox"> 嵌入颜色配置</label></details>');hint('展开高级设置，关闭后选择仍会保留')
+ }else if(id===80){
+  box('<button class="hold">按住照片</button><progress max="1" value="0"></progress><button>更多操作</button><output>等待按压</output>')
+  const [hold,alt]=all('button'),bar=$('progress');let t=0
+  const show=()=>{clearTimeout(t);bar.value=1;$('output').textContent='已打开　分享 / 收藏'}
+  const cancel=()=>{clearTimeout(t);if(bar.value!==1){bar.value=0;$('output').textContent='已取消'}}
+  const begin=()=>{cancel();bar.value=.1;$('output').textContent='继续按住…';t=later(show,v[0])}
+  on(hold,'pointerdown',begin);on(hold,'keydown',e=>{if(!e.repeat&&e.code==='Space')begin()});on(hold,'contextmenu',e=>e.preventDefault())
+  for(const name of ['pointerup','pointerleave','pointercancel','keyup','blur'])on(hold,name,cancel)
+  on(alt,'click',show);hint('提前松开可取消，也可直接选更多操作')
+ }else if(id===81||id===82){
+  box('<div class="rub"><button>归档</button><div class="swipe">山间来信　'+(id===81?'←':'↓')+'</div></div><button class="alt">'+(id===81?'切换操作':'拉到边界')+'</button><output></output>')
+  let pendingSnap
+  const el=$('.swipe'),move=(x,y)=>{el.style.transform='translate('+x+'px,'+y+'px)'}
+  const snap=on=>{el.style.transition=reduced?'none':'transform .25s ease-out';move(on?-80:0,0);$('.rub button').disabled=!on}
+  const rubber=y=>move(0,v[0]*(1-Math.exp(-Math.max(y,0)/v[0])))
+  listenDrag(el,(x,y)=>{clearTimeout(pendingSnap);el.style.transition='';id===81?move(clamp(x,-130,0),0):rubber(y)},(x,y)=>snap(id===81&&-x>=v[0]&&-x>Math.abs(y)))
+  if(id===82)$('.rub button').hidden=true
+  snap(false);action('.alt',()=>{if(id===81)snap($('.rub button').disabled);else{clearTimeout(pendingSnap);rubber(120);pendingSnap=later(()=>snap(false),520)}})
+  action('.rub button',()=>{$('.rub').hidden=true;$('.alt').disabled=true;$('output').textContent='已归档'})
+  hint(id===81?'向左滑动信件，点归档确认':'向下拖动信件，松手看它复位')
+ }else if(id===85){
+  box('<b>相同耗时，比较反馈</b><div>甲　<span role="status">尚未开始</span></div><div>乙　<span role="status">尚未开始</span></div><button>同时加载</button>')
+  action('button',()=>{const [s,t]=all('span');s.textContent='';t.textContent='正在加载照片…';$('button').disabled=true;const ms=v[0];later(()=>{s.textContent=t.textContent=ms+'ms 后完成';$('button').disabled=false},ms)})
+  hint('比较点击后的第一秒，哪边让人更放心？')
+ }else if(id===88){
+  box('<b>键盘选项</b><button>照片</button><button>地点</button><output>按 Tab 切换</output>');all('button').forEach(b=>on(b,'click',()=>$('output').textContent='已选择'+b.textContent));hint('按 Tab 和 Shift+Tab，观察焦点轮廓')
+ }else if(id===91){
+  box('<b>相邻操作的触控区</b><div><button aria-label="减小">−</button><button aria-label="增大">+</button></div><output>0</output>')
+  all('button').forEach((b,i)=>on(b,'click',()=>$('output').textContent=Number($('output').textContent)+(i?1:-1)));hint('用手指试按两个相邻目标，对比误触率')
+ }
+ return {update}
+}
+let cityInstance=0
+
+// Each mount owns its listeners, timers and animation frame.
+function trajectory(id,a,b,t,dur){
+ if(t===1)return 1
+ if(id===22){const w=2*Math.PI*b*t*dur/1000,f=Math.sqrt(1-a*a);return 1-Math.exp(-a*w)*(a===1?1+w:Math.cos(w*f)+a/f*Math.sin(w*f))}
+ if(id===23)return 1-(1-t)**b
+ if(id===30)return t<.7?(1+a/100)*Math.sin(t/.7*Math.PI/2):1+a/100*(1+Math.cos((t-.7)/.3*Math.PI))/2
+ return 1-(1-t)**3
+}
+function clipTime(id,a,b){return id===22?Math.ceil(7/(a*b*2*Math.PI)*1000):id===30?b:a}
+function mount(host,x,v,plain=false){
+ const id=x.id,ac=new AbortController(),sig=ac.signal
+ const $=sel=>host.querySelector(sel)
+ const on=(el,type,fn,opts={})=>el.addEventListener(type,fn,{...opts,signal:sig})
+ const later=(fn,ms)=>{let t=setTimeout(fn,ms);sig.addEventListener('abort',()=>clearTimeout(t),{once:true});return t}
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches
+ let a=v[0],b=v[1],raf,playing=false,elapsed=0,dur=900,draw=null,update=()=>{},replay=()=>{},start=0
+
+ host.innerHTML='<div class="stage s'+id+'"></div><div class="under"></div>'
+ const stage=$('.stage'),under=$('.under')
+ const html=s=>stage.innerHTML=s
+ const hint=s=>under.innerHTML='<span>'+s+'</span>'
+ const stop=()=>{cancelAnimationFrame(raf);playing=false;let p=$('[data-play]');if(p)p.innerHTML=icon('play')+'播放'}
+ function seek(t){elapsed=Math.min(dur,Math.max(0,t));draw(elapsed/dur);const bar=$('[data-time]');if(bar)bar.value=elapsed/dur*1000}
+ function frame(t){if(!playing||sig.aborted)return;seek(Math.max(elapsed,t-start));if(elapsed>=dur){if(id===58&&!reduced)go(true);else stop()}else raf=requestAnimationFrame(frame)}
+ function go(reset){if(reset||elapsed>=dur){replay();seek(0)}start=performance.now()-elapsed;playing=true;$('[data-play]').innerHTML=icon('pause')+'暂停';cancelAnimationFrame(raf);raf=requestAnimationFrame(frame)}
+ const timing=()=>{under.innerHTML='<button data-play></button><input data-time type="range" min="0" max="1000" aria-label="播放进度"><button data-again>'+icon('reset')+'重播</button>';stop();on($('[data-play]'),'click',()=>playing?stop():go(false));on($('[data-again]'),'click',()=>go(true));on($('[data-time]'),'input',e=>{stop();seek(e.target.value/1000*dur)});seek(dur)}
+ const ease=t=>1-(1-t)**3, clamp=(t,l=0,h=1)=>Math.max(l,Math.min(h,t))
+ const scene=()=>stage.classList.add('scenic')
+ const set=(key,val)=>stage.style.setProperty('--'+key,val)
+ const apply=()=>{a=v[0];b=v[1];set('a',a);set('b',b);let frac=dur?elapsed/dur:1;const impact=(id===31||id===32)&&Math.abs(elapsed-420)<1;update();if(draw){stop();seek(impact?420:frac*dur)}}
+ const action=(el,fn)=>on($(el),'click',fn)
+ const box=s=>html('<div class="sample">'+s+'</div>')
+ const field='<input aria-label="输入示例" placeholder="试着输入几个字">'
+ if([2,15,20].includes(id)){
+  scene()
+  html('<div class="weather"><div class="between"><b>暮光湖</b><span>18:42</span></div><div class="temp">24°'+cloud+'</div><div class="between"><span>晴间多云</span><span>最高 27°　最低 16°</span></div></div>')
+  const card=$('.weather')
+  if(id===20&&!plain){
+   // A displaced copy of the scene, masked to a curved lens perimeter.
+   const c=document.createElement('canvas');c.className='lens';card.prepend(c)
+   const img=new Image();let ready=false,src,res,dimensions,lastOffset
+   const ctx=c.getContext("2d")
+   function paint(){
+    if(!ready||!card.offsetWidth||sig.aborted)return
+    let w=stage.clientWidth,h=stage.clientHeight,sw=card.clientWidth,sh=card.clientHeight,scale=Math.max(w/1000,h/600)
+    const key=[w,h,sw,sh].join('/')
+    if(dimensions!==key){
+     dimensions=key
+     const tmp=document.createElement('canvas');tmp.width=w;tmp.height=h
+     const g=tmp.getContext('2d');g.drawImage(img,(w-scale*1000)/2,(h-scale*600)/2,scale*1000,scale*600)
+     src=g.getImageData(0,0,w,h).data;c.width=sw;c.height=sh
+     res=ctx.createImageData(sw,sh)
+    }else if(lastOffset===a)return
+    lastOffset=a
+    for(let y=0;y<sh;y++)for(let i=0;i<sw;i++){
+      const dx=i-sw/2,dy=y-sh/2,edge=clamp(1-Math.min(sw/2-Math.abs(dx),sh/2-Math.abs(dy))/31)**2
+      const sx=clamp(Math.round(w/2+dx-a*edge*dx/(sw/2)),0,w-1),sy=clamp(Math.round(h/2+dy-a*edge*dy/(sh/2)),0,h-1)
+      const p=(y*sw+i)*4,q=(sy*w+sx)*4;res.data[p]=src[q];res.data[p+1]=src[q+1];res.data[p+2]=src[q+2];res.data[p+3]=255
+    }
+    ctx.putImageData(res,0,0)
+   }
+   img.onload=()=>{ready=true;paint()};img.src=art.slice(5,-2)
+   const ro=new ResizeObserver(paint);ro.observe(stage);sig.addEventListener('abort',()=>ro.disconnect());update=paint
+  }
+  if(plain)card.classList.add('plain')
+  hint(plain?'原始背景，不加材质':id===20?'看玻璃边缘的山脊如何弯曲':id===15?'只有文字背后的景物失焦':'调整模糊和覆层，观察远山与文字的清晰度')
+ }else if([22,23,30].includes(id)){
+  html('<div class="axis"></div><div class="slidecard"><b>快捷设置</b><div class="switch">夜间模式 <i></i></div><div class="switch">消息提醒 <i></i></div></div><output class="meter"></output>')
+  const panel=$('.slidecard')
+  stage.insertAdjacentHTML('beforeend','<svg class="curve" viewBox="0 0 158 88" role="img" aria-label="横轴时间，纵轴位移，虚线是终点"><path d="M4 82H154M4 30H154" stroke="#8883a3" stroke-dasharray="3 4"/><path class="plot" fill="none" stroke="#5643cb" stroke-width="2.5"/><circle r="4" fill="#d94746"/></svg>')
+  const xy=t=>[4+150*t,82-52*trajectory(id,a,b,t,dur)]
+  update=()=>{
+   dur=clipTime(id,a,b)
+   $('.plot').setAttribute('d','M'+Array.from({length:151},(_,i)=>xy(i/150).join(' ')).join('L'))
+  }
+  draw=t=>{
+   const z=trajectory(id,a,b,t,dur)
+   const [cx,cy]=xy(t);$('.curve circle').setAttribute('cx',cx);$('.curve circle').setAttribute('cy',cy)
+   panel.style.transform='translateX('+(1-z)*100+'%)'
+   $('.meter') .textContent='位移 '+(z*100).toFixed(1)+'%　'+Math.round(t*dur)+' ms'
+  }
+ }else if([44,46,50].includes(id)){
+  html('<div class="scroller" tabindex="0" aria-label="滚动演示区"><div class="track"><div class="sticky"><div class="sun"></div><div class="glyph">✳</div><output class="meter"></output></div></div></div>')
+  const scroll=$('.scroller'),glyph=$('.glyph'),sun=$('.sun')
+  let fired=false,staticMode=reduced&&id!==44
+  const sync=()=>{
+   let t=scroll.scrollTop/Math.max(1,scroll.scrollHeight-scroll.clientHeight)
+   if(id===44&&!fired&&t>=.26){fired=true;if(reduced)seek(dur);else go(true)}
+   if(staticMode){$('.meter').textContent='静态预览　'+(id===46?Math.round(t*a)+'°':'第 '+(1+Math.round(t*(a-1)))+' / '+a+' 帧');return}
+   if(id===46)glyph.style.transform='rotate('+t*a+'deg)'
+   if(id===50){let fr=Math.round(t*(a-1)),f=fr/(a-1);sun.style.transform='translateY('+(110-f*210)+'px)';$('.sticky').style.background='linear-gradient(hsl('+(246+f*110)+' 55% '+(18+f*50)+'%),#ffbb8d)';$('.meter').textContent='第 '+(fr+1)+' / '+a+' 帧'}
+   else $('.meter').textContent=Math.round(t*100)+'%　'+(id===46?Math.round(t*a)+'°':fired?'已触发':'滚动至 26% 触发')
+  }
+  if(id===44){draw=t=>{glyph.style.opacity=t;glyph.style.transform='translateY('+(1-ease(t))*50+'px)'};replay=()=>{fired=true;sync()}}
+  update=()=>{if(id===44)dur=a;sync()};on(scroll,'scroll',sync);hint('在画面内滚动或按方向键，往回滚动观察差别')
+  if(staticMode){const b=document.createElement('button');b.textContent='启用动态';under.append(b);on(b,'click',()=>{staticMode=!staticMode;b.textContent=staticMode?'启用动态':'冻结画面';sync()})}
+ }else if(id===76){
+  box('<b>搜索城市</b>'+field+'<output>已查询 0 次</output><button>模拟旧结果晚到</button><small role="status"></small>')
+  let timer,ime=false,count=0;const input=$('input')
+  let ticket=0
+  const commit=(delay=90)=>{
+   clearTimeout(timer)
+   const mine=++ticket,q=input.value||'全部城市'
+   $('output').textContent='已查询 '+(++count)+' 次　'+q
+   $('small').textContent='本地模拟查询中…'
+   later(()=>{
+    if(mine===ticket)$('small').textContent='当前结果　'+q
+    else if($('small').textContent.startsWith('当前结果')&&!$('small').textContent.includes('已忽略'))$('small').textContent+='　已忽略旧结果'
+   },delay)
+  }
+  action('.sample button',()=>{input.value='杭州';commit(540);input.value='南京';commit(80)})
+  const queue=()=>{clearTimeout(timer);if(!ime)timer=later(commit,a)}
+  on(input,'compositionstart',()=>{ime=true;clearTimeout(timer)});on(input,'compositionend',()=>{ime=false;queue()})
+  on(input,'input',queue);on(input,'keydown',e=>{if(e.key==='Enter'&&!e.isComposing&&!ime)commit()})
+  hint('连续输入后稍停，或按回车立即查询')
+ }else if(id===84){
+  box('<b>暮光湖的傍晚</b><button class="like">♡ 喜欢　18</button><label><input type="checkbox" checked> 模拟保存失败</label><output role="status">试试点赞</output>')
+  let liked=false
+  const like=$('.like'),state=()=>like.textContent=liked?'♥ 已喜欢　19':'♡ 喜欢　18'
+  action('.like',()=>{const fail=$('input').checked;liked=!liked;state();like.disabled=true;$('output').textContent='正在保存…';later(()=>{if(fail)liked=!liked;state();like.disabled=false;$('output').textContent=fail?'保存失败，已恢复':'已保存'},a)})
+  hint('切换失败选项，再比较两次结果')
+ }else if(id===79){
+  box('<b>收件箱</b><div class="between">山野周刊<button>归档</button></div><output role="status"></output>')
+  const row=$('.between'),out=$('output')
+  action('button',()=>{row.hidden=true;out.innerHTML='已归档 <button>撤销</button>';let t=later(()=>out.textContent='快速撤销已过期，请重置示例',a*1000);action('output button',()=>{clearTimeout(t);row.hidden=false;out.textContent='已恢复';$('button').focus()});$('output button').focus()})
+  hint('归档后，在限定时间内撤销')
+ }else{
+  const ctx={stage,host,$,on,later,html,hint,action,box,scene,reduced,clamp,set,ease,id,v,under,field,sig,
+    run:()=>go(true),freeze:()=>stop(),seek:t=>seek(t*dur)}
+  const lib=id>=21&&id<=32||id>=53&&id<=62||id===40||id===83||id===90?motion:id===16||id===67||id>=33&&id<=52||id>=69&&id<=82||id===85||id===88||id===91?interaction:examples
+  const hooks=lib(ctx)||{}
+  draw=hooks.draw;replay=hooks.replay||replay
+  update=()=>{hooks.update?.();dur=hooks.duration?.()||dur}
+ }
+ apply()
+ if(draw){timing();if((id===44&&!reduced)||id===83||id===40)seek(0);if(id===31||id===32)seek(420)}
+ const dispose=()=>{ac.abort();cancelAnimationFrame(raf);stage.getAnimations({subtree:true}).forEach(anim=>anim.cancel())}
+ // A new delay or gesture threshold invalidates all outstanding input and pending timers.
+ const resetOnEdit=[37,41,76,79,80,81,82,84,85].includes(id)
+ const view={dispose,play(){if(draw)go(true)},apply(){
+  if(resetOnEdit){dispose();Object.assign(this,mount(host,x,v,plain));return}
+  if(stage.classList.contains('bare')||stage.querySelector('canvas[hidden]'))under.querySelector('button')?.click()
+  apply()
+ }}
+ return view
+}
+// Portable examples. No dependency on the app stylesheet or the preview DOM.
+const cssTerms=new Set([1,2,3,4,5,6,7,11,12,13,14,15,17,18,19,21,22,23,24,25,26,27,30,35,36,45,47,48,53,54,56,57,58,60,61,62,63,64,65,66,67,68,69,86,87,88,90,91])
+function cssFor(x){
+ const n=x.id,[a,b]=val(x),sel='.xingse-'+num(n)
+ const rule=(body,suffix='')=>sel+suffix+' {\n  '+body.replaceAll('; ',';\n  ')+';\n}'
+ const glass='color: white; backdrop-filter: blur('+a+'px)'
+ const art={
+  1:'display: grid; grid-template-columns: 3fr 2fr 2fr; gap: '+a+'px',
+  2:glass+'; background: linear-gradient(#10092e94,#10092e94),linear-gradient(135deg,rgb(255 255 255 / '+b+'%),#49367075),#1a0d3c33; border-radius: 25px; '+(intent?.excluded.includes(17)?'border: none':'border: 1px solid #ffffff9c')+(intent?.excluded.some(i=>i===13||i===17)?'':'; box-shadow: 0 15px 55px #20154142,inset 0 1px #ffffff3d'),
+  3:'background: #e2e7f1; border-radius: 32px; box-shadow: '+a+'px '+a+'px 22px #a3aec8,-'+a+'px -'+a+'px 22px white',
+  4:'color: #65233b; border-radius: '+a+'px; background: #ff977e; box-shadow: inset 10px 12px 14px #ffe2b1ab,inset -14px -20px 22px #cc4061ae,0 20px 25px #c9476738',
+  5:'background: #d1ff4c; color: #1d1832; border: 4px solid #1d1832; box-shadow: '+a+'px '+a+'px #1d1832',
+  6:'background: radial-gradient(ellipse at '+a+'% 35%,#ffb595,transparent 48%),radial-gradient(at 5% 94%,#88edff,transparent 65%),radial-gradient(at 88% 99%,#ab7bff,transparent 58%),#713ae1',
+  7:'background: linear-gradient('+a+'deg,#0c1744 20%,#8972fe 37%,#70eeca 47%,transparent 68%),radial-gradient(ellipse at 10% 58%,#8fd5ff,#3f3cae 63%,#101339)',
+  11:'background: #19172f; color: white; text-shadow: 0 0 '+a+'px #6bf6fe,0 0 '+a*2+'px #31cdff,0 0 '+a*3+'px #4a48ff',
+  12:'box-shadow: inset 0 '+a+'px '+a*2+'px #3021675e',
+  13:'box-shadow: 0 2px 4px #32265f21,0 '+a+'px '+a*2+'px #32265f36',
+  14:'position: relative; isolation: isolate',
+  15:glass+'; background: linear-gradient(#10092e94,#10092e94),#25194440',
+  17:'border-radius: 16px; border: '+a+'px solid transparent; background: linear-gradient(white,white) padding-box,linear-gradient(113deg,#36c4dc,#7148f4,#ff755c) border-box; color: #483ac1',
+  18:'background: radial-gradient(ellipse 18% 12% at '+a+'% 23%,white,#fff9 28%,transparent),radial-gradient(circle at 35% 20%,#a498ff,#6650e8 50%,#312077)',
+  19:'color: white; background: #19172f; text-shadow: '+a+'px 0 #ff3577,-'+a+'px 0 #47f8ff',
+  45:'overflow-y: auto; height: 70vh; scroll-snap-type: y mandatory',
+  47:'position: sticky; top: 0; z-index: 1; background: #21173e; color: white',
+  48:'display: flex; gap: 14px; overflow-x: auto',
+  56:'background: linear-gradient('+a+'deg,#4430ba,#b12770,#ae4315); background-clip: text; color: transparent',
+  61:'color: #251941; -webkit-text-stroke: '+2*a+'px white; paint-order: stroke fill',
+  63:'columns: 3; column-gap: '+a+'px',
+  64:'display: grid; grid-template-columns: '+a+'% minmax(0,1fr)',
+  65:'display: grid; grid-template-columns: '+a+'% minmax(0,1fr)',
+  66:'position: relative; isolation: isolate; color: white',
+  67:'position: sticky; top: 0; z-index: 2; background: #21173ee6; color: white',
+  68:'width: '+a+'%; display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,86px),1fr)); gap: 6px',
+  69:'position: fixed; bottom: 18px; right: 22px; width: 54px; height: 54px; border-radius: 50%; background: #584add; color: white',
+  86:'display: grid; gap: '+a+'px; padding: '+a*2+'px',
+  87:'font-size: 14px; line-height: 1.65',
+  91:'box-sizing: border-box; width: '+a+'px; height: '+a+'px'
+ }
+ const extra={
+  1:()=>rule('grid-row: span 2',' > :first-child')+'\n'+rule('grid-column: span 2',' > :last-child'),
+  14:()=>rule('content: ""; position: absolute; z-index: -1; inset: auto 0 0; height: 20%; background: radial-gradient(ellipse,#28244688,transparent 71%); filter: blur('+a+'px)','::before'),
+  45:()=>rule('scroll-snap-align: start; min-height: 100%',' > *'),
+  48:()=>rule('flex: 0 0 72%',' > *'),
+  63:()=>rule('break-inside: avoid; margin-bottom: 9px',' > *'),
+  66:()=>rule('content: ""; position: absolute; inset: 0; z-index: -1; background: rgb(22 15 52 / '+a+'%)','::before'),
+  86:()=>rule('margin-top: '+a+'px',' > :last-child'),
+  87:()=>rule('font-size: '+a+'px; font-weight: 700',' > :first-child')
+ }
+ const usage={1:'四个直接子项',21:'三个直接子项',25:'父容器设置 container-type: inline-size 和 overflow: hidden',35:'在可聚焦的容器内放置 .detail',53:'每字一个 span，依次设置 style="--i:0"、style="--i:1" 等，父元素提供完整的无障碍名称',54:'每字一个 span，依次设置 style="--i:0"、style="--i:1" 等，父元素提供完整的无障碍名称',58:'在可聚焦的容器内放置两个相同的 span，副本设置 aria-hidden="true"',60:'使用支持 wght 轴的可变字体',62:'在原文旁放置 aria-hidden="true" 的 .echo 文本副本',64:'两个直接子项',65:'两个直接子项',66:'在容器上设置背景图',87:'标题为首个子元素'}
+ const header='/* '+x.cn+(usage[n]?'。'+usage[n]:'')+' */\n'
+ if(n===2||n===15)return header+rule(art[n])+'\n@supports not (backdrop-filter: blur(1px)) {\n'+rule('background: #231744')+'\n}'
+ if(art[n])return header+rule(art[n])+(extra[n]?'\n'+extra[n]():'')
+ if(n===35)return header+'@media (hover: hover) {\n'+rule('visibility: hidden',':not(:hover,:focus-within) .detail')+'\n}'
+ if(n===88)return header+rule('outline: '+a+'px solid #3724b3; outline-offset: 2px',':focus-visible')
+ if(n===36)return header+'@media (prefers-reduced-motion: no-preference) {\n'+rule('transition: transform 150ms ease-out,box-shadow 150ms ease-out')+'\n'+rule('transform: translateY(-'+a+'px); box-shadow: 0 20px 26px #2319486b',':is(:hover,:focus-visible)')+'\n}'
+ const motionRule=(frames,body,suffix='',other='')=>header+'@keyframes '+sel.slice(1)+' {\n  '+frames+'\n}\n@media (prefers-reduced-motion: no-preference) {\n'+rule(body.replace('@name',sel.slice(1)),suffix)+'\n'+other+'}\n'
+ if(n===53||n===54){
+  const beat=n===53?+(60000/a).toFixed(3):a
+  return motionRule(n===53?'0%,100% { transform: none; }\n  50% { transform: translateY(-24px) scale(1.3); }':'from { opacity: 0; }\n  to { opacity: 1; }',
+   'display: inline-block; animation: @name '+beat+'ms '+(n===53?'ease-in-out':'steps(1,end)')+' both; animation-delay: calc('+beat+'ms * var(--i,0))',' > span')
+ }
+ if(n===58)return rule('display: flex; overflow: hidden')+'\n'+rule('flex: none; white-space: nowrap',' > span')+'\n'+
+  '@media (prefers-reduced-motion: reduce) { '+rule('display: none',' > span + span')+' }'+'\n'+motionRule('to { transform: translateX(-100%); }','display: block; animation: @name '+a+'s linear infinite',' > span',rule('animation-play-state: paused',':is(:hover,:focus-within) > span')+'\n')+
+  '@media (prefers-reduced-motion: reduce) {\n'+rule('white-space: normal; flex: 1',' > span')+'\n}'
+ if(n===62)return rule('position: relative; display: inline-block')+'\n'+rule('position: absolute; inset: 0; clip-path: inset(37% 0 40%); opacity: 0',' > .echo')+'\n'+motionRule('28%,67% { opacity: 1; transform: translateX('+a+'px); }\n  68%,100% { opacity: 0; transform: none; }','animation: @name 1s steps(1,end)',' > .echo')
+ if(n===90)return header+'@keyframes xingse-90 { from { opacity: 0; transform: translateX(80cqw); } 25% { opacity: 1; } to { transform: translateX(0); } }\n@keyframes xingse-90-fade { from { opacity: 0; } }\n'+rule('animation: xingse-90 800ms ease-out')+'\n@media (prefers-reduced-motion: reduce) {\n'+rule('animation: xingse-90-fade 200ms ease-out')+'\n}'
+ if(![21,22,23,24,25,26,27,30,57,60].includes(n))return ''
+ const name=sel.slice(1),curve=[22,23,30].includes(n),ms=curve?clipTime(n,a,b):n===26?650:n===21?360:n===60?1250:a
+ const states={
+  21:['opacity: 0; transform: translateY(28px)','opacity: 1; transform: translateY(0)'],
+  24:['opacity: 0','opacity: 1'],25:['transform: translateX(100cqw)','transform: translateX(0)'],
+  26:['transform: scale('+a/100+')','transform: scale(1)'],27:['border-radius: 50%','border-radius: 6%'],
+  57:['clip-path: inset(0 100% 0 0)','clip-path: inset(0)'],60:['font-weight: 300','font-weight: '+a]
+ }
+ const [from,to]=states[n]||['transform: translateX(100%)','transform: translateX(0)']
+ const timing=n===60?'linear':curve?'linear('+Array.from({length:101},(_,i)=>+trajectory(n,a,b,i/100,ms).toFixed(5)).join(', ')+')':'cubic-bezier(.333333,1,.666667,1)'
+ const stagger=n===21?'\n'+rule('animation-delay: '+a+'ms',' > :nth-child(2)')+'\n'+rule('animation-delay: '+2*a+'ms',' > :nth-child(3)'):''
+ return header+'@keyframes '+name+' {\n  from { '+from+'; }\n  to { '+to+'; }\n}\n'+rule(to,n===21?' > *':'')+'\n@media (prefers-reduced-motion: no-preference) {\n'+rule('animation: '+name+' '+ms+'ms '+timing+' both',n===21?' > *':'')+stagger+'\n}'
+}
+
+function markdownFor(r){
+ const escape=s=>String(s).replace(/[\r\n]+/g,' ').replace(/[\\\x60*_[\]<>|#]/g,'\\$&')
+ const limits=[...new Set([...r.notes,...Array.from(r.deny,n=>'排除'+get(n).cn)])]
+ const lines=['# 形色设计规范','','## 设计限制','',...['按作用范围分别实现，沿用现有设计规范。',...limits].map(t=>'- '+escape(t)),'']
+ for(const n of shownMix()){
+  const x=get(n),v=val(x)
+  lines.push('## '+num(n)+' '+x.cn+'（'+x.en+'）','','- 作用范围　'+targets[scopeOf(n)],'- 实现　'+escape(x.implementation),'')
+  if(x.params.length)lines.push('| 参数 | 数值 |','| --- | --- |',...x.params.map((p,i)=>'| '+escape(p.name)+' | '+v[i]+p.unit+' |'),'')
+  lines.push('### 验收标准','','- [ ] '+escape(acceptance(x,v)),'')
+ }
+ return lines.concat('## 联合验收','','- [ ] 检查各对象的键盘、触屏和减弱动态效果模式。','').join('\n')
+}
+function exportMix(){
+ const r=recipe()
+ if(r.conflicts.length||!shownMix().length)return
+ const a=document.createElement('a')
+ a.href=URL.createObjectURL(new Blob([markdownFor(r)],{type:'text/markdown;charset=utf-8'}))
+ a.download='形色设计规范.md';$('#modal').append(a);a.click();a.remove()
+ setTimeout(()=>URL.revokeObjectURL(a.href),30000)
+}
+
+const $=s=>document.querySelector(s), get=id=>db.find(x=>x.id===+id),num=id=>String(id).padStart(2,'0')
+const cats=[...new Set(db.map(x=>x.category))]
+const readState=()=>{try{return JSON.parse(localStorage.getItem('xingse.v1'))||{}}catch{return {}}}
+let {favs=[],sets=[],values={},mix=[],scopes={},rules={},theme='auto'}=readState()
+let intent=null,pendingQuery=false
+const targets=['主对象','第二对象','第三对象','独立属性']
+const validScope=n=>Number.isInteger(n)&&targets[n]?n:0
+const cleanRule=r=>({excluded:Array.isArray(r?.excluded)?r.excluded.filter(n=>get(n)):[],constraints:Array.isArray(r?.constraints)?r.constraints.filter(s=>typeof s==='string'):[]})
+if(!scopes||typeof scopes!=='object')scopes={}
+if(!rules||typeof rules!=='object')rules={}
+if(!Array.isArray(favs))favs=[]
+if(!Array.isArray(mix))mix=[]
+if(!Array.isArray(sets))sets=[]
+if(!values||typeof values!=='object'||Array.isArray(values))values={}
+let id=get(location.hash.slice(1))?.id||2,category='',fav=false,views=[],results=db,cmp=null,resetTimer
+function notify(s){
+ const toast=$('#toast')
+ const place=()=>($('#modal').open?$('#modal'):document.body).append(toast)
+ place();toast.textContent=s;toast.classList.add('visible')
+ clearTimeout(resetTimer);resetTimer=setTimeout(()=>toast.classList.remove('visible'),2200)
+}
+$('#modal').addEventListener('close',()=>document.body.append($('#toast')))
+function save(){try{localStorage.setItem('xingse.v1',JSON.stringify({favs,sets,values,mix,scopes,rules,theme}))}catch{notify('浏览器限制存储，本次选择仅当前页有效')}}
+const osTheme=matchMedia('(prefers-color-scheme: dark)')
+function paintTheme(){
+ const dark=theme==='dark'||(theme!=='light'&&osTheme.matches),toggle=$('#theme')
+ document.documentElement.dataset.theme=dark?'dark':'light'
+ toggle.innerHTML=ico(dark?'M12 3v2m0 14v2M3 12h2m14 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0':'M20 14A9 9 0 0 1 10 4a9 9 0 1 0 10 10Z')
+ toggle.setAttribute('aria-label',dark?'切换到浅色':'切换到深色')
+ toggle.title=toggle.getAttribute('aria-label')+'，按住 Shift 点击恢复跟随系统'
+}
+osTheme.addEventListener('change',paintTheme)
+$('#theme').onclick=e=>{theme=e.shiftKey?'auto':document.documentElement.dataset.theme==='dark'?'light':'dark';paintTheme();save();if(theme==='auto')notify('主题已跟随系统')}
+paintTheme()
+const val=x=>values[x.id]??=parameters(x)
+for(const x of db)if(values[x.id])values[x.id]=parameters(x,Array.isArray(values[x.id])?values[x.id].map(n=>Number.isFinite(n)?n:undefined):[])
+favs=favs.filter(n=>get(n));mix=shownIds(mix);sets=sets.filter(s=>Array.isArray(s)&&s.length&&s.every(t=>t&&get(t.id)&&Array.isArray(t.v))).map(s=>s.map(t=>({id:t.id,scope:validScope(t.scope),rule:cleanRule(t.rule),v:parameters(get(t.id),t.v.map(n=>Number.isFinite(n)?n:undefined))})))
+function shownIds(ids){return [...new Set(ids.filter(n=>get(n)))]}
+const btn=(action,text,cl='')=>'<button data-do="'+action+'" class="'+cl+'">'+text+'</button>'
+const options=(arr,sel)=>arr.map(x=>'<option value="'+x.id+'" '+(sel===x.id?'selected':'')+'>'+num(x.id)+'　'+x.cn+'</option>').join('')
+const linkTo=n=>btn('open'+n,get(n).cn+icon('right'),'chip')
+const chips=ns=>ns.filter(n=>get(n)).map(linkTo).join('')
+const viewList=()=>[get(id),...(cmp?[get(cmp)]:[])]
+const shownMix=()=>mix.filter(n=>get(n))
+function badges(){
+ $('#favList').innerHTML=icon('star')+'收藏 '+favs.length;$('#favList').classList.toggle('active',fav)
+ $('#mixList').innerHTML=icon('stack')+'组合 '+mix.length
+}
+// Small monochrome diagrams identify interaction families in the directory.
+const marks=[
+ 'M4 6h6M4 12h11M4 18h16',
+ 'M2 18C7 18 7 1 12 5S15 9 22 8',
+ 'M3 12h16m-6-6 6 6-6 6',
+ 'M5 7h8v8H5zM10 4h10v16H4v-2',
+ 'M12 2v5m0 10v5M2 12h5m10 0h5M5 5l3 3m8 8 3 3m0-14-3 3M8 16l-3 3',
+ 'M4 3l6 17 3-7 7-3z',
+ 'M10 6a5 5 0 1 0 .01 0M14 15l6 6',
+ 'M8 5l4-3 4 3M12 2v20m-4-3 4 3 4-3',
+ 'M4 4h16v16H4zM4 9h16',
+ 'M4 8V5h16v3M12 5v14m-4 0h8',
+ 'M3 4h18v16H3zM10 4v16m0-9h11',
+ 'M3 5h18v14H3zM14 5v14',
+ 'M5 6h14M5 12h8M5 18h6m5-2 2 2 4-5',
+ 'M5 8a8 8 0 1 1 0 8M2 5v6h6m4-4v6l3 2',
+ 'M5 3v18M19 3v18M5 12h14m-10-4-4 4 4 4m6-8 4 4-4 4',
+ 'M12 3a9 9 0 1 0 .01 0M12 3v18M15 7l2 1m-2 3 4 2m-4 2 2 1'
+]
+const markId=n=>n===21?0:[22,23,30,82].includes(n)?1:n<=26?2:n<=29?3:n<=32?4:n===39||n===73||n===75?6:n<=42?5:[47,67,78,88].includes(n)?8:n<=52?7:n<=62||n===87?9:n<=69?10:n<=72?11:[76,79,80,83,85].includes(n)?13:n<=85?12:[86,91].includes(n)?14:15
+const thumb=n=>'<span aria-hidden="true" class="thumb t'+n+'" style="--h:'+((n*43+120)%360)+'">'+(n<=20?'':'<svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+marks[markId(n)]+'"/></svg>')+'</span>'
+// Keep browsing, execution, and changes to stored preferences distinct.
+function instruction(x){
+ const v=val(x)
+ if(!intent)return {text:promptFor(x,v),ok:true}
+ const term=intent.items.find(t=>t.id===x.id)
+ if(intent.status==='explain')return {text:x.definition+'。仅查看释义。',ok:false}
+ if(intent.status==='uncertain')return {text:intent.hint,ok:false}
+ if(intent.excluded.includes(x.id)||intent.status==='excluded'){
+  const text=intent.constraints.join('，')
+  return {text:text?'设计限制「'+text+'」。':'已排除此效果。',ok:!!text,negative:true}
+ }
+ if(intent.status==='advice')return {text:intent.hint+' 这是候选方向，清空搜索后可用当前参数生成需求。',ok:false}
+ if(term&&!term.executable)return {text:term.request,ok:false}
+ if(pendingQuery&&term?.values.some((a,i)=>a!==v[i]))return {text:'按回车预览匹配参数，再复制需求。',ok:false}
+ if(intent.constraints.length&&!term)return {text:'此项仅供对比。请确认效果与排除条件。',ok:false}
+ if(intent.status==='no_match'||!term)return {text:'仅供浏览。清空搜索或输入准确名称后生成需求。',ok:false}
+ if(x.id===22&&hardStop.test(normalize($('#query').value))&&v[0]!==1)return {text:'当前阻尼仍会越界。请把阻尼比调到 1，以满足不回弹的要求。',ok:false}
+ return {text:(intent.constraints.length?'设计限制「'+intent.constraints.join('，')+'」。':'')+promptFor(x,v),ok:true}
+}
+function tag(n){
+ if(!intent)return ''
+ if(intent.status==='uncertain')return '待确认'
+ if(intent.status==='explain')return '仅释义'
+ if(intent.excluded.includes(n))return '已排除'
+ if(intent.status==='excluded')return '仅对照'
+ if(intent.status==='advice')return '参考方向'
+ return ''
+}
+function syncText(x){
+ const section=$('section[data-id="'+x.id+'"]')
+ if(!section)return
+ const action=instruction(x),b=section.querySelector('[data-do=copy'+x.id+']')
+ const state=tag(x.id)
+ if(x.id===2){
+  const glass=section.querySelector('.weather')
+  glass.style.border=intent?.excluded.includes(17)?'none':''
+  glass.style.boxShadow=intent?.excluded.includes(13)||intent?.excluded.includes(17)?'none':''
+ }
+ if(x.id===id&&$('#intentTag'))$('#intentTag').textContent=state
+ section.classList.toggle('inspectOnly',!!state)
+ section.querySelector('.require b').textContent=action.negative?'设计限制':state?'浏览提示':'需求描述'
+ section.querySelector('.req').textContent=action.text
+ b.disabled=!action.ok
+ const css=section.querySelector('[data-do=css'+x.id+']')
+ if(css)css.hidden=!action.ok||!!action.negative
+ b.innerHTML=icon('copy')+(action.negative?'复制限制':'复制需求')
+ const add=section.querySelector('[data-do=add'+x.id+']')
+ add.disabled=!mix.includes(x.id)&&(!action.ok||action.negative)
+ const check=$('[data-check="'+x.id+'"]')
+ if(check)check.textContent=action.negative||!action.ok?'仅供浏览。'+acceptance(x,val(x)):acceptance(x,val(x))
+}
+function list(){
+ const r=search(db,$('#query').value,category,db.length)
+ const q=$('#query').value.trim()
+ intent=q?resolve(db,q,{category,limit:8}):null
+ if(intent){
+  r.hint=intent.hint
+  const first=intent.items.map(t=>t.id)
+  const ids=[...new Set([...first,...intent.references||[],...r.items.map(x=>x.id),...intent.excluded])]
+  r.items=ids.map(get).filter(x=>x&&(!category||category===x.category))
+ }
+ results=r.items.filter(x=>!fav||favs.includes(x.id))
+ $('#count').textContent=results.length+' 项'
+ $('#clearSearch').hidden=!$('#query').value
+ $('#list').innerHTML=results.map(x=>'<button data-do="open'+x.id+'" '+(x.id===id?'aria-current="true"':'')+'>'+thumb(x.id)+'<span>'+x.cn+(tag(x.id)==='已排除'?'<i class="flag">已排除</i>':'')+'<small>'+x.en+'</small></span><em>'+(favs.includes(x.id)?'★':num(x.id))+'</em></button>').join('')||'<p class="note">没有匹配项</p>'
+ if(!results.length)$('#list').innerHTML='<p class="note">'+(fav?'这里还没有匹配的收藏。':'没找到，换个说法试试。')+'</p>'+btn('all','显示全部')
+ if(r.hint){const hint=document.createElement('p');hint.className='note';hint.textContent=r.hint;$('#list').prepend(hint)}
+ $('#examples').hidden=!!results.length&&(!!q||fav||!!category)
+ badges();viewList().forEach(syncText)
+}
+function reveal(){const b=$('#list [aria-current]');if(b)b.scrollIntoView({block:'nearest'})}
+function openTerm(n,keep=false){
+ if(!get(n))return
+ if(!keep||n===cmp)cmp=null
+ pendingQuery=false;id=n;drawer(false)
+ if(!results.includes(get(id))){category='';$('#category').value='';fav=false;$('#query').value=''}
+ try{history.replaceState(null,'','#'+num(id))}catch{}
+ list()
+ const primary=intent?.items[0]
+ if(primary?.id===id&&(['adjust','constrained','advice','replace'].includes(intent.status)||primary.values.some((a,i)=>a!==get(id).params[i].value)))values[id]=primary.values.slice()
+ render();reveal();$('#content').scrollTop=0;window.scrollTo(0,0);$('#content').focus({preventScroll:true})
+}
+function controls(x){
+ const q=$('#query').value
+ const advice=intent?.items.find(t=>t.id===x.id)?.values||val(x)
+ const suggest=q&&results[0]===x&&advice.some((v,i)=>v!==x.params[i].value)?btn('apply'+x.id,'按描述尝试　'+x.params.map((p,i)=>p.name+' '+advice[i]+p.unit).join('，'),'suggest'):''
+ return suggest+(x.params.map((p,k)=>'<label class="slider"><span>'+p.name+'<output>'+val(x)[k]+p.unit+'</output></span><input type="range" data-k="'+k+'" min="'+p.min+'" max="'+p.max+'" step="'+p.step+'" value="'+val(x)[k]+'" aria-label="'+x.cn+p.name+'"></label>').join('')||'<p class="muted">按画面提示操作，观察状态变化。</p>')
+}
+function detail(x){
+ return '<article><h2>使用指南</h2><dl>'+[['适合',x.use],['慎用',x.avoid],['易错',x.mistake],['实现',x.implementation],['验收',x.check],['注意',x.care]].filter(a=>a[1]).map(([k,v])=>'<dt>'+k+'</dt><dd'+(k==='验收'?' data-check="'+x.id+'"':'')+'>'+v+'</dd>').join('')+'</dl></article>'
+}
+function pair(x){const ids=x.related.filter(n=>get(n));return '<article><h2>对照与搭配</h2><p class="muted">推荐搭配　'+x.pairs.map(n=>get(n).cn).join("、")+'</p>'+ids.map(n=>'<button class="relation" data-do="pair'+n+'">'+thumb(n)+'<span>'+get(n).cn+'<small>'+get(n).en+'</small></span>'+icon('compare')+'</button>').join('')+(x.conflicts.some(n=>get(n))?'<p class="note">同一对象的同一属性避免叠加'+x.conflicts.filter(n=>get(n)).map(n=>get(n).cn).join('、')+'。建议分别比较。</p>':'')+'</article>'}
+function render(){
+ views.forEach(v=>v.dispose());views=[]
+ const x=get(id),related=x.related.filter(n=>get(n))
+ $('#content').innerHTML='<div class="crumb"><span>'+x.category+'　/　'+num(id)+'</span><div>'+btn('prev',icon('left')+'上一项')+btn('next','下一项'+icon('right'))+'</div></div>'+
+ '<div class="title"><h1>'+x.cn+' <small>'+x.en+'</small><span id="intentTag" class="flag"></span></h1><div>'+btn('fav',icon('star')+(favs.includes(id)?'已收藏':'收藏'),favs.includes(id)?'active':'')+btn('compare',icon('compare')+(cmp?'退出对比':'对比'),cmp?'active':'')+'</div></div><p class="intro">'+x.intro+'</p>'+
+ (cmp?'<div class="between tools">'+btn('playAll',icon('play')+'同步重播')+btn('group','对比其他组')+'</div>':'')+
+ '<div class="work '+(cmp?'two':'')+'">'+viewList().map((z,i)=>'<section data-id="'+z.id+'">'+(cmp?'<div class="pick">'+(i?'<select id="versus" aria-label="更换对比项">'+options(db.filter(o=>o.id!==id),cmp)+'</select>':'<b>'+num(z.id)+'　'+z.cn+'</b>')+btn('add'+z.id,mix.includes(z.id)?'移出组合':'加入组合')+'</div>':'')+'<div class="demo"></div><div class="inspector"><div class="between"><h2>'+icon('sliders')+'效果参数</h2>'+btn('reset'+z.id,icon('reset')+'重置')+'</div>'+controls(z)+'<div class="require"><b>需求描述</b><p class="req"></p></div><div class="actions">'+btn('copy'+z.id,icon('copy')+'复制需求','primary')+(cssTerms.has(z.id)?btn('css'+z.id,'复制 CSS'):'')+(!cmp?btn('add'+z.id,icon('plus')+(mix.includes(z.id)?'移出组合':'加入组合')):'')+'</div></div></section>').join('')+'</div>'+
+ '<div class="below">'+detail(x)+(cmp?detail(get(cmp)):pair(x))+'</div>'+
+ '<details><summary>专业定义、别名与来源</summary>'+viewList().map(o=>'<p><b>'+o.cn+'</b>　'+o.definition+'。</p><p>也可以搜「'+o.aliases.join('」「')+'」</p><p>v'+o.version+'　'+o.sources.map(s=>'<a href="'+s+'" target="_blank" rel="noreferrer">'+new URL(s).host+'</a>').join('　')+'</p>').join('')+'</details>'
+ for(const z of viewList()){
+  const section=$('section[data-id="'+z.id+'"]'),arr=val(z)
+  const view=mount(section.querySelector('.demo'),z,arr);views.push(view)
+  syncText(z)
+  const pixels=[8,9,10,20].includes(z.id)
+  let frame=null
+  if(pixels){
+   const dispose=view.dispose
+   view.dispose=()=>{if(frame!==null)cancelAnimationFrame(frame);dispose()}
+  }
+  section.querySelectorAll('[data-k]').forEach((i,k)=>{
+   i.oninput=()=>{
+    arr[k]=+i.value;i.previousElementSibling.querySelector('output').textContent=i.value+z.params[k].unit
+    if(pixels){
+     section.querySelector('.stage').style.setProperty(k?'--b':'--a',i.value)
+     if(frame===null)frame=requestAnimationFrame(()=>{frame=null;view.apply()})
+    }else view.apply()
+    section.querySelector('.suggest')?.remove();syncText(z)
+   }
+   i.onchange=save
+  })
+ }
+ if(cmp&&!$('[data-play]'))$('[data-do=playAll]').hidden=true
+ if(cmp)$('#versus').onchange=e=>{cmp=+e.target.value;render()}
+}
+function modal(title,content){$('#dt').textContent=title;$('#dialogBody').innerHTML=content;if(!$('#modal').open)$('#modal').showModal()}
+function group(){
+ const groups=[[2,15,20],[22,23,30],[44,46,50],[76,84,79],[31,32],[47,67],[70,71],[37,41],[13,14]]
+ modal('选择对比效果',groups.map((g,i)=>'<h3>'+['玻璃与背景','面板怎么停下','滚动与时间','输入与反馈','停顿与冲击帧','分节与全局固定','底部与侧边面板','轨迹与粒子','多层与环境阴影'][i]+'</h3><div class="chips">'+(g.length===2?g.slice(0,1):g).map((n,j)=>btn('duo'+n+'-'+g[(j+1)%3],get(n).cn+' / '+get(g[(j+1)%3]).cn)).join('')+'</div>').join('')+'<h3>和「'+get(id).cn+'」对比</h3><select id="pickTerm" aria-label="选择任意词条">'+options(db.filter(o=>o.id!==id),get(id).related[0])+'</select>'+btn('custom','开始对比','primary'))
+}
+function toggle(arr,n){
+ if(arr.includes(n)){
+  arr.splice(arr.indexOf(n),1)
+  if(arr===mix){delete rules[n];delete scopes[n]}
+ }else arr.push(n)
+ save();badges()
+}
+const scopeOf=n=>validScope(scopes[n])
+function scopePicker(n){
+ return '<select data-scope="'+n+'" aria-label="'+get(n).cn+'作用范围">'+targets.map((s,i)=>'<option value="'+i+'" '+(scopeOf(n)===i?'selected':'')+'>'+s+'</option>').join('')+'</select>'
+}
+function recipe(){
+ const parts=shownMix().map(get),conflicts=[]
+ const limits=parts.map(x=>cleanRule(rules[x.id]))
+ if(intent)limits.push(cleanRule(intent))
+ const deny=new Set(limits.flatMap(x=>x.excluded))
+ const notes=[...new Set(limits.flatMap(x=>x.constraints))]
+ if(intent&&['explain','uncertain','advice','no_match'].includes(intent.status))conflicts.push('搜索仅供解释或参考，请先清空搜索')
+ const primary=intent?.items[0]
+ if(primary&&mix.includes(primary.id)&&!instruction(get(primary.id)).ok)conflicts.push('请先应用并确认搜索中的参数')
+ if(deny.has(15)&&mix.includes(2))conflicts.push('毛玻璃依赖背景模糊')
+ if(notes.some(t=>/改用不透明实色底/.test(t))&&glassSurfaces.some(n=>mix.includes(n)))conflicts.push('实色底与玻璃材质不能用于同一背景')
+ const same=(a,b)=>scopeOf(a)===scopeOf(b)&&scopeOf(a)!==3
+ for(const x of parts){
+  if(deny.has(x.id))conflicts.push(x.cn+' 已被排除')
+  if(x.id===22&&val(x)[0]!==1&&notes.some(t=>hardStop.test(t)))conflicts.push('不回弹需要阻尼比 1')
+  for(const n of x.conflicts)if(n>x.id&&mix.includes(n)&&same(n,x.id))conflicts.push(x.cn+' / '+get(n).cn)
+ }
+ const curve=[22,23,30].find(n=>mix.includes(n)&&same(n,25))
+ if(curve&&mix.includes(25)&&clipTime(curve,...val(get(curve)))!==val(get(25))[0])conflicts.push('滑入和'+get(curve).cn+'的位移时长不同')
+ const text=parts.map(x=>targets[scopeOf(x.id)]+'　'+promptFor(x,val(x))).join('\n')
+ return {conflicts,notes,deny,txt:'按作用范围组合，独立属性分别实现。沿用现有设计规范。\n'+(notes.length?'设计限制「'+notes.join('，')+'」。\n':'')+text+'\n检查键盘、触屏和减弱动态效果模式。'}
+}
+// Compose a single settings panel. Other concepts remain separate requirements.
+const supported=[2,13,15,17,22,23,24,25,26,30,71]
+function composite(){
+ const selected=shownMix().filter(n=>supported.includes(n)&&scopeOf(n)===0)
+ if(selected.length<2||!$('.recipe'))return
+ const has=n=>selected.includes(n),param=(n,k=0)=>val(get(n))[k]
+ const other=shownMix().filter(n=>!has(n))
+ const label='合成预览　'+selected.map(n=>get(n).cn).join(' + ')+(other.length?'。其余项目仅写入需求。':'')
+ $('.recipe').insertAdjacentHTML('beforebegin','<h3>'+label+'</h3><div class="mixScene"><div><b>快捷设置</b><span class="switch">夜间模式 <i></i></span><span class="switch">消息提醒 <i></i></span></div></div>')
+ const el=$('.mixScene>div'),s=el.style
+ if(has(71))Object.assign(s,{width:param(71)+'%',height:'100%',justifySelf:'end',borderRadius:'12px 0 0 12px'})
+ if(has(2)||has(15)){
+  Object.assign(s,{backdropFilter:'blur('+param(has(2)?2:15)+'px)',color:'white',textShadow:'0 1px 4px #170b36',background:has(2)?'linear-gradient(135deg,rgb(255 255 255 / '+param(2,1)+'%),#49367075),#1a0d3c33':'#25194460'})
+  if(has(2)&&!intent?.excluded.includes(17)&&!cleanRule(rules[2]).excluded.includes(17))s.border='1px solid #ffffffa6'
+ }
+ if(has(2)||has(15))el.classList.add('frosted')
+ if(has(17)){
+  el.classList.add('rim');s.setProperty('--rim',param(17)+'px')
+  s.border=param(17)+'px solid transparent'
+ }
+ if(has(13))s.boxShadow='0 2px 4px #32265f21,0 '+param(13)+'px '+param(13)*2+'px #32265f66'
+ const mode=selected.find(n=>[22,23,30].includes(n))
+ if(!mode&&![24,25,26].some(has))return
+ const duration=mode?clipTime(mode,...val(get(mode))):has(25)?param(25):has(24)?param(24):650
+ const span=Math.max(duration,has(24)?param(24):0,has(25)?param(25):0)
+ const btn=document.createElement('button');btn.textContent='播放组合';el.parentNode.append(btn)
+ btn.onclick=()=>{
+  el.getAnimations().forEach(a=>a.cancel())
+  const frames=Array.from({length:101},(_,i)=>{
+   const ms=span*i/100,t=Math.min(ms/duration,1)
+   const z=trajectory(mode,mode&&param(mode),mode&&param(mode,1),t,duration)
+   let offset=has(25)||has(71)||(!has(26)&&mode)?100*(1-z):0
+   return {opacity:has(24)?Math.min(1,ms/param(24)):1,transform:'translateX('+offset+'%) scale('+(has(26)?1-(1-param(26)/100)*(1-z):1)+')'}
+  })
+  el.animate(frames,{duration:span})
+ }
+}
+function mixer(){
+ const {conflicts,txt}=recipe()
+ modal('我的组合',(mix.length?mix.map(n=>'<div class="mixRow">'+linkTo(n)+scopePicker(n)+btn('remove'+n,'移除')+'<div class="rule" data-note="'+n+'"></div></div>').join('')+(conflicts.length?'<p role="alert">请检查限制、作用范围和参数。'+conflicts.join('，')+'</p>':'<p class="recipe"></p>'+btn('copyMix','复制组合需求','primary')+btn('markdown','导出 Markdown')+btn('store','保存组合'))+btn('clear','清空当前选择'):'<p>从词条页加入效果，保存时会一并记住参数。</p>')+'<h3>已保存</h3>'+sets.map((s,i)=>'<div class="between">'+btn('restore'+i,s.map(t=>get(t.id).cn).join(' + '))+btn('drop'+i,'删除')+'</div>').join('')+'<p class="muted">收藏和组合保存在当前浏览器的本地存储中。</p>')
+ for(const row of document.querySelectorAll('[data-note]')){
+  const n=+row.dataset.note,r=cleanRule(rules[n])
+  if(!r.constraints.length&&!r.excluded.length)continue
+  row.innerHTML='<span></span>'+btn('forget'+n,'清除限制')
+  row.firstChild.textContent='随此项保存　'+(r.constraints.join('，')||r.excluded.map(i=>get(i).cn).join('、'))
+ }
+ for(const pick of document.querySelectorAll('[data-scope]'))pick.onchange=()=>{scopes[pick.dataset.scope]=+pick.value;save();mixer()}
+ if($('.recipe')){$('.recipe').textContent=txt;composite()}
+}
+async function copy(t,message='已复制需求'){
+ try{await navigator.clipboard.writeText(t);notify(message)}catch{
+ const ta=document.createElement('textarea');($('#modal').open?$('#modal'):document.body).append(ta);ta.value=t;ta.select()
+ if(document.execCommand('copy')){ta.remove();notify(message)}else{modal('请手动复制','<textarea aria-label="需求文本"></textarea>');ta.remove();$('#dialogBody textarea').value=t;$('#dialogBody textarea').select()}
+ }}
+function step(d){let seq=results.includes(get(id))?results:db;openTerm(seq[(seq.indexOf(get(id))+d+seq.length)%seq.length].id)}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-do]');if(!b)return
+ const act=b.dataset.do,[,cmd,s]=act.match(/^([a-zA-Z]+)(.*)$/),n=+s
+ if(['open','pair','custom','duo','restore'].includes(cmd))$('#modal').close()
+ switch(cmd){
+ case 'all':$('#category').value=category='';$('#query').value='';fav=false;list();break
+ case 'next':step(1);break
+ case 'prev':step(-1);break
+ case 'open':openTerm(n);break
+ case 'pair':cmp=n;render();$('#content').scrollTop=0;window.scrollTo(0,0);break
+ case 'duo':{let [l,r]=s.split('-').map(Number);cmp=r;openTerm(l,true);break}
+ case 'custom':cmp=+$('#pickTerm').value;openTerm(id,true);break
+ case 'group':group();break
+ case 'compare':if(cmp){cmp=null;openTerm(id)}else group();break
+ case 'playAll':$('.tools').scrollIntoView({block:'nearest'});views.forEach(v=>v.play());break
+ case 'apply':pendingQuery=false;values[n]=intent.items.find(t=>t.id===n).values.slice();save();render();break
+ case 'reset':delete values[n];save();render();break
+ case 'fav':toggle(favs,id);list();b.classList.toggle('active',favs.includes(id));b.innerHTML=icon('star')+(favs.includes(id)?'已收藏':'收藏');break
+ case 'add':if(!mix.includes(n)){const a=instruction(get(n));if(!a.ok||a.negative)break;rules[n]=cleanRule(intent);scopes[n]=0}toggle(mix,n);b.innerHTML=(cmp?'':icon('plus'))+(mix.includes(n)?'移出组合':'加入组合');syncText(get(n));notify(mix.includes(n)?'已加入组合':'已移出组合');break
+ case 'forget':delete rules[n];save();mixer();break
+ case 'remove':toggle(mix,n);render();mixer();break
+ case 'copy':{const a=instruction(get(n));if(a.ok)copy(a.text,a.negative?'已复制限制':'已复制需求');break}
+ case 'css':{const x=get(n),a=instruction(x);if(a.ok&&!a.negative&&cssTerms.has(n))copy(cssFor(x),'已复制 CSS');break}
+ case 'markdown':exportMix();break
+ case 'copyMix':{const r=recipe();if(!r.conflicts.length)copy(r.txt,'已复制组合需求');break}
+ case 'clear':mix=[];scopes={};rules={};save();badges();render();mixer();break
+ case 'store':if(recipe().conflicts.length)break;sets.push(mix.map(n=>({id:n,v:val(get(n)).slice(),scope:scopeOf(n),rule:cleanRule(rules[n])})));save();mixer();break
+ case 'drop':sets.splice(n,1);save();mixer();break
+ case 'restore':scopes={};rules={};mix=sets[n].map(t=>t.id);sets[n].forEach(t=>{values[t.id]=t.v.slice();scopes[t.id]=validScope(t.scope);rules[t.id]=cleanRule(t.rule)});$('#query').value='';save();openTerm(mix[0]);notify('组合与参数已恢复');break
+ }
+})
+$('#mag').innerHTML=icon('search');$('#dismiss').innerHTML=icon('close');$('#dismiss').onclick=()=>$('#modal').close()
+$('#category').innerHTML='<option value="">全部分类</option>'+cats.map(c=>'<option>'+c+'</option>').join('')
+$('#category').onchange=e=>{category=e.target.value;fav=false;$('#query').value='';list();if(results.length&&!matchMedia('(max-width:800px)').matches)openTerm(results[0].id)}
+const narrow=matchMedia('(max-width:800px)')
+function drawer(show){
+ const visible=show&&narrow.matches
+ document.body.classList.toggle('navOpen',visible)
+ $('#menu').setAttribute('aria-expanded',String(visible));$('#menu').setAttribute('aria-label',visible?'关闭词目':'打开词目')
+ $('#content').inert=visible
+}
+$('#menu').setAttribute('aria-controls','directory')
+narrow.addEventListener('change',()=>drawer(false));drawer(false)
+const query=$('#query')
+function searchInput(){pendingQuery=true;document.querySelectorAll('.suggest').forEach(b=>b.remove());drawer(true);list();$('#list').scrollTop=0}
+query.oninput=searchInput
+$('#clearSearch').innerHTML=icon('close')
+$('#clearSearch').onclick=()=>{query.value='';searchInput();query.focus()}
+for(const example of ['弹窗太硬','弹簧不要回弹','毛玻璃但别加边框','毛玻璃是什么意思']){
+ const pill=document.createElement('button');pill.textContent=example
+ pill.onclick=()=>{fav=false;category=$('#category').value='';query.value=example;searchInput();if(results.length)openTerm(results[0].id)}
+ $('#examples').append(pill)
+}
+$('#query').onkeydown=e=>{if(!e.isComposing&&e.key==='Enter'&&results.length){e.preventDefault();openTerm(results[0].id)}}
+query.onfocus=query.onclick=()=>drawer(true)
+$('#menu').innerHTML=icon('menu');$('#menu').onclick=()=>{const show=!document.body.classList.contains('navOpen');drawer(show);if(show)reveal()}
+$('#favList').onclick=()=>{fav=!fav;category=$('#category').value=$('#query').value='';drawer(true);list()}
+$('#mixList').onclick=()=>{drawer(false);mixer()}
+document.addEventListener('keydown',e=>{
+ if($('#modal').open||e.isComposing)return
+ if(e.key==='Escape'&&document.body.classList.contains('navOpen')){e.preventDefault();drawer(false);$('#menu').focus();return}
+ if(e.target.closest('input,button,select,textarea,[contenteditable],.stage'))return
+ if(e.key==='/'){e.preventDefault();$('#query').focus()}
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight')step(e.key==='ArrowLeft'?-1:1)
+})
+window.addEventListener('hashchange',()=>{
+ const target=get(location.hash.slice(1))
+ if(!target)return
+ if($('#modal').open)$('#modal').close()
+ fav=false;category=$('#category').value=query.value=''
+ openTerm(target.id)
+})
+list();render();reveal()</script></html>
